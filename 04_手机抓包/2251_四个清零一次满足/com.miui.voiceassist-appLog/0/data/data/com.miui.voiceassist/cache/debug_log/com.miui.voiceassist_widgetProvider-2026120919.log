@@ -1,0 +1,247 @@
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: none
+
+12-09 19:02:50.611 13975 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget==[50]
+12-09 19:02:50.617 13975 main I VA_V5Widget:RenderDayWidget: resetDayViewCourseWidget isSupportCleanAppWidget: true
+12-09 19:02:50.630 13975 main I VA_V5Widget:TimeTableHelper: refreshDayViewCourseData=
+12-09 19:02:50.630 13975 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 19:02:50.630 13975 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 19:02:50.630 13975 main I VA_V5Widget:RenderDayWidget: dayViewIsInvalidData: true
+12-09 19:02:50.631 13975 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 19:02:50.631 13975 main I VA_V5Widget:AbsTimeTableWidget: updateAppCourseWidget success
+12-09 19:02:50.631 13975 main I VA_V5Widget:TimeTableRender: notifyUpdateAppWidget isSupportCleanAppWidget: true
+12-09 19:02:50.631 13975 main I VA_V5Widget:TimeTable42Widget: notifyBySystemReceiver:65052422===class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget==196852167
+12-09 19:02:50.631 13975 main I VA_V5Widget:AbsTimeTableWidget: notifyBySystemReceiver==widgetType=4*2}
+12-09 19:02:50.632 13975 main I VA_Statistics: track: cache event
+12-09 19:02:50.633 13975 main I VA_UiController: handleScreenManagerUpdated manager = com.xiaomi.voiceassistant.widget.d@7127d41, screenType = FLOAT_SCREEN, size:0
+12-09 19:02:50.634 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:02:50.636 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:02:50.637 13975 main I VA_V5Widget:AbsTimeTableWidget: onReceive:action:com.miui.network.status.action.NETWORK_STATUS===class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget
+12-09 19:02:50.637 13975 main I VA_V5Widget:AbsTimeTableWidget: networkOnline=========true====
+12-09 19:02:50.637 13975 main I VA_V5Widget:TimeTableHelper: timeInterval = 66738755
+12-09 19:02:50.638 13975 main I VA_V5Widget:TimeTableHelper:  currentTime = 2026-12-09  oldTime = 2026-12-09
+12-09 19:02:50.638 13975 main I VA_V5Widget:AbsTimeTableWidget: isInTime = true isCrossDays = false
+12-09 19:02:50.638 13975 main I VA_V5Widget:AbsTimeTableWidget: notLimitRequest = true fromH5 = false ;action=com.miui.network.status.action.NETWORK_STATUS
+12-09 19:02:50.638 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:02:50.638 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 19:02:50.638 13975 main I VA_V5Widget:TimeTableHelper: downCourseInfoData canRefreshWidget=true
+12-09 19:02:50.638 13975 main I VA_V5Widget:TimeTableHelper: download course allow=true from=notifyRefreshData;fromH5=false
+12-09 19:02:50.642 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:02:50.643 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:02:50.644 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:02:50.645 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:02:50.645 13975 main I VA_V5Widget:AbsTimeTableWidget: onReceive:action:com.miui.network.status.action.NETWORK_STATUS===class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget
+12-09 19:02:50.645 13975 main I VA_V5Widget:AbsTimeTableWidget: networkOnline=========true====
+12-09 19:02:50.645 13975 main I VA_V5Widget:TimeTableHelper: timeInterval = 7
+12-09 19:02:50.645 13975 main I VA_V5Widget:TimeTableHelper:  currentTime = 2026-12-09  oldTime = 2026-12-09
+12-09 19:02:50.645 13975 main I VA_V5Widget:AbsTimeTableWidget: isInTime = false isCrossDays = false
+12-09 19:02:50.645 13975 main I VA_V5Widget:AbsTimeTableWidget: notLimitRequest = false fromH5 = false ;action=com.miui.network.status.action.NETWORK_STATUS
+12-09 19:02:50.645 13975 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView====class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget===networkOnline=true
+12-09 19:02:50.645 13975 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========isLoading=false
+12-09 19:02:50.645 13975 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget==[50]
+12-09 19:02:50.648 13975 main I VA_V5Widget:RenderDayWidget: resetDayViewCourseWidget isSupportCleanAppWidget: true
+12-09 19:02:50.650 13975 main I VA_V5Widget:TimeTableHelper: refreshDayViewCourseData=
+12-09 19:02:50.650 13975 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 19:02:50.650 13975 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 19:02:50.650 13975 main I VA_V5Widget:RenderDayWidget: dayViewIsInvalidData: true
+12-09 19:02:50.650 13975 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 19:02:50.650 13975 main I VA_V5Widget:AbsTimeTableWidget: updateAppCourseWidget success
+12-09 19:02:50.650 13975 main I VA_V5Widget:TimeTableRender: notifyUpdateAppWidget isSupportCleanAppWidget: true
+12-09 19:02:50.651 13975 Work-thread I VA_V5Widget:TimeTableHelper:  currentTime = 2026-12-09  oldTime = 2026-12-09
+12-09 19:02:50.651 13975 Work-thread I VA_V5Widget:UpdateRefresh: the same day
+12-09 19:02:50.652 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:02:50.653 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:02:50.654 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:02:50.654 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:02:50.654 13975 main I VA_V5Widget:AbsTimeTableWidget: onReceive:action:com.miui.data.action.UPDATE_UI_IMMEDIATELY===class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget
+12-09 19:02:50.655 13975 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView====class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget===networkOnline=true
+12-09 19:02:50.655 13975 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========isLoading=false
+12-09 19:02:50.655 13975 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget==[50]
+12-09 19:02:50.655 13975 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========immediately
+12-09 19:02:50.657 13975 main I VA_V5Widget:RenderDayWidget: resetDayViewCourseWidget isSupportCleanAppWidget: true
+12-09 19:02:50.659 13975 main I VA_V5Widget:TimeTableHelper: refreshDayViewCourseData=
+12-09 19:02:50.659 13975 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 19:02:50.659 13975 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 19:02:50.659 13975 main I VA_V5Widget:RenderDayWidget: dayViewIsInvalidData: true
+12-09 19:02:50.659 13975 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 19:02:50.659 13975 main I VA_V5Widget:AbsTimeTableWidget: updateAppCourseWidget success
+12-09 19:02:50.659 13975 main I VA_V5Widget:TimeTableRender: notifyUpdateAppWidget isSupportCleanAppWidget: true
+12-09 19:02:50.662 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:02:50.663 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:02:50.664 13975 RxCachedThreadScheduler-2 I VA_DeviceTypeHelper: isLowLevelDevice has cache value:true
+12-09 19:02:50.664 13975 RxCachedThreadScheduler-2 I VA_DeviceTypeHelper: isLowLevelDevice has cache value:true
+12-09 19:02:50.672 13975 RxCachedThreadScheduler-2 W VA_MediaStreamUtils: getVoiceAssistStreamType11
+12-09 19:02:50.713 13975 RxCachedThreadScheduler-2 I VA_AuthConfig: isPhone
+12-09 19:02:50.713 13975 RxCachedThreadScheduler-2 W VA_MiSpeechSDK:MiAiEngine: initEngine: aivsConfig is null
+12-09 19:02:50.714 13975 RxCachedThreadScheduler-2 I VA_AivsConfigHelper: currentEnv: 0
+12-09 19:02:50.714 13975 RxCachedThreadScheduler-2 I VA_MiPushManager: getRegId isInit false
+12-09 19:02:50.714 13975 RxCachedThreadScheduler-2 I VA_MiPushManager: initPush
+12-09 19:02:50.737 13975 RxCachedThreadScheduler-2 I VA_MiPushManager: initPush Success
+12-09 19:02:50.746 13975 RxCachedThreadScheduler-2 I VA_MiPushManager: regId isEmpty = false
+12-09 19:02:50.747 13975 RxCachedThreadScheduler-2 I VA_AivsConfigHelper: regId = 1tT7VoOXuEaBhSKk7XMhhnmNvBxPnNWH9nkGE5Z1/fwenq8ILAnIBaBLl91YfvHJ
+12-09 19:02:50.759 13975 pool-9-thread-1 I VA_MiPushManager: regId = 1tT7VoOXuEaBhSKk7XMhhnmNvBxPnNWH9nkGE5Z1/fwenq8ILAnIBaBLl91YfvHJ isUploadRegId = false isMainProcess=false
+12-09 19:02:50.760 13975 RxCachedThreadScheduler-2 I VA_FileUtils: loadCommonInfo from cloud config class cm0.c
+12-09 19:02:50.760 13975 RxCachedThreadScheduler-2 E VA_FileUtils: clearCache dialect_settings_config.json
+12-09 19:02:50.777 13975 RxCachedThreadScheduler-2 I VA_AivsConfigHelper: Config lang = zh-CN;vendor=null;langs=[zh-CN]
+12-09 19:02:50.777 13975 RxCachedThreadScheduler-2 I VA_MiSpeechSDK:MiAiEngine: initEngine===createEngine=hasAccount=getAuthorization
+12-09 19:02:50.778 13975 RxCachedThreadScheduler-2 I VA_MiSpeechSDK:MiAiEngine: EvaluateHelper:false
+12-09 19:02:50.793 13975 RxCachedThreadScheduler-2 I VA_MiSpeechSDK:MiAiEngine: createClientInfo engineId = getAuthorization_c965d48ff5c04a30a2a07985faa6af2c
+12-09 19:02:50.793 13975 RxCachedThreadScheduler-2 I VA_MiSpeechSDK:MiAiEngine: createClientInfo engineId = getAuthorization_408a4dda4cef478b89336f62789bb342
+12-09 19:02:50.801 13975 RxCachedThreadScheduler-2 I VA_AivsSDK-[AIVS 14532-RxCachedThreadScheduler-2] MiHttpClientUtil: start called.
+12-09 19:02:50.812 13975 RxCachedThreadScheduler-2 I VA_AivsSDK-[AIVS 14532-RxCachedThreadScheduler-2] EngineImpl-getAuthorization_408a4dda4cef478b89336f62789bb342: init: mix engine=false, channel type=-1
+12-09 19:02:50.812 13975 RxCachedThreadScheduler-2 I VA_AivsSDK-[AIVS 14532-RxCachedThreadScheduler-2] EngineImpl-getAuthorization_408a4dda4cef478b89336f62789bb342: init: not mix engine, channel type=-1
+12-09 19:02:50.813 13975 RxCachedThreadScheduler-2 I VA_AivsSDK-[AIVS 14532-RxCachedThreadScheduler-2] EngineImpl-getAuthorization_408a4dda4cef478b89336f62789bb342: onInitMixEngine: not mix engine capability.
+12-09 19:02:50.816 13975 RxCachedThreadScheduler-2 I VA_AivsSDK-[AIVS 14532-RxCachedThreadScheduler-2] MiHttpClientUtil: get default builder.
+12-09 19:02:50.841 13975 RxCachedThreadScheduler-2 I VA_AivsSDK-[AIVS 14532-RxCachedThreadScheduler-2] MediaPlayerImpl-getAuthorization_408a4dda4cef478b89336f62789bb342: init: sampleRate = 16000
+12-09 19:02:50.841 13975 RxCachedThreadScheduler-2 I VA_AivsSDK-[AIVS 14532-RxCachedThreadScheduler-2] MediaPlayerImpl-getAuthorization_408a4dda4cef478b89336f62789bb342: release start
+12-09 19:02:50.841 13975 RxCachedThreadScheduler-2 I VA_AivsSDK-[AIVS 14532-RxCachedThreadScheduler-2] MediaPlayerImpl-getAuthorization_408a4dda4cef478b89336f62789bb342: release end
+12-09 19:02:50.846 13975 RxCachedThreadScheduler-2 I VA_AivsSDK-[AIVS 14532-RxCachedThreadScheduler-2] EngineImpl-getAuthorization_408a4dda4cef478b89336f62789bb342: use cloud control link mode xmd
+12-09 19:02:50.846 13975 RxCachedThreadScheduler-2 I VA_AivsSDK-[AIVS 14532-RxCachedThreadScheduler-2] EngineImpl-getAuthorization_408a4dda4cef478b89336f62789bb342: changeChannel: channelType=1, isNeedTrackInfo=false
+12-09 19:02:50.846 13975 RxCachedThreadScheduler-2 I VA_AivsSDK-[AIVS 14532-RxCachedThreadScheduler-2] MiHttpClientUtil: get default builder.
+12-09 19:02:50.858 13975 RxCachedThreadScheduler-2 I VA_AivsSDK-[AIVS 14532-RxCachedThreadScheduler-2] MiHttpClientUtil: get default builder.
+12-09 19:02:50.859 13975 RxCachedThreadScheduler-2 I VA_AivsSDK-[AIVS 14532-RxCachedThreadScheduler-2] HttpDns: init url:xmd://accessxmd.speech.xiaomixiaoai.com/speech/v1.0/longaccess, channel type:xmd
+12-09 19:02:50.859 13975 RxCachedThreadScheduler-2 I VA_AivsSDK-[AIVS 14532-RxCachedThreadScheduler-2] HttpDns: parse: host=accessxmd.speech.xiaomixiaoai.com, port=-1
+12-09 19:02:50.859 13975 RxCachedThreadScheduler-2 I VA_AivsSDK-[AIVS 14532-RxCachedThreadScheduler-2] MiHttpClientUtil: get default builder.
+12-09 19:02:50.863 13975 RxCachedThreadScheduler-2 I VA_AivsSDK-[AIVS 14532-RxCachedThreadScheduler-2] MiHttpClientUtil: get default builder.
+12-09 19:02:50.865 13975 RxCachedThreadScheduler-2 W VA_AivsSDK-[AIVS 14532-RxCachedThreadScheduler-2] certManager: start: start called!
+12-09 19:02:50.865 13975 PlayerImplThread I VA_AivsSDK-[AIVS 14554-PlayerImplThread] MediaPlayerImpl-getAuthorization_408a4dda4cef478b89336f62789bb342: getCodecName: c2.mtk.mp3.decoder
+12-09 19:02:50.866 13975 RxCachedThreadScheduler-2 I VA_AivsSDK-[AIVS 14532-RxCachedThreadScheduler-2] certManager: updateParams....
+12-09 19:02:50.871 13975 RxCachedThreadScheduler-2 W VA_AivsSDK-[AIVS 14532-RxCachedThreadScheduler-2] EngineImpl-getAuthorization_408a4dda4cef478b89336f62789bb342: versionName=1.74.5, versionCode=20260331, engineId=getAuthorization_408a4dda4cef478b89336f62789bb342,GIT_COMMIT=3e0fb75dc, spec version=0.1.582
+12-09 19:02:50.871 13975 RxCachedThreadScheduler-2 I VA_MiSpeechSDK:MiAiEngine: init: ul.j@395e2d3 engineid: getAuthorization_408a4dda4cef478b89336f62789bb342
+12-09 19:02:50.871 13975 RxCachedThreadScheduler-2 I VA_MiSpeechSDK:MiAiEngine: post updateGlobalContexts, mEngine=getAuthorization
+12-09 19:02:50.872 13975 RxCachedThreadScheduler-2 I VA_AivsSDK-[AIVS 14532-RxCachedThreadScheduler-2] OAuthProvider: getAuthHeader: forceRefresh : false isTrack : false
+12-09 19:02:50.877 13975 TrackThread I VA_AivsSDK-[AIVS 14559-TrackThread] BaseTrackStrategy: postTrackInfo:start to post
+12-09 19:02:50.881 13975 TrackThread I VA_AivsSDK-[AIVS 14559-TrackThread] InternalTrackStrategy: sendTrackInfo: 
+12-09 19:02:51.208 13975 main I VA_AivsSDK-[AIVS 2-main] NetworkUtils: onReceive: CONNECTIVITY_ACTION, type=1
+12-09 19:02:51.278 13975 OkHttp https://tracker.xiaomixiaoai.com/... E VA_AivsSDK-[AIVS 14563-OkHttp https://tracker.xiaomixia] TrackCapabilityImpl: onEventTrack: onFailure
+12-09 19:02:51.619 13975 Scheduled_task_1 I VA_PathIdTrackHelper: initPathId: 5b73c3a0b3304b9782aa9fa67116100d
+12-09 19:02:51.620 13975 Scheduled_task_1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:02:51.620 13975 Scheduled_task_1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:02:51.620 13975 Scheduled_task_1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:02:51.620 13975 Scheduled_task_1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:02:51.620 13975 Scheduled_task_1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:02:51.621 13975 Scheduled_task_1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:02:51.621 13975 Scheduled_task_1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:02:51.706 13975 Scheduled_task_1 I VA_Statistics: init complete
+12-09 19:02:51.706 13975 Scheduled_task_1 I VA_Statistics: trackCachedEvent complete
+12-09 19:02:51.706 13975 pool-11-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:02:51.706 13975 pool-11-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:02:51.706 13975 pool-11-thread-1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:02:51.706 13975 pool-11-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:02:51.706 13975 pool-11-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:02:51.873 13975 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: updateGlobalContexts===1
+12-09 19:02:51.875 13975 AsyncGlobalContext1 I VA_AsyncGlobalContext: MESSAGE_UPDATE_GLOBAL_CONTEXTS_COMPLETE
+12-09 19:02:51.875 13975 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: MESSAGE_UPDATE_GLOBAL_CONTEXTS_COMPLATE
+12-09 19:02:51.876 13975 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: updateGlobalContexts===2
+12-09 19:02:51.877 13975 MiAiEngine I VA_AgentActionManager: isBootGuide deviceProvisioned:1
+12-09 19:02:51.878 13975 MiAiEngine I VA_AgentActionManager: init ActionManager
+12-09 19:02:51.890 13975 MiAiEngine I VA_AgentActionManager: updateDDFId mDDFId:[536936449,8454145,537067522,65539,6684674,537264129,6881281,6815745,7012353,6946817,7143425,7077889,7274497,7405569,11599873,7340033,7536641,7471105,9699329,8060929,8192001,8257537]
+12-09 19:02:51.891 13975 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: [全量上报] 准备创建AvailableApps，thread=MiAiEngine, engine=getAuthorization
+12-09 19:02:51.937 13975 main I VA_V5Widget:TimeTableHelper: downCourseInfoData download ok
+12-09 19:02:51.937 13975 main I VA_V5Widget:TimeTableHelper: updater data code=0;fromH5=false
+12-09 19:02:51.937 13975 main I VA_V5Widget:TimeTableHelper: updater data
+12-09 19:02:51.939 13975 main I VA_V5Widget:TimeTableHelper: parseWeekTableCourseDatad60.n@3b5500e
+12-09 19:02:51.939 13975 main I VA_V5Widget:TimeTableHelper: parseWeekTableCourseData==before calc=mCurrentWeek=119
+12-09 19:02:51.939 13975 main I VA_V5Widget:TimeTableHelper: computeCurrentWeekNum==date1725206400000;today=1796572800000;diff=71366400000;diffDay=118;weekNum=119;startWeekday=1;startSemester=1725206400000
+12-09 19:02:51.939 13975 main I VA_V5Widget:TimeTableHelper: computeCurrentWeekNum==currentWeekNum=119
+12-09 19:02:51.939 13975 main I VA_V5Widget:TimeTableHelper: parseWeekTableCourseData===mCurrentWeek=-1
+12-09 19:02:51.940 13975 main I VA_V5Widget:TimeTableHelper: courseBean :=============update set false=============
+12-09 19:02:51.940 13975 main I VA_V5Widget:TimeTableHelper: sendUpdateAppWidgetBroadcast action=com.miui.data.action.UPDATE_UI_IMMEDIATELY
+12-09 19:02:51.943 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:02:51.949 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:02:51.951 13975 main I VA_V5Widget:AbsTimeTableWidget: onReceive:action:com.miui.data.action.UPDATE_UI_IMMEDIATELY===class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget
+12-09 19:02:51.958 13975 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView====class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget===networkOnline=true
+12-09 19:02:51.958 13975 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========isLoading=false
+12-09 19:02:51.958 13975 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget==[50]
+12-09 19:02:51.958 13975 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========immediately
+12-09 19:02:51.962 13975 main I VA_V5Widget:RenderDayWidget: resetDayViewCourseWidget isSupportCleanAppWidget: true
+12-09 19:02:51.974 13975 main I VA_V5Widget:TimeTableHelper: refreshDayViewCourseData=
+12-09 19:02:51.974 13975 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 19:02:51.974 13975 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 19:02:51.974 13975 main I VA_V5Widget:RenderDayWidget: dayViewIsInvalidData: true
+12-09 19:02:51.974 13975 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 19:02:51.974 13975 main I VA_V5Widget:AbsTimeTableWidget: updateAppCourseWidget success
+12-09 19:02:51.975 13975 main I VA_V5Widget:TimeTableRender: notifyUpdateAppWidget isSupportCleanAppWidget: true
+12-09 19:02:51.976 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:02:51.977 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:02:52.220 13975 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: [全量上报] Added Application.AvailableApps to global contexts (cold start), engine=getAuthorization
+12-09 19:02:52.221 13975 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: [全量上报] post Increment GlobalContext , newContextEvent.getId()=6af939ab0e654aaeb19192bc70901b9e
+12-09 19:02:52.222 13975 MiAiEngine I VA_UiController:  dispatchAction for default:IsFloatScreenInForeground, currentScreenManager:com.xiaomi.voiceassistant.widget.d@7127d41
+12-09 19:02:52.223 13975 MiAiEngine I VA_UiManagerBridgeImpl: getRoleDialogSkillId fullScreen default history record
+12-09 19:02:52.223 13975 MiAiEngine I VA_QueryRecorder: ensureSkillIdIfAbsent: roleDialogSkillId=null
+12-09 19:02:52.247 13975 MiAiEngine I VA_AivsSDK-[AIVS 14533-MiAiEngine] EngineImpl-getAuthorization_408a4dda4cef478b89336f62789bb342: postEvent: General.UpdateGlobalContexts,6af939ab0e654aaeb19192bc70901b9e
+12-09 19:02:52.247 13975 MiAiEngine W VA_AivsSDK-[AIVS 14533-MiAiEngine] EngineImpl-getAuthorization_408a4dda4cef478b89336f62789bb342: versionName=1.74.5, versionCode=20260331, engineId=getAuthorization_408a4dda4cef478b89336f62789bb342,GIT_COMMIT=3e0fb75dc, spec version=0.1.582
+12-09 19:02:52.247 13975 MiAiEngine I VA_AivsSDK-[AIVS 14533-MiAiEngine] EngineImpl-getAuthorization_408a4dda4cef478b89336f62789bb342: use cloud control link mode xmd
+12-09 19:02:52.247 13975 MiAiEngine I VA_AivsSDK-[AIVS 14533-MiAiEngine] EngineImpl-getAuthorization_408a4dda4cef478b89336f62789bb342: currentChannelType =1, nextChannelType=1
+12-09 19:02:52.248 13975 MiAiEngine I VA_AivsSDK-[AIVS 14533-MiAiEngine] ChannelManager-getAuthorization_408a4dda4cef478b89336f62789bb342: asyncConnect: is reconnect = false
+12-09 19:02:52.248 13975 MiAiEngine I VA_AivsSDK-[AIVS 14533-MiAiEngine] ChannelManager-getAuthorization_408a4dda4cef478b89336f62789bb342: reconnect: start new reconnect thread
+12-09 19:02:52.248 13975 MiAiEngine W VA_MiSpeechSDK:MiAiEngine: postEvent: engine:ul.j@395e2d3,postResult:true
+12-09 19:02:52.248 13975 ConnectThread I VA_AivsSDK-[AIVS 14587-ConnectThread] ChannelManager-getAuthorization_408a4dda4cef478b89336f62789bb342: ReconnectRunnable begin
+12-09 19:02:52.248 13975 ConnectThread W VA_AivsSDK-[AIVS 14587-ConnectThread] ChannelManager-getAuthorization_408a4dda4cef478b89336f62789bb342: ReconnectThread: getSleepTime:0
+12-09 19:02:52.248 13975 ConnectThread I VA_AivsSDK-[AIVS 14587-ConnectThread] EngineImpl-getAuthorization_408a4dda4cef478b89336f62789bb342: use cloud control link mode xmd
+12-09 19:02:52.248 13975 ConnectThread I VA_AivsSDK-[AIVS 14587-ConnectThread] ChannelManager-getAuthorization_408a4dda4cef478b89336f62789bb342: currentChannelType =1, nextChannelType=1
+12-09 19:02:52.250 13975 ConnectThread I VA_AivsSDK-[AIVS 14587-ConnectThread] Channel-getAuthorization_408a4dda4cef478b89336f62789bb342: start
+12-09 19:02:52.250 13975 ConnectThread E VA_AivsSDK-[AIVS 14587-ConnectThread] Channel-getAuthorization_408a4dda4cef478b89336f62789bb342: start: trackInfo is empty, should disable track
+12-09 19:02:52.250 13975 ConnectThread W VA_AivsSDK-[AIVS 14587-ConnectThread] ChannelManager-getAuthorization_408a4dda4cef478b89336f62789bb342: ReconnectThread: reconnect failed, times=1
+12-09 19:02:52.250 13975 ConnectThread I VA_AivsSDK-[AIVS 14587-ConnectThread] ChannelManager-getAuthorization_408a4dda4cef478b89336f62789bb342: ReconnectRunnable end
+12-09 19:02:52.251 13975 MiAiEngine I VA_AvailableAppsUploader: [上报] AppListUpload, key_value: {"event_id":"6af939ab0e654aaeb19192bc70901b9e","data_type":"all","event_send_time":1796814172251}
+12-09 19:02:52.251 13975 pool-11-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:02:52.251 13975 pool-11-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:02:52.251 13975 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: updateGlobalContexts===3
+12-09 19:02:52.251 13975 pool-11-thread-1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:02:52.252 13975 pool-11-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:02:52.252 13975 pool-11-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:02:53.636 13975 Work-thread I VA_V5Widget:TimeTable42Widget: notifyBySystemReceiver:reset==65052422===class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget==196852167
+12-09 19:02:53.636 13975 Work-thread I VA_V5Widget:AbsTimeTableWidget: notifyBySystemReceiver=====report code}
+12-09 19:02:53.637 13975 Work-thread I VA_V5Widget:AbsTimeTableWidget: notifyBySystemReceiver==getWidgetEventCode=other==class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget
+12-09 19:03:00.504 13975 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 19:03:00.504 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:03:00.506 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 19:03:00.509 13975 main I VA_V5Widget:TimeTableHelper: calcDayViewCourseInfo=INIT
+12-09 19:03:00.512 13975 main I VA_V5Widget:WidgetUIUpdate: =====sendOnlyRefreshWidget=====
+12-09 19:03:00.514 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:03:00.520 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:03:00.521 13975 main I VA_V5Widget:AbsTimeTableWidget: onReceive:action:com.miui.data.action.UPDATE_COURSE_DATA===class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget
+12-09 19:03:00.521 13975 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView====class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget===networkOnline=true
+12-09 19:03:00.521 13975 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========isLoading=false
+12-09 19:03:00.522 13975 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget==[50]
+12-09 19:03:00.528 13975 main I VA_V5Widget:RenderDayWidget: resetDayViewCourseWidget isSupportCleanAppWidget: true
+12-09 19:03:00.548 13975 main I VA_V5Widget:TimeTableHelper: refreshDayViewCourseData=
+12-09 19:03:00.548 13975 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 19:03:00.548 13975 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 19:03:00.548 13975 main I VA_V5Widget:RenderDayWidget: dayViewIsInvalidData: true
+12-09 19:03:00.548 13975 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 19:03:00.548 13975 main I VA_V5Widget:AbsTimeTableWidget: updateAppCourseWidget success
+12-09 19:03:00.549 13975 main I VA_V5Widget:TimeTableRender: notifyUpdateAppWidget isSupportCleanAppWidget: true
+12-09 19:03:00.554 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:03:00.558 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:03:20.901 13975 CertMngThread I VA_AivsSDK-[AIVS 14561-CertMngThread] certManager: notifyStatus:CHECK_DONE_NO_REQUEST
+12-09 19:03:20.902 13975 CertMngThread I VA_AivsSDK-[AIVS 14561-CertMngThread] certManager: checkCertRefresh: not time to refresh, skip. ts: 1796814200901
+12-09 19:03:20.902 13975 CertMngThread I VA_AivsSDK-[AIVS 14561-CertMngThread] certManager: periodicCheck done, next check time:1799413694464
+12-09 19:03:20.902 13975 CertMngThread I VA_AivsSDK-[AIVS 14561-CertMngThread] certManager: send certmng status: CHECK_DONE_NO_REQUEST
+12-09 19:04:00.509 13975 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 19:04:00.510 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:04:00.512 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 19:04:00.512 13975 main I VA_V5Widget:TimeTableHelper: calcDayViewCourseInfo=INIT
+12-09 19:04:00.515 13975 main I VA_V5Widget:WidgetUIUpdate: =====sendOnlyRefreshWidget=====
+12-09 19:04:00.518 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:04:00.524 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:04:00.526 13975 main I VA_V5Widget:AbsTimeTableWidget: onReceive:action:com.miui.data.action.UPDATE_COURSE_DATA===class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget
+12-09 19:04:00.527 13975 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView====class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget===networkOnline=true
+12-09 19:04:00.527 13975 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========isLoading=false
+12-09 19:04:00.527 13975 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget==[50]
+12-09 19:04:00.535 13975 main I VA_V5Widget:RenderDayWidget: resetDayViewCourseWidget isSupportCleanAppWidget: true
+12-09 19:04:00.555 13975 main I VA_V5Widget:TimeTableHelper: refreshDayViewCourseData=
+12-09 19:04:00.555 13975 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 19:04:00.555 13975 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 19:04:00.555 13975 main I VA_V5Widget:RenderDayWidget: dayViewIsInvalidData: true
+12-09 19:04:00.555 13975 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 19:04:00.556 13975 main I VA_V5Widget:AbsTimeTableWidget: updateAppCourseWidget success
+12-09 19:04:00.556 13975 main I VA_V5Widget:TimeTableRender: notifyUpdateAppWidget isSupportCleanAppWidget: true
+12-09 19:04:00.563 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:04:00.566 13975 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 19:05:11.333 13975 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.SCREEN_ON===

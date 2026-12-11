@@ -1,0 +1,27 @@
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: none
+
+12-09 19:54:47.842 3398 RxComputationThreadPool-1 I VA_FestivalInfoHelper: syncFestivalInfo has synced
+12-09 19:54:47.842 3398 RxComputationThreadPool-1 I VA_CloudConfigInitializer: syncPersonalInfoMemoryData execute
+12-09 20:02:56.911 3398 Single_task_1 I VA_MemorySyncHelper: doSyncIfNeed , needSyncMemory = false , needSyncFavorite = false, needSyncPrivate = 1
+12-09 20:02:57.026 3398 Single_task_1 I VA_MemoryDataHelper: MemoryRoom generateDb() enter
+12-09 20:02:57.191 3398 Single_task_1 I VA_MemoryDataHelper: generateDb hasKey true
+12-09 20:02:57.197 3398 Single_task_1 I VA_MemoryDataHelper: MemoryRoom generateDb() finish
+12-09 20:02:58.306 3398 Single_task_1 I VA_MemoryReminderReportHelper: reportMemoryCreateDBEvent: PARAM_RESULT = success, tip = 255.246.4.1.44639 failReason = null
+12-09 20:02:58.309 3398 pool-18-thread-2 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 20:02:58.309 3398 pool-18-thread-2 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 20:02:58.309 3398 pool-18-thread-2 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 20:02:58.309 3398 pool-18-thread-2 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 20:02:58.309 3398 pool-18-thread-2 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 20:02:58.311 3398 Single_task_1 I VA_MemoryDbAccess: getTotalCount = 0
+12-09 20:02:58.311 3398 Single_task_1 I VA_MemorySyncHelper: needDeleteAll = true, hasSyncClear = true
+12-09 20:02:58.311 3398 Single_task_1 I VA_MemorySyncHelper: NO Need SyncMemory
+12-09 20:12:37.690 3398 Single_task_1 I VA_MemorySyncHelper: doSyncIfNeed , needSyncMemory = false , needSyncFavorite = false, needSyncPrivate = 1
+12-09 20:12:37.692 3398 Single_task_1 I VA_MemoryDbAccess: getTotalCount = 0
+12-09 20:12:37.693 3398 Single_task_1 I VA_MemorySyncHelper: needDeleteAll = true, hasSyncClear = true
+12-09 20:12:37.693 3398 Single_task_1 I VA_MemorySyncHelper: NO Need SyncMemory
+12-09 20:14:39.597 3398 main I VA_VAJobService: start job: 110004

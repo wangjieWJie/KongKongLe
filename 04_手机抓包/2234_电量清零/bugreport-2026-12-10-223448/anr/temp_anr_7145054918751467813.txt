@@ -1,0 +1,134 @@
+----- dumping pid: 15224 at 2021870225
+libdebuggerd_client: failed to read "/proc/15224/task/28652/wchan": No such file or directory
+libdebuggerd_client: failed to read "/proc/15224/task/28653/wchan": No such file or directory
+libdebuggerd_client: failed to read status response from tombstoned: timeout reached?
+
+----- Waiting Channels: pid 15224 at 2026-12-10 17:40:58.194926818+0800 -----
+Cmd line: com.jingdong.app.mall:widgetProcess
+
+sysTid=15224     state=R    0
+sysTid=15231     state=S    do_sigtimedwait
+sysTid=15232     state=R    0
+sysTid=15234     state=S    futex_wait_queue_me
+sysTid=15236     state=S    futex_wait_queue_me
+sysTid=15239     state=R    0
+sysTid=15240     state=R    0
+sysTid=15241     state=R    0
+sysTid=15242     state=S    futex_wait_queue_me
+sysTid=15243     state=S    futex_wait_queue_me
+sysTid=15244     state=R    0
+sysTid=15247     state=S    binder_wait_for_work
+sysTid=15248     state=S    do_epoll_wait
+sysTid=15268     state=S    futex_wait_queue_me
+sysTid=15276     state=S    do_epoll_wait
+sysTid=15279     state=S    do_epoll_wait
+sysTid=15280     state=S    binder_wait_for_work
+sysTid=15301     state=R    0
+sysTid=15320     state=S    do_epoll_wait
+sysTid=15321     state=S    eventfd_read
+sysTid=15329     state=S    futex_wait_queue_me
+sysTid=15355     state=R    0
+sysTid=15376     state=S    do_epoll_wait
+sysTid=15380     state=S    futex_wait_queue_me
+sysTid=15381     state=R    0
+sysTid=15382     state=R    0
+sysTid=15383     state=S    futex_wait_queue_me
+sysTid=15388     state=S    futex_wait_queue_me
+sysTid=15446     state=R    0
+sysTid=15447     state=S    do_epoll_wait
+sysTid=15448     state=S    futex_wait_queue_me
+sysTid=15449     state=R    0
+sysTid=15450     state=S    futex_wait_queue_me
+sysTid=15451     state=S    futex_wait_queue_me
+sysTid=15453     state=S    futex_wait_queue_me
+sysTid=15455     state=S    futex_wait_queue_me
+sysTid=15456     state=S    futex_wait_queue_me
+sysTid=15457     state=R    0
+sysTid=15458     state=S    futex_wait_queue_me
+sysTid=15877     state=S    futex_wait_queue_me
+sysTid=15884     state=S    futex_wait_queue_me
+sysTid=15889     state=R    0
+sysTid=22657     state=S    binder_wait_for_work
+sysTid=31534     state=S    binder_wait_for_work
+sysTid=32098     state=R    0
+sysTid=32564     state=S    binder_wait_for_work
+sysTid=600       state=S    futex_wait_queue_me
+sysTid=774       state=R    0
+sysTid=5034      state=S    binder_wait_for_work
+sysTid=5039      state=S    futex_wait_queue_me
+sysTid=10387     state=R    0
+sysTid=3282      state=S    binder_wait_for_work
+sysTid=3947      state=S    binder_wait_for_work
+sysTid=12365     state=R    0
+sysTid=28636     state=R    0
+sysTid=28642     state=R    0
+sysTid=28644     state=R    0
+sysTid=28649     state=S    futex_wait_queue_me
+
+----- end 15224 -----
+
+libdebuggerd_client: failed to read status response from tombstoned: Try again
+
+----- Waiting Channels: pid 15224 at 2026-12-10 17:41:08.209165588+0800 -----
+Cmd line: com.jingdong.app.mall:widgetProcess
+
+sysTid=15224     state=S    do_freezer_trap
+sysTid=15231     state=S    do_freezer_trap
+sysTid=15232     state=S    do_freezer_trap
+sysTid=15234     state=S    do_freezer_trap
+sysTid=15236     state=S    do_freezer_trap
+sysTid=15239     state=S    do_freezer_trap
+sysTid=15240     state=S    do_freezer_trap
+sysTid=15241     state=S    do_freezer_trap
+sysTid=15242     state=S    do_freezer_trap
+sysTid=15243     state=S    do_freezer_trap
+sysTid=15244     state=S    do_freezer_trap
+sysTid=15247     state=S    do_freezer_trap
+sysTid=15248     state=S    do_freezer_trap
+sysTid=15268     state=S    do_freezer_trap
+sysTid=15276     state=S    do_freezer_trap
+sysTid=15279     state=S    do_freezer_trap
+sysTid=15280     state=S    do_freezer_trap
+sysTid=15301     state=S    do_freezer_trap
+sysTid=15320     state=S    do_freezer_trap
+sysTid=15321     state=S    do_freezer_trap
+sysTid=15329     state=S    do_freezer_trap
+sysTid=15355     state=S    do_freezer_trap
+sysTid=15376     state=S    do_freezer_trap
+sysTid=15380     state=S    do_freezer_trap
+sysTid=15381     state=S    do_freezer_trap
+sysTid=15382     state=S    do_freezer_trap
+sysTid=15383     state=S    do_freezer_trap
+sysTid=15388     state=S    do_freezer_trap
+sysTid=15446     state=S    do_freezer_trap
+sysTid=15447     state=S    do_freezer_trap
+sysTid=15448     state=S    do_freezer_trap
+sysTid=15449     state=S    do_freezer_trap
+sysTid=15450     state=S    do_freezer_trap
+sysTid=15451     state=S    do_freezer_trap
+sysTid=15453     state=S    do_freezer_trap
+sysTid=15455     state=S    do_freezer_trap
+sysTid=15456     state=S    do_freezer_trap
+sysTid=15457     state=S    do_freezer_trap
+sysTid=15458     state=S    do_freezer_trap
+sysTid=15877     state=S    do_freezer_trap
+sysTid=15884     state=S    do_freezer_trap
+sysTid=15889     state=S    do_freezer_trap
+sysTid=22657     state=S    do_freezer_trap
+sysTid=31534     state=S    do_freezer_trap
+sysTid=32098     state=S    do_freezer_trap
+sysTid=32564     state=S    do_freezer_trap
+sysTid=600       state=S    do_freezer_trap
+sysTid=774       state=S    do_freezer_trap
+sysTid=5034      state=S    do_freezer_trap
+sysTid=5039      state=S    do_freezer_trap
+sysTid=10387     state=S    do_freezer_trap
+sysTid=3282      state=S    do_freezer_trap
+sysTid=3947      state=S    do_freezer_trap
+sysTid=12365     state=S    do_freezer_trap
+sysTid=28636     state=S    do_freezer_trap
+sysTid=28649     state=S    do_freezer_trap
+sysTid=29732     state=S    do_freezer_trap
+
+----- end 15224 -----
+

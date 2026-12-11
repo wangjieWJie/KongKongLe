@@ -1,0 +1,144 @@
+[2026-12-11 21:41:03] tick: Traceback (most recent call last):
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1152, in _tick
+    self._drain_results()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1184, in _drain_results
+    kind, which, payload = self.sampler.results.get_nowait()
+                           ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'S' object has no attribute 'results'
+
+[2026-12-11 21:41:03] tick: Traceback (most recent call last):
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1152, in _tick
+    self._drain_results()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1184, in _drain_results
+    kind, which, payload = self.sampler.results.get_nowait()
+                           ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'S' object has no attribute 'results'
+
+[2026-12-11 21:41:32] tick: Traceback (most recent call last):
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1155, in _tick
+    self._drain_results()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1187, in _drain_results
+    kind, which, payload = self.sampler.results.get_nowait()
+                           ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'S' object has no attribute 'results'
+
+[2026-12-11 21:41:32] tick: Traceback (most recent call last):
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1155, in _tick
+    self._drain_results()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1187, in _drain_results
+    kind, which, payload = self.sampler.results.get_nowait()
+                           ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'S' object has no attribute 'results'
+
+[2026-12-11 21:41:43] tick: Traceback (most recent call last):
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1155, in _tick
+    self._drain_results()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1187, in _drain_results
+    kind, which, payload = self.sampler.results.get_nowait()
+                           ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'S' object has no attribute 'results'
+
+[2026-12-11 21:41:43] tick: Traceback (most recent call last):
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1155, in _tick
+    self._drain_results()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1187, in _drain_results
+    kind, which, payload = self.sampler.results.get_nowait()
+                           ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'S' object has no attribute 'results'
+
+[2026-12-11 21:41:44] tick: Traceback (most recent call last):
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1155, in _tick
+    self._drain_results()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1187, in _drain_results
+    kind, which, payload = self.sampler.results.get_nowait()
+                           ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'S' object has no attribute 'results'
+
+[2026-12-11 21:41:59] tick: Traceback (most recent call last):
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1155, in _tick
+    self._drain_results()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1187, in _drain_results
+    kind, which, payload = self.sampler.results.get_nowait()
+                           ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'S' object has no attribute 'results'
+
+[2026-12-11 21:41:59] tick: Traceback (most recent call last):
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1155, in _tick
+    self._drain_results()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1187, in _drain_results
+    kind, which, payload = self.sampler.results.get_nowait()
+                           ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'S' object has no attribute 'results'
+
+[2026-12-11 21:42:00] tick: Traceback (most recent call last):
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1155, in _tick
+    self._drain_results()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1187, in _drain_results
+    kind, which, payload = self.sampler.results.get_nowait()
+                           ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'S' object has no attribute 'results'
+
+[2026-12-11 21:42:31] tick: Traceback (most recent call last):
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1155, in _tick
+    self._drain_results()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1187, in _drain_results
+    kind, which, payload = self.sampler.results.get_nowait()
+                           ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'S' object has no attribute 'results'
+
+[2026-12-11 21:42:31] tick: Traceback (most recent call last):
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1155, in _tick
+    self._drain_results()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1187, in _drain_results
+    kind, which, payload = self.sampler.results.get_nowait()
+                           ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'S' object has no attribute 'results'
+
+[2026-12-11 21:42:31] tick: Traceback (most recent call last):
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1155, in _tick
+    self._drain_results()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1187, in _drain_results
+    kind, which, payload = self.sampler.results.get_nowait()
+                           ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'S' object has no attribute 'results'
+
+[2026-12-11 21:51:33] tick: Traceback (most recent call last):
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1159, in _tick
+    self._drain_results()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1191, in _drain_results
+    kind, which, payload = self.sampler.results.get_nowait()
+                           ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'S' object has no attribute 'results'
+
+[2026-12-11 21:51:34] tick: Traceback (most recent call last):
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1159, in _tick
+    self._drain_results()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1191, in _drain_results
+    kind, which, payload = self.sampler.results.get_nowait()
+                           ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'S' object has no attribute 'results'
+
+[2026-12-11 21:51:34] tick: Traceback (most recent call last):
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1159, in _tick
+    self._drain_results()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Github\杂七杂八\控控乐\01_程序\watt_eye_pc.py", line 1191, in _drain_results
+    kind, which, payload = self.sampler.results.get_nowait()
+                           ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'S' object has no attribute 'results'
+

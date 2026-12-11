@@ -1,0 +1,1006 @@
+Model: null
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: null
+Voiceassist Version Code: 0
+DialogId: none
+
+12-08 23:59:57.082 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:00:07.085 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:00:17.089 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:00:27.094 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:00:37.098 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:00:47.101 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:00:57.103 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:01:07.107 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:01:17.111 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:01:27.116 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:01:37.118 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:01:47.120 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:01:57.124 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:02:07.127 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:02:17.131 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:02:27.137 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:02:37.139 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:02:47.140 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:02:57.146 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:03:07.152 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:03:17.156 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:03:27.159 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:03:37.161 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:03:47.163 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:03:57.164 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:04:07.166 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:04:17.169 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:04:27.171 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:04:37.173 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:04:47.175 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:04:57.180 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:05:07.184 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:05:17.190 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:05:27.192 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:05:37.195 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:05:47.199 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:05:57.203 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:06:07.208 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:06:17.211 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:06:27.215 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:06:37.217 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:06:47.222 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:06:57.227 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:07:07.228 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:07:17.231 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:07:27.233 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:07:37.235 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:07:47.239 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:07:57.245 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:08:07.248 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:08:17.252 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:08:27.254 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:08:37.260 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:08:47.263 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:08:57.265 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:09:07.269 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:09:17.273 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:09:27.278 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:09:37.283 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:09:47.287 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:09:57.290 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:10:07.294 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:10:17.295 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:10:27.299 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:10:37.302 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:10:47.306 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:10:57.309 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:11:07.312 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:11:17.317 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:11:27.321 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:11:37.324 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:11:47.328 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:11:57.330 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:12:07.333 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:12:17.338 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:12:27.342 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:12:37.345 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:12:47.349 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:12:57.355 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:13:07.360 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:13:17.365 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:13:27.367 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:13:37.371 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:13:47.374 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:13:57.376 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:14:07.381 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:14:17.383 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:14:27.388 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:14:37.390 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:14:47.392 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:14:57.394 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:15:07.400 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:15:17.405 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:15:27.409 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:15:37.412 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:15:47.418 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:15:57.424 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:16:07.429 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:16:17.433 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:16:27.435 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:16:37.438 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:16:47.443 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:16:57.449 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:17:07.453 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:17:17.458 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:17:27.460 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:17:37.466 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:17:47.471 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:17:57.475 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:18:07.479 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:18:17.481 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:18:27.486 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:18:37.491 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:18:47.494 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:18:57.498 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:19:07.503 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:19:17.506 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:19:27.511 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:19:37.512 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:19:47.518 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:19:57.522 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:20:07.525 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:20:17.529 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:20:27.536 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:20:37.538 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:20:47.540 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:20:57.543 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:21:07.546 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:21:17.550 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:21:27.553 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:21:37.557 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:21:47.559 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:21:57.564 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:22:07.566 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:22:17.571 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:22:27.573 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:22:37.578 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:22:47.583 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:22:57.586 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:23:07.590 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:23:17.594 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:23:27.599 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:23:37.601 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:23:47.606 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:23:57.608 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:24:07.611 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:24:17.616 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:24:27.618 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:24:37.624 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:24:47.626 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:24:57.628 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:25:07.633 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:25:17.639 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:25:27.645 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:25:37.647 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:25:47.652 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:25:57.655 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:25:59.035 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:25:59.035 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=taskSnapshot
+12-09 00:25:59.215 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:25:59.216 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=crossSafeArea
+12-09 00:25:59.278 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:25:59.278 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=toRecents
+12-09 00:25:59.788 5508 main I VA_AliveCore:MixMonitor: onReceive: action=android.intent.action.CLOSE_SYSTEM_DIALOGS
+12-09 00:25:59.788 5508 main I VA_AliveCore:MixMonitor: onReceive: reason=fs_gesture
+12-09 00:25:59.790 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:25:59.790 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=taskSnapshot
+12-09 00:25:59.952 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:25:59.952 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=crossSafeArea
+12-09 00:26:00.234 5508 main I VA_AliveCore:MixMonitor: onReceive: action=android.intent.action.CLOSE_SYSTEM_DIALOGS
+12-09 00:26:00.234 5508 main I VA_AliveCore:MixMonitor: onReceive: reason=fs_gesture
+12-09 00:26:00.234 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:26:00.234 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=toHome
+12-09 00:26:00.726 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:26:00.726 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=taskSnapshot
+12-09 00:26:00.842 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:26:00.842 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=crossSafeArea
+12-09 00:26:01.073 5508 main I VA_AliveCore:MixMonitor: onReceive: action=android.intent.action.CLOSE_SYSTEM_DIALOGS
+12-09 00:26:01.073 5508 main I VA_AliveCore:MixMonitor: onReceive: reason=fs_gesture
+12-09 00:26:01.073 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:26:01.073 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=toRecents
+12-09 00:26:07.657 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:26:17.662 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:26:20.098 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:26:20.098 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=taskSnapshot
+12-09 00:26:20.187 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:26:20.187 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=crossSafeArea
+12-09 00:26:20.187 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:26:20.187 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=toHome
+12-09 00:26:20.913 5508 main I VA_AliveCore:MixMonitor: onReceive: action=android.intent.action.CLOSE_SYSTEM_DIALOGS
+12-09 00:26:20.913 5508 main I VA_AliveCore:MixMonitor: onReceive: reason=fs_gesture
+12-09 00:26:27.665 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:26:34.277 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:26:34.277 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=taskSnapshot
+12-09 00:26:34.387 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:26:34.387 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=crossSafeArea
+12-09 00:26:34.402 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:26:34.402 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=toHome
+12-09 00:26:35.076 5508 main I VA_AliveCore:MixMonitor: onReceive: action=android.intent.action.CLOSE_SYSTEM_DIALOGS
+12-09 00:26:35.077 5508 main I VA_AliveCore:MixMonitor: onReceive: reason=fs_gesture
+12-09 00:26:37.667 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:26:47.670 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:26:57.674 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:27:07.678 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:27:17.683 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:27:27.688 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:27:37.692 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:27:47.697 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:27:57.700 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:28:07.704 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:28:10.663 5508 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.hicorenational.antifraud
+12-09 00:28:13.132 5508 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.tencent.wemeet.app
+12-09 00:28:14.142 5508 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.chinasofti.shanghaihuateng.jnmetroapp
+12-09 00:28:15.892 5508 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.yek.android.kfc.activitys
+12-09 00:28:16.975 5508 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.gbcom.gwifi.school
+12-09 00:28:17.706 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:28:27.711 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:28:37.715 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:28:47.716 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:28:57.720 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:29:07.724 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:29:14.051 5508 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.taobao.taobao
+12-09 00:29:14.055 5508 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:29:14.063 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=149;name=CoreAssistInteraction
+12-09 00:29:14.063 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:29:14.063 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:29:14.063 5508 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:29:14.064 5508 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{a890baf com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:29:14.064 5508 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:29:14.064 5508 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:29:14.065 5508 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:29:14.066 5508 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:29:14.066 5508 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:29:14.090 5508 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:29:14.097 5508 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796747354090 BootOn: true settingOn: true appOn: true
+12-09 00:29:14.185 5508 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:29:17.726 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:29:27.730 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:29:33.591 5508 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.xunmeng.pinduoduo
+12-09 00:29:33.591 5508 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:29:33.592 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=149;name=CoreAssistInteraction
+12-09 00:29:33.592 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:29:33.592 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:29:33.592 5508 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:29:33.593 5508 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{6437bbc com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:29:33.593 5508 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:29:33.593 5508 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:29:33.603 5508 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:29:33.605 5508 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:29:33.606 5508 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:29:33.609 5508 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:29:33.615 5508 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796747373609 BootOn: true settingOn: true appOn: true
+12-09 00:29:33.639 5508 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:29:37.737 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:29:47.740 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:29:57.742 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:30:07.744 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:30:17.745 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:30:18.370 5508 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.dragon.read
+12-09 00:30:18.378 5508 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:30:18.378 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=149;name=CoreAssistInteraction
+12-09 00:30:18.378 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:30:18.378 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:30:18.378 5508 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:30:18.386 5508 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{9d72745 com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:30:18.387 5508 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:30:18.387 5508 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:30:18.404 5508 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:30:18.440 5508 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:30:18.446 5508 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:30:18.471 5508 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:30:18.521 5508 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796747418471 BootOn: true settingOn: true appOn: true
+12-09 00:30:18.530 5508 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:30:21.473 5508 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.miui.home
+12-09 00:30:21.473 5508 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:30:21.473 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=149;name=CoreAssistInteraction
+12-09 00:30:21.473 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:30:21.473 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:30:21.473 5508 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:30:21.515 5508 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{2f0ee9a com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:30:21.515 5508 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:30:21.515 5508 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:30:21.539 5508 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:30:21.542 5508 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:30:21.542 5508 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:30:21.546 5508 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:30:21.607 5508 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796747421546 BootOn: true settingOn: true appOn: true
+12-09 00:30:21.616 5508 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:30:25.965 5508 main I VA_AliveJobService: start job: 111009
+12-09 00:30:25.998 5508 IO_task_40 I VA_AliveJobService: onStartCheckReportDatabase startTime less or equal 1796488225998
+12-09 00:30:26.074 5508 IO_task_40 I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: invalid Time: 1796747426074 BootOn: true settingOn: false appOn: false
+12-09 00:30:27.765 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:30:32.157 5508 main I VA_AliveJobService: start job: 111009
+12-09 00:30:32.157 5508 IO_task_40 I VA_AliveJobService: onStartCheckReportDatabase startTime less or equal 1796488232157
+12-09 00:30:32.158 5508 IO_task_40 I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: invalid Time: 1796747432158 BootOn: true settingOn: false appOn: false
+12-09 00:30:37.775 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:30:41.583 5508 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.jingdong.app.mall
+12-09 00:30:41.583 5508 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:30:41.583 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=149;name=CoreAssistInteraction
+12-09 00:30:41.583 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:30:41.583 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:30:41.583 5508 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:30:41.585 5508 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{9e58654 com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:30:41.585 5508 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:30:41.585 5508 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:30:41.585 5508 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:30:41.589 5508 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:30:41.600 5508 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:30:41.614 5508 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:30:41.624 5508 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796747441614 BootOn: true settingOn: true appOn: true
+12-09 00:30:41.709 5508 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:30:47.779 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:30:57.946 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:31:01.010 5508 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.deepseek.chat
+12-09 00:31:01.010 5508 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:31:01.010 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=149;name=CoreAssistInteraction
+12-09 00:31:01.010 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:31:01.010 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:31:01.010 5508 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:31:01.014 5508 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{e9ff9fd com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:31:01.014 5508 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:31:01.014 5508 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:31:01.015 5508 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:31:01.019 5508 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:31:01.023 5508 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:31:01.038 5508 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:31:01.051 5508 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796747461038 BootOn: true settingOn: true appOn: true
+12-09 00:31:01.144 5508 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:31:07.947 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:31:17.953 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:31:25.427 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:31:25.428 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=taskSnapshot
+12-09 00:31:25.612 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:31:25.612 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=toHome
+12-09 00:31:26.234 5508 main I VA_AliveCore:MixMonitor: onReceive: action=android.intent.action.CLOSE_SYSTEM_DIALOGS
+12-09 00:31:26.234 5508 main I VA_AliveCore:MixMonitor: onReceive: reason=fs_gesture
+12-09 00:31:27.955 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:31:37.961 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:31:47.964 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:31:57.969 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:32:07.973 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:32:17.975 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:32:27.978 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:32:37.984 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:32:47.986 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:32:57.989 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:33:07.992 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:33:17.996 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:33:18.070 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:33:18.070 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=closeWindow
+12-09 00:33:27.998 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:33:31.569 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:33:31.569 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=taskSnapshot
+12-09 00:33:31.660 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:33:31.660 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=toHome
+12-09 00:33:32.382 5508 main I VA_AliveCore:MixMonitor: onReceive: action=android.intent.action.CLOSE_SYSTEM_DIALOGS
+12-09 00:33:32.382 5508 main I VA_AliveCore:MixMonitor: onReceive: reason=fs_gesture
+12-09 00:33:37.999 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:33:48.007 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:33:58.008 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:34:08.010 5508 DefaultDispatcher-worker-6 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:34:18.011 5508 DefaultDispatcher-worker-6 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:34:28.023 5508 DefaultDispatcher-worker-6 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:34:38.025 5508 DefaultDispatcher-worker-6 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:34:48.027 5508 DefaultDispatcher-worker-6 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:34:58.032 5508 DefaultDispatcher-worker-6 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:35:02.685 5508 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.tencent.mm
+12-09 00:35:02.693 5508 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:35:02.722 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=149;name=CoreAssistInteraction
+12-09 00:35:02.722 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:35:02.722 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:35:02.722 5508 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:35:02.729 5508 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{ef6b6f2 com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:35:02.729 5508 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:35:02.729 5508 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:35:02.732 5508 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:35:02.734 5508 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:35:02.735 5508 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:35:02.801 5508 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:35:02.806 5508 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796747702801 BootOn: true settingOn: true appOn: true
+12-09 00:35:02.863 5508 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:35:05.604 5508 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.android.quicksearchbox
+12-09 00:35:05.604 5508 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:35:05.604 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=149;name=CoreAssistInteraction
+12-09 00:35:05.604 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:35:05.604 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:35:05.604 5508 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:35:05.607 5508 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{bf5d143 com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:35:05.607 5508 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:35:05.607 5508 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:35:05.608 5508 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:35:05.614 5508 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:35:05.614 5508 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:35:05.625 5508 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:35:05.668 5508 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796747705625 BootOn: true settingOn: true appOn: true
+12-09 00:35:05.740 5508 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:35:08.034 5508 DefaultDispatcher-worker-6 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:35:18.036 5508 DefaultDispatcher-worker-6 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:35:28.038 5508 DefaultDispatcher-worker-6 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:35:38.040 5508 DefaultDispatcher-worker-6 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:35:48.044 5508 DefaultDispatcher-worker-6 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:35:58.046 5508 DefaultDispatcher-worker-6 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:36:08.047 5508 DefaultDispatcher-worker-6 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:36:18.049 5508 DefaultDispatcher-worker-6 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:36:28.050 5508 DefaultDispatcher-worker-6 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:36:38.056 5508 DefaultDispatcher-worker-6 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:36:39.671 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:36:39.671 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=taskSnapshot
+12-09 00:36:39.671 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:36:39.671 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=crossSafeArea
+12-09 00:36:40.416 5508 main I VA_AliveCore:MixMonitor: onReceive: action=android.intent.action.CLOSE_SYSTEM_DIALOGS
+12-09 00:36:40.416 5508 main I VA_AliveCore:MixMonitor: onReceive: reason=fs_gesture
+12-09 00:36:40.416 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:36:40.416 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=finishRecentDirectly
+12-09 00:36:40.497 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:36:40.497 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=taskSnapshot
+12-09 00:36:40.498 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:36:40.498 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=crossSafeArea
+12-09 00:36:41.264 5508 main I VA_AliveCore:MixMonitor: onReceive: action=android.intent.action.CLOSE_SYSTEM_DIALOGS
+12-09 00:36:41.264 5508 main I VA_AliveCore:MixMonitor: onReceive: reason=fs_gesture
+12-09 00:36:41.264 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:36:41.264 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=finishRecentDirectly
+12-09 00:36:41.465 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:36:41.465 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=taskSnapshot
+12-09 00:36:41.511 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:36:41.511 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=crossSafeArea
+12-09 00:36:42.268 5508 main I VA_AliveCore:MixMonitor: onReceive: action=android.intent.action.CLOSE_SYSTEM_DIALOGS
+12-09 00:36:42.268 5508 main I VA_AliveCore:MixMonitor: onReceive: reason=fs_gesture
+12-09 00:36:42.268 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:36:42.268 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=finishRecentDirectly
+12-09 00:36:45.950 5508 main I VA_AliveCore:MixMonitor: onReceive: action=android.intent.action.CLOSE_SYSTEM_DIALOGS
+12-09 00:36:45.950 5508 main I VA_AliveCore:MixMonitor: onReceive: reason=homekey
+12-09 00:36:46.909 5508 main I VA_AliveCore:MixMonitor: onReceive: action=android.intent.action.CLOSE_SYSTEM_DIALOGS
+12-09 00:36:46.909 5508 main I VA_AliveCore:MixMonitor: onReceive: reason=homekey
+12-09 00:36:46.909 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:36:46.909 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=taskSnapshot
+12-09 00:36:46.916 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:36:46.916 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=crossSafeArea
+12-09 00:36:47.955 5508 main I VA_AliveCore:MixMonitor: onReceive: action=android.intent.action.CLOSE_SYSTEM_DIALOGS
+12-09 00:36:47.955 5508 main I VA_AliveCore:MixMonitor: onReceive: reason=fs_gesture
+12-09 00:36:47.955 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:36:47.955 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=toRecents
+12-09 00:36:48.058 5508 DefaultDispatcher-worker-6 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:36:53.098 5508 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.larus.nova
+12-09 00:36:53.133 5508 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:36:53.409 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=149;name=CoreAssistInteraction
+12-09 00:36:53.409 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:36:53.409 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:36:53.409 5508 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:36:53.409 5508 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{a3eb3c0 com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:36:53.409 5508 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:36:53.409 5508 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:36:53.409 5508 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:36:53.411 5508 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:36:53.411 5508 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:36:53.679 5508 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:36:53.682 5508 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796747813679 BootOn: true settingOn: true appOn: true
+12-09 00:36:54.308 5508 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:36:58.063 5508 DefaultDispatcher-worker-6 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:37:03.816 5508 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.miui.packageinstaller
+12-09 00:37:03.818 5508 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:37:03.820 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=149;name=CoreAssistInteraction
+12-09 00:37:03.820 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:37:03.820 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:37:03.820 5508 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:37:03.843 5508 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{df738f9 com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:37:03.843 5508 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:37:03.843 5508 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:37:03.846 5508 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:37:03.866 5508 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:37:03.872 5508 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:37:03.879 5508 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:37:03.910 5508 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796747823879 BootOn: true settingOn: true appOn: true
+12-09 00:37:03.948 5508 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:37:08.065 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:37:14.036 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:37:14.036 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=taskSnapshot
+12-09 00:37:14.149 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:37:14.149 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=crossSafeArea
+12-09 00:37:14.745 5508 main I VA_AliveCore:MixMonitor: onReceive: action=android.intent.action.CLOSE_SYSTEM_DIALOGS
+12-09 00:37:14.745 5508 main I VA_AliveCore:MixMonitor: onReceive: reason=fs_gesture
+12-09 00:37:14.745 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:37:14.745 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=toRecents
+12-09 00:37:18.067 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:37:28.069 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:37:38.071 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:37:48.074 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:37:58.075 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:38:08.076 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:38:18.078 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:38:28.081 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:38:38.094 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:38:48.098 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:38:48.805 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:38:48.805 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=taskSnapshot
+12-09 00:38:51.020 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:38:51.020 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=crossSafeArea
+12-09 00:38:51.148 5508 main I VA_AliveCore:MixMonitor: onReceive: action=android.intent.action.CLOSE_SYSTEM_DIALOGS
+12-09 00:38:51.148 5508 main I VA_AliveCore:MixMonitor: onReceive: reason=fs_gesture
+12-09 00:38:51.148 5508 main I VA_AliveCore:MixMonitor: onReceive: action=android.intent.action.CLOSE_SYSTEM_DIALOGS
+12-09 00:38:51.148 5508 main I VA_AliveCore:MixMonitor: onReceive: reason=homekey
+12-09 00:38:51.149 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:38:51.149 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=finishRecentDirectly
+12-09 00:38:51.149 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:38:51.149 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=taskSnapshot
+12-09 00:38:51.149 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:38:51.149 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=crossSafeArea
+12-09 00:38:51.829 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:38:51.829 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=finishRecentDirectly
+12-09 00:38:52.581 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:38:52.581 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=taskSnapshot
+12-09 00:38:52.695 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:38:52.695 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=crossSafeArea
+12-09 00:38:52.977 5508 main I VA_AliveCore:MixMonitor: onReceive: action=android.intent.action.CLOSE_SYSTEM_DIALOGS
+12-09 00:38:52.977 5508 main I VA_AliveCore:MixMonitor: onReceive: reason=fs_gesture
+12-09 00:38:52.977 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:38:52.977 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=toRecents
+12-09 00:38:58.104 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:39:08.108 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:39:18.238 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:39:21.074 5508 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.eg.android.AlipayGphone
+12-09 00:39:21.074 5508 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:39:21.081 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=149;name=CoreAssistInteraction
+12-09 00:39:21.081 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:39:21.081 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:39:21.081 5508 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:39:21.082 5508 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{f35503e com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:39:21.082 5508 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:39:21.082 5508 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:39:21.083 5508 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:39:21.092 5508 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:39:21.102 5508 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:39:21.112 5508 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:39:21.138 5508 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796747961112 BootOn: true settingOn: true appOn: true
+12-09 00:39:21.292 5508 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:39:27.297 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:39:27.297 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=taskSnapshot
+12-09 00:39:27.342 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:39:27.342 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=taskSnapshot
+12-09 00:39:28.061 5508 main I VA_AliveCore:MixMonitor: onReceive: action=android.intent.action.CLOSE_SYSTEM_DIALOGS
+12-09 00:39:28.061 5508 main I VA_AliveCore:MixMonitor: onReceive: reason=homekey
+12-09 00:39:28.061 5508 main I VA_AliveCore:MixMonitor: onReceive: action=android.intent.action.CLOSE_SYSTEM_DIALOGS
+12-09 00:39:28.061 5508 main I VA_AliveCore:MixMonitor: onReceive: reason=fs_gesture
+12-09 00:39:28.143 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:39:28.143 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=finishRecentDirectly
+12-09 00:39:28.143 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:39:28.144 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=finishRecentDirectly
+12-09 00:39:28.240 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:39:38.242 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:39:48.244 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:39:57.530 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:39:57.530 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=taskSnapshot
+12-09 00:39:57.559 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:39:57.559 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=crossSafeArea
+12-09 00:39:57.726 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:39:57.726 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=toRecents
+12-09 00:39:58.246 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:39:58.359 5508 main I VA_AliveCore:MixMonitor: onReceive: action=android.intent.action.CLOSE_SYSTEM_DIALOGS
+12-09 00:39:58.360 5508 main I VA_AliveCore:MixMonitor: onReceive: reason=fs_gesture
+12-09 00:40:08.248 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:40:18.252 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:40:21.057 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:40:21.057 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=taskSnapshot
+12-09 00:40:21.170 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:40:21.170 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=crossSafeArea
+12-09 00:40:21.502 5508 main I VA_AliveCore:MixMonitor: onReceive: action=android.intent.action.CLOSE_SYSTEM_DIALOGS
+12-09 00:40:21.502 5508 main I VA_AliveCore:MixMonitor: onReceive: reason=fs_gesture
+12-09 00:40:21.502 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change
+12-09 00:40:21.502 5508 main I VA_AliveCore:MixMonitor: onReceive: action=com.miui.fullscreen_state_change;stateName=toRecents
+12-09 00:40:28.254 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:40:38.260 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:40:48.266 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:40:53.968 5508 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.ss.android.ugc.aweme
+12-09 00:40:53.979 5508 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:40:53.988 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=149;name=CoreAssistInteraction
+12-09 00:40:53.989 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:40:53.989 5508 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:40:53.989 5508 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:40:53.993 5508 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{61a3e9f com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:40:53.993 5508 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:40:53.993 5508 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:40:53.994 5508 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:40:54.060 5508 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:40:54.074 5508 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:40:54.183 5508 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:40:54.186 5508 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796748054183 BootOn: true settingOn: true appOn: true
+12-09 00:40:54.206 5508 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:41:01.907 5508 DefaultDispatcher-worker-5 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:41:06.169 5508 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.miui.personalassistant
+Model: null
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: null
+Voiceassist Version Code: 0
+DialogId: none
+
+12-09 00:42:08.594 28452 Thread-7 E VA_AliveCore:CoreFileUtils: FileDelete err:/data/user/0/com.miui.voiceassist/app_resource_updated/core_alive_app_config.json
+12-09 00:42:08.594 28452 Thread-7 W VA_AliveCore:CoreFileUtils: delete local file failed:core_alive_app_config.json
+12-09 00:42:08.596 28452 Thread-7 E VA_AliveCore:CoreConfigManager: loadConfig aliveApp={com.xiaomi.xaee=AliveModel{cid='1', cname='C001', pkg='com.xiaomi.xaee', bindTimeout=3000, bindRetryCount=3, bindRetryFactor=0.5, linkTimeout=3000, linkRetryCount=3, linkRetryFactor=0.5, maxLaunchDelayTime=900000, step=[0, 60, 180, 300, 301], launchCountLimit={60=3, 180=4, 300=5, 301=0}, launchDelayTime={60=600000, 180=300000, 300=60000, 301=-1}, aliveWeight={60=0.5, 180=0.3, 300=0.2}, correctMaxTime=900, aliveLimit=3.0, aliveMaxValue=72.0}, com.xiaomi.aireco=AliveModel{cid='1', cname='C001', pkg='com.xiaomi.aireco', bindTimeout=3000, bindRetryCount=3, bindRetryFactor=0.5, linkTimeout=3000, linkRetryCount=3, linkRetryFactor=0.5, maxLaunchDelayTime=900000, step=[0, 60, 180, 300, 301], launchCountLimit={60=3, 180=4, 300=5, 301=0}, launchDelayTime={60=600000, 180=300000, 300=60000, 301=-1}, aliveWeight={60=0.5, 180=0.3, 300=0.2}, correctMaxTime=900, aliveLimit=3.0, aliveMaxValue=72.0}}
+12-09 00:42:08.596 28452 Thread-7 I VA_AliveCore:CoreConfigManager: loadCoreAliveConfig: alive duration:21
+12-09 00:42:08.626 28452 main I VA_CoreProcessUtils: setSystemInputGestureScreenRecognitionSettings set KEY_XIAOAI_RECOGNIZE_GESTURE_TYPE 0
+12-09 00:42:08.654 28452 main E VA_CoreProcessUtils: Failed to put system settings
+
+12-09 00:42:08.665 28452 main I VA_AliveCore:CoreAliveManager: register ......ready coreManager=null
+12-09 00:42:08.670 28452 main I VA_AiConn:ApkConstants: mis installed=false
+12-09 00:42:08.671 28452 main I VA_AiConn:ApkConstants: idm versionCode=4001276
+12-09 00:42:08.672 28452 main I VA_AiConn:ApkConstants: miui+ installed=true;support=true
+12-09 00:42:08.672 28452 main I VA_AiConn:ApkConstants: vCode=816;vName=V816
+12-09 00:42:10.683 28452 DefaultDispatcher-worker-3 I VA_AliveCore:AssistInteractionService: onReady: isDesktopSupportBack=false
+12-09 00:42:10.684 28452 DefaultDispatcher-worker-3 I VA_FG_ProcessMonitor: monitorProcesses: true
+12-09 00:42:10.732 28452 DefaultDispatcher-worker-3 I VA_PreferenceHelper:  getPermissionAllowInCoreProcess File exists 
+12-09 00:42:10.733 28452 main I VA_AliveCore:CoreManager: CoreManager construct
+12-09 00:42:10.743 28452 main W VA_AliveCore:shutdownReceiver: registerReceiver:26940937
+12-09 00:42:10.744 28452 DefaultDispatcher-worker-3 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:42:10.749 28452 main I VA_AliveCore:CoreAliveManager: register ......
+12-09 00:42:10.759 28452 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1000
+12-09 00:42:10.759 28452 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: registered begin:
+12-09 00:42:10.759 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=14385;name=CoreAssistInteraction
+12-09 00:42:10.764 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: app not install com.xiaomi.xaee
+12-09 00:42:10.773 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: bind mService = info delay = 3000
+12-09 00:42:10.773 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: bind mService = info pkg = com.xiaomi.aireco
+12-09 00:42:10.773 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: bind mService = info action = com.xiaomi.aireco.access.AiRecoAliveService
+12-09 00:42:10.773 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: bind mService = info final delay = 3000
+12-09 00:42:10.773 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: not contain com.xiaomi.aireco
+12-09 00:42:10.773 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:42:10.786 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{b6b8a2f com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:42:10.787 28452 CoreAssistInteraction I VA_AliveConnection: registerCarLinkStatusReceiver
+12-09 00:42:10.799 28452 CoreAssistInteraction I VA_AliveCore:CarLinkStatusPushReceiver: register
+12-09 00:42:10.844 28452 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:42:10.844 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:42:10.844 28452 CoreAssistInteraction W VA_AliveConnection: Not registered. no need unregister.
+12-09 00:42:10.844 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:42:10.846 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:42:10.846 28452 CoreAssistInteraction W VA_AliveConnection: Not registered. no need unregister.
+12-09 00:42:10.846 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:42:10.865 28452 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:42:10.874 28452 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796748130866 BootOn: true settingOn: true appOn: true
+12-09 00:42:10.925 28452 main I VA_AliveConnection: onServiceConnected name:ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:42:10.926 28452 main I VA_AliveCore:AliveReport: saveBindToReportDB startTime = 1796748130926
+12-09 00:42:10.933 28452 main I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796748130932 BootOn: true settingOn: true appOn: true
+12-09 00:42:13.775 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bind mService delay bind 3000
+12-09 00:42:13.776 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: toBind mService versionCode = 101017002;verCode=2
+12-09 00:42:13.777 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: toBind: source = CoreAliveManager
+12-09 00:42:13.778 28452 CoreAssistInteraction I VA_AliveCore:AbsCoreBindWatcher: initConfig
+12-09 00:42:13.778 28452 CoreAssistInteraction I VA_AliveCore:AiRecoCoreBindWatcher: bind source = CoreAliveManager
+12-09 00:42:13.778 28452 CoreAssistInteraction I VA_AliveCore:AiRecoCoreBindWatcher: bind value register
+12-09 00:42:13.784 28452 CoreAssistInteraction E VA_AliveCore:AiRecoCoreBindWatcher: onChange XIAOAI_AIRECO_ENABLE
+12-09 00:42:13.784 28452 CoreAssistInteraction I VA_AliveCore:AiRecoCoreBindWatcher: not need to bind
+12-09 00:42:13.789 28452 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.xiaomi.aireco Time: 1796748133784 BootOn: true settingOn: false appOn: true
+12-09 00:42:13.800 28452 CoreAssistInteraction I VA_AliveCore:AiRecoCoreBindWatcher: updateAliveInfo: connTime:0;connState:false;connAliveValue=0.0
+12-09 00:42:13.800 28452 CoreAssistInteraction I VA_AliveCore:AiRecoCoreBindWatcher: updateAliveInfo: correctMaxTime=900;aliveLimit=3.0;auto=true;pkg=com.xiaomi.aireco
+12-09 00:42:13.800 28452 CoreAssistInteraction I VA_AliveCore:AliveReport: updateAliveInfo: .......................com.xiaomi.aireco
+12-09 00:42:20.779 28452 DefaultDispatcher-worker-3 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:42:30.784 28452 DefaultDispatcher-worker-3 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:42:37.161 28452 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:42:37.161 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=14385;name=CoreAssistInteraction
+12-09 00:42:37.161 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:42:37.161 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:42:37.161 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:42:37.166 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{12db772 com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:42:37.166 28452 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:42:37.166 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:42:37.167 28452 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.netease.cloudmusic
+12-09 00:42:37.176 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:42:37.178 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:42:37.179 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:42:37.181 28452 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:42:37.207 28452 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796748157181 BootOn: true settingOn: true appOn: true
+12-09 00:42:37.235 28452 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:42:40.787 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:42:50.790 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:43:00.795 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:43:10.052 28452 DefaultDispatcher-worker-2 I VA_MAdviseHelper: Before loaded class count: 313
+12-09 00:43:10.800 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:43:20.866 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=false
+12-09 00:43:30.870 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:43:40.905 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:43:50.912 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:43:50.976 28452 main W VA_CoreBootReceiver: onReceive: ACTION_MEMORY_OPT
+12-09 00:43:50.979 28452 DefaultDispatcher-worker-2 I VA_MAdviseHelper: Before loaded class count: 316
+12-09 00:44:00.940 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:44:06.048 28452 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.phoenix.read
+12-09 00:44:06.048 28452 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:44:06.048 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=14385;name=CoreAssistInteraction
+12-09 00:44:06.048 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:44:06.048 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:44:06.048 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:44:06.050 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{7a5ee35 com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:44:06.050 28452 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:44:06.050 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:44:06.056 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:44:06.152 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:44:06.161 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:44:06.302 28452 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:44:06.327 28452 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796748246302 BootOn: true settingOn: true appOn: true
+12-09 00:44:06.515 28452 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:44:10.985 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:44:20.995 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:44:31.019 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:44:41.023 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:44:51.028 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:44:57.990 28452 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.tencent.hunyuan.app.chat
+12-09 00:44:57.990 28452 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:44:57.991 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=14385;name=CoreAssistInteraction
+12-09 00:44:57.991 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:44:57.991 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:44:57.991 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:44:57.999 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{238c2ca com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:44:57.999 28452 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:44:57.999 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:44:58.140 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:44:58.145 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:44:58.168 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:44:58.175 28452 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:44:58.182 28452 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796748298175 BootOn: true settingOn: true appOn: true
+12-09 00:44:58.535 28452 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:45:01.033 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:45:11.038 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:45:21.044 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:45:31.049 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:45:41.054 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:45:51.058 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:46:01.063 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:46:11.065 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:46:21.072 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:46:31.077 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:46:41.084 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:46:51.093 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:47:01.101 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:47:06.639 28452 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=tv.danmaku.bili
+12-09 00:47:06.640 28452 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:47:06.640 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=14385;name=CoreAssistInteraction
+12-09 00:47:06.664 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:47:06.664 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:47:06.664 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:47:06.676 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{fc0ac3b com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:47:06.676 28452 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:47:06.676 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:47:06.704 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:47:06.718 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:47:06.749 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:47:06.834 28452 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:47:07.021 28452 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796748426840 BootOn: true settingOn: true appOn: true
+12-09 00:47:07.520 28452 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:47:11.103 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:47:21.106 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:47:31.113 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:47:41.130 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:47:51.136 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:48:01.143 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:48:11.160 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:48:21.180 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:48:31.184 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:48:41.187 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:48:51.193 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:48:56.915 28452 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.tencent.mobileqq
+12-09 00:48:56.957 28452 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:48:56.957 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=14385;name=CoreAssistInteraction
+12-09 00:48:56.957 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:48:56.957 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:48:56.957 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:48:57.074 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{a257f58 com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:48:57.074 28452 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:48:57.074 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:48:57.114 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:48:57.286 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:48:57.317 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:48:57.336 28452 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:48:57.364 28452 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796748537336 BootOn: true settingOn: true appOn: true
+12-09 00:48:57.454 28452 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:49:01.196 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:49:11.198 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:49:21.213 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:49:31.232 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:49:41.238 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:49:43.631 28452 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.tmri.app.main
+12-09 00:49:43.632 28452 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:49:43.632 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=14385;name=CoreAssistInteraction
+12-09 00:49:43.638 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:49:43.638 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:49:43.638 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:49:43.640 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{4d438b1 com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:49:43.640 28452 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:49:43.640 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:49:43.641 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:49:43.645 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:49:43.646 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:49:43.661 28452 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:49:43.695 28452 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796748583662 BootOn: true settingOn: true appOn: true
+12-09 00:49:43.818 28452 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:49:51.240 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:50:01.242 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:50:11.248 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:50:17.901 28452 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=cn.wps.moffice_eng
+12-09 00:50:17.901 28452 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:50:17.901 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=14385;name=CoreAssistInteraction
+12-09 00:50:17.901 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:50:17.901 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:50:17.901 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:50:17.909 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{1884196 com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:50:17.909 28452 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:50:17.909 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:50:17.923 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:50:18.073 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:50:18.141 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:50:18.150 28452 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:50:18.161 28452 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796748618151 BootOn: true settingOn: true appOn: true
+12-09 00:50:18.194 28452 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:50:21.316 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:50:24.274 28452 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.k2tap.master
+12-09 00:50:24.274 28452 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:50:24.274 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=14385;name=CoreAssistInteraction
+12-09 00:50:24.274 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:50:24.274 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:50:24.274 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:50:24.279 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{b03d117 com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:50:24.279 28452 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:50:24.279 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:50:24.280 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:50:24.316 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:50:24.319 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:50:24.332 28452 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:50:24.352 28452 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796748624333 BootOn: true settingOn: true appOn: true
+12-09 00:50:24.409 28452 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:50:31.319 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:50:41.322 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:50:51.325 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:50:57.256 28452 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.tencent.karaoke
+12-09 00:50:57.256 28452 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:50:57.256 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=14385;name=CoreAssistInteraction
+12-09 00:50:57.256 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:50:57.256 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:50:57.256 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:50:57.259 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{91f3904 com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:50:57.260 28452 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:50:57.260 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:50:57.261 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:50:57.294 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:50:57.296 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:50:57.308 28452 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:50:57.339 28452 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796748657308 BootOn: true settingOn: true appOn: true
+12-09 00:50:57.378 28452 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:51:01.328 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:51:05.040 28452 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.xunmeng.pinduoduo
+12-09 00:51:05.041 28452 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:51:05.041 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=14385;name=CoreAssistInteraction
+12-09 00:51:05.041 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:51:05.041 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:51:05.041 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:51:05.064 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{2c2aeed com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:51:05.065 28452 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:51:05.065 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:51:05.070 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:51:05.086 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:51:05.103 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:51:05.157 28452 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:51:05.166 28452 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796748665157 BootOn: true settingOn: true appOn: true
+12-09 00:51:05.622 28452 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:51:11.331 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:51:21.333 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:51:31.339 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:51:33.209 28452 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.quark.browser
+12-09 00:51:33.228 28452 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:51:33.228 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=14385;name=CoreAssistInteraction
+12-09 00:51:33.228 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:51:33.228 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:51:33.228 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:51:33.260 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{67ee122 com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:51:33.260 28452 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:51:33.260 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:51:33.261 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:51:33.268 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:51:33.271 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:51:33.369 28452 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:51:33.410 28452 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796748693369 BootOn: true settingOn: true appOn: true
+12-09 00:51:33.542 28452 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:51:41.343 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:51:51.345 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:52:01.350 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:52:11.354 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:52:14.696 28452 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.xingin.xhs
+12-09 00:52:14.696 28452 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:52:14.696 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=14385;name=CoreAssistInteraction
+12-09 00:52:14.696 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:52:14.696 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:52:14.696 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:52:14.698 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{eea67b3 com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:52:14.698 28452 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:52:14.698 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:52:14.699 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:52:14.720 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:52:14.735 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:52:14.795 28452 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:52:14.921 28452 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796748734795 BootOn: true settingOn: true appOn: true
+12-09 00:52:15.337 28452 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:52:22.311 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:52:30.811 28452 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.mipay.wallet
+12-09 00:52:30.811 28452 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:52:30.811 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=14385;name=CoreAssistInteraction
+12-09 00:52:30.811 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:52:30.811 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:52:30.811 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:52:30.823 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{cd8e170 com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:52:30.823 28452 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:52:30.823 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:52:30.824 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:52:30.835 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:52:30.839 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:52:30.921 28452 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:52:30.958 28452 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796748750921 BootOn: true settingOn: true appOn: true
+12-09 00:52:31.068 28452 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:52:32.343 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:52:42.346 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:52:46.110 28452 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.iflytek.inputmethod
+12-09 00:52:46.110 28452 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:52:46.110 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=14385;name=CoreAssistInteraction
+12-09 00:52:46.110 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:52:46.110 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:52:46.110 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:52:46.113 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{9a84ce9 com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:52:46.113 28452 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:52:46.113 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:52:46.119 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:52:46.123 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:52:46.178 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:52:46.213 28452 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:52:46.246 28452 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796748766213 BootOn: true settingOn: true appOn: true
+12-09 00:52:46.283 28452 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:52:51.506 28452 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.mmbox.xbrowser.pro
+12-09 00:52:51.506 28452 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:52:51.507 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=14385;name=CoreAssistInteraction
+12-09 00:52:51.507 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:52:51.507 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:52:51.507 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:52:51.509 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{94ded6e com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:52:51.509 28452 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:52:51.509 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:52:51.516 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:52:51.519 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:52:51.521 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:52:51.526 28452 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:52:51.553 28452 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796748771526 BootOn: true settingOn: true appOn: true
+12-09 00:52:51.695 28452 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:52:52.348 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:53:02.133 28452 main I VA_AiConn:ApkConstants: isPhoneCarLinkApp packageName=com.xiaomi.xmsf
+12-09 00:53:02.133 28452 CoreAssistInteraction I VA_AliveCore:AbsCoreManager: msg.what = 1003
+12-09 00:53:02.133 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: bind thread:id=14385;name=CoreAssistInteraction
+12-09 00:53:02.133 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:53:02.133 28452 CoreAssistInteraction E VA_AliveCore:CoreManager: not target app
+12-09 00:53:02.133 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps:com.miui.voicetrigger
+12-09 00:53:02.208 28452 CoreAssistInteraction I VA_AliveCore:CoreManager: bindAliveServiceApps: services:[ResolveInfo{599cc0f com.miui.voicetrigger/.VoiceTriggerService m=0x108000 userHandle=null}]
+12-09 00:53:02.208 28452 CoreAssistInteraction W VA_AliveConnection: startBind
+12-09 00:53:02.209 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:53:02.210 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:53:02.222 28452 CoreAssistInteraction I VA_AliveConnection: begin unregister
+12-09 00:53:02.223 28452 CoreAssistInteraction I VA_AliveConnection: begin register
+12-09 00:53:02.227 28452 CoreAssistInteraction W VA_AliveConnection: isMeetBindCondition, voiceWakeUpEnable=true, isEnabled=true, isSystemUser=true, isPowerSuperMode=false, shouldBind=true
+12-09 00:53:02.304 28452 CoreAssistInteraction I VA_AliveCore:AliveReport: saveStatusTimeToReportDB serviceName: com.miui.voicetrigger Time: 1796748782227 BootOn: true settingOn: true appOn: true
+12-09 00:53:02.324 28452 CoreAssistInteraction W VA_AliveConnection: service is connected: ComponentInfo{com.miui.voicetrigger/com.miui.voicetrigger.VoiceTriggerService}
+12-09 00:53:02.353 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:53:12.359 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:53:22.367 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:53:33.745 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:53:43.751 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:53:53.759 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:54:03.764 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:54:13.771 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:54:23.775 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:54:33.781 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:54:43.788 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:54:53.792 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:55:03.799 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:55:13.803 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:55:23.809 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:55:33.815 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:55:43.821 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:55:53.828 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:56:03.867 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:56:13.872 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:56:23.879 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:56:33.884 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:56:43.891 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:56:53.895 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:57:03.901 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:57:13.908 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:57:23.916 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:57:33.923 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:57:43.929 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:57:53.935 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:58:03.942 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:58:13.948 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:58:23.955 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:58:33.962 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:58:43.969 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:58:53.976 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:59:03.983 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:59:13.990 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:59:23.997 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true
+12-09 00:59:35.948 28452 DefaultDispatcher-worker-2 I VA_AliveCore:AssistInteractionService: onProcessChanged: processName=com.miui.voiceassist;isRunning=true

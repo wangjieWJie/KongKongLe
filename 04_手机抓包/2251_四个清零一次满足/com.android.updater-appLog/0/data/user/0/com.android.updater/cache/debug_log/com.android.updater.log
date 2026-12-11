@@ -1,0 +1,1193 @@
+2026-12-08 16:54:16,453 - [ERROR::com.android.updater] - DailyCheckJobService: onStartJob: DailyCheckJobService 100
+2026-12-08 16:54:16,487 - [INFO::com.android.updater] - UpdateDownloader: UpdateDownloader: init HandlerThread
+2026-12-08 16:54:16,490 - [INFO::com.android.updater] - ApexDownloader: ApexDownloader: init HandlerThread
+2026-12-08 16:54:16,492 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 1,showRedDot:-1
+2026-12-08 16:54:16,492 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 9,showRedDot:-1
+2026-12-08 16:54:16,493 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 2,showRedDot:-1
+2026-12-08 16:54:16,493 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 12,showRedDot:-1
+2026-12-08 16:54:16,494 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 11,showRedDot:-1
+2026-12-08 16:54:16,494 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 3,showRedDot:-1
+2026-12-08 16:54:16,547 - [ERROR::com.android.updater] - TAG: getGentleNoticeFromJson: {"text":"<p>注意事项<\/p> <li>&#160;系统更新时不会删除任何用户数据，但建议您在更新前做好数据备份<\/li> <li>&#160;软件更新包会在更新完成后自动删除，不会占用您的存储空间<\/li><li>&#160;更新后，为提升使用体验，系统会在后台进行一系列深度优化，期间设备可能出现发热、耗电增加等情况，属于正常现象，此现象将在 1 ~ 3 天内自行恢复<\/li> <li>&#160;在使用过程中遇到任何问题，可以通过“服务与反馈”应用寻求帮助、进行问题反馈<\/li> <li>&#160;更多小米澎湃OS使用技巧，欢迎进入社区讨论<\/li>"}
+2026-12-08 16:54:16,547 - [ERROR::com.android.updater] - updateInfo: UpdateInfo:configObj: {"focusNotify":1,"demoForceUpgrade":null}
+2026-12-08 16:54:16,583 - [ERROR::com.android.updater] - TAG: getGentleNoticeFromJson: {"text":"<p>注意事项<\/p> <li>&#160;系统更新时不会删除任何用户数据，但建议您在更新前做好数据备份<\/li> <li>&#160;软件更新包会在更新完成后自动删除，不会占用您的存储空间<\/li><li>&#160;更新后，为提升使用体验，系统会在后台进行一系列深度优化，期间设备可能出现发热、耗电增加等情况，属于正常现象，此现象将在 1 ~ 3 天内自行恢复<\/li> <li>&#160;在使用过程中遇到任何问题，可以通过“服务与反馈”应用寻求帮助、进行问题反馈<\/li> <li>&#160;更多小米澎湃OS使用技巧，欢迎进入社区讨论<\/li>"}
+2026-12-08 16:54:16,583 - [ERROR::com.android.updater] - updateInfo: UpdateInfo:configObj: {"focusNotify":1,"demoForceUpgrade":null}
+2026-12-08 16:54:16,584 - [ERROR::com.android.updater] - Updater2: mRunningUpdateFile:null
+2026-12-08 16:54:16,584 - [ERROR::com.android.updater] - Updater2: mRunningUpdateUri:null
+2026-12-08 16:54:16,584 - [ERROR::com.android.updater] - Updater2: hasRebooted: 1793187286000installedboottime: 1750132240000
+2026-12-08 16:54:16,584 - [INFO::com.android.updater] - Updater2: Updater2: ReadBigVersionData lastInstalledStr is empty?: true
+2026-12-08 16:54:16,584 - [INFO::com.android.updater] - Updater2: readBigVersionData: big_version_update_json null
+2026-12-08 16:54:16,585 - [INFO::com.android.updater] - Updater2: setCurrentState: change from 0 to0
+2026-12-08 16:54:16,585 - [ERROR::com.android.updater] - Updater2: restoreCurrentState mState = 0
+2026-12-08 16:54:16,587 - [INFO::com.android.updater] - UpdateService: onStartCommand: 1
+2026-12-08 16:54:16,587 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-08 16:54:16,620 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796641872874
+2026-12-08 16:54:16,620 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796652705074
+2026-12-08 16:54:16,667 - [INFO::com.android.updater] - UpdateService: onDestroy
+2026-12-08 16:54:16,667 - [ERROR::com.android.updater] - Updater2: release: 
+2026-12-09 00:30:24,918 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-09 00:30:25,038 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-09 00:30:25,040 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-09 00:30:25,093 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-09 00:30:25,192 - [INFO::com.android.updater] - UpdateDownloader: UpdateDownloader: init HandlerThread
+2026-12-09 00:30:25,211 - [INFO::com.android.updater] - ApexDownloader: ApexDownloader: init HandlerThread
+2026-12-09 00:30:25,250 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 1,showRedDot:-1
+2026-12-09 00:30:25,255 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 9,showRedDot:-1
+2026-12-09 00:30:25,262 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 2,showRedDot:-1
+2026-12-09 00:30:25,263 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 12,showRedDot:-1
+2026-12-09 00:30:25,263 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 11,showRedDot:-1
+2026-12-09 00:30:25,264 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 3,showRedDot:-1
+2026-12-09 00:30:25,699 - [ERROR::com.android.updater] - TAG: getGentleNoticeFromJson: {"text":"<p>注意事项<\/p> <li>&#160;系统更新时不会删除任何用户数据，但建议您在更新前做好数据备份<\/li> <li>&#160;软件更新包会在更新完成后自动删除，不会占用您的存储空间<\/li><li>&#160;更新后，为提升使用体验，系统会在后台进行一系列深度优化，期间设备可能出现发热、耗电增加等情况，属于正常现象，此现象将在 1 ~ 3 天内自行恢复<\/li> <li>&#160;在使用过程中遇到任何问题，可以通过“服务与反馈”应用寻求帮助、进行问题反馈<\/li> <li>&#160;更多小米澎湃OS使用技巧，欢迎进入社区讨论<\/li>"}
+2026-12-09 00:30:25,712 - [ERROR::com.android.updater] - updateInfo: UpdateInfo:configObj: {"focusNotify":1,"demoForceUpgrade":null}
+2026-12-09 00:30:26,193 - [ERROR::com.android.updater] - TAG: getGentleNoticeFromJson: {"text":"<p>注意事项<\/p> <li>&#160;系统更新时不会删除任何用户数据，但建议您在更新前做好数据备份<\/li> <li>&#160;软件更新包会在更新完成后自动删除，不会占用您的存储空间<\/li><li>&#160;更新后，为提升使用体验，系统会在后台进行一系列深度优化，期间设备可能出现发热、耗电增加等情况，属于正常现象，此现象将在 1 ~ 3 天内自行恢复<\/li> <li>&#160;在使用过程中遇到任何问题，可以通过“服务与反馈”应用寻求帮助、进行问题反馈<\/li> <li>&#160;更多小米澎湃OS使用技巧，欢迎进入社区讨论<\/li>"}
+2026-12-09 00:30:26,194 - [ERROR::com.android.updater] - updateInfo: UpdateInfo:configObj: {"focusNotify":1,"demoForceUpgrade":null}
+2026-12-09 00:30:26,197 - [ERROR::com.android.updater] - Updater2: mRunningUpdateFile:null
+2026-12-09 00:30:26,197 - [ERROR::com.android.updater] - Updater2: mRunningUpdateUri:null
+2026-12-09 00:30:26,197 - [ERROR::com.android.updater] - Updater2: hasRebooted: 1793187286000installedboottime: 1750132240000
+2026-12-09 00:30:26,197 - [INFO::com.android.updater] - Updater2: Updater2: ReadBigVersionData lastInstalledStr is empty?: true
+2026-12-09 00:30:26,197 - [INFO::com.android.updater] - Updater2: readBigVersionData: big_version_update_json null
+2026-12-09 00:30:26,197 - [INFO::com.android.updater] - Updater2: setCurrentState: change from 0 to0
+2026-12-09 00:30:26,198 - [ERROR::com.android.updater] - Updater2: restoreCurrentState mState = 0
+2026-12-09 00:30:26,211 - [INFO::com.android.updater] - UpdateService: onStartCommand: 35
+2026-12-09 00:30:26,211 - [INFO::com.android.updater] - UpdateService: isEnableDownloadThisTime:false
+2026-12-09 00:30:26,218 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-09 00:30:26,218 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:0,mABDownloadType:-1
+2026-12-09 00:30:26,222 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-09 00:30:26,407 - [INFO::com.android.updater] - Updater2: setCurrentState: change from 0 to1
+2026-12-09 00:30:26,409 - [INFO::com.android.updater] - UpdateService: onStartCommand: 35
+2026-12-09 00:30:26,409 - [INFO::com.android.updater] - UpdateService: isEnableDownloadThisTime:false
+2026-12-09 00:30:26,409 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-09 00:30:26,409 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:1,mABDownloadType:-1
+2026-12-09 00:30:26,422 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-09 00:30:26,549 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796641872874
+2026-12-09 00:30:26,549 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796747426244
+2026-12-09 00:30:26,669 - [INFO::com.android.updater] - UpdaterUtils: getChannel from setting: normal
+2026-12-09 00:30:26,756 - [INFO::com.android.updater] - UpdateChecker: previewPlan: false
+2026-12-09 00:30:26,765 - [INFO::com.android.updater] - UpdateChecker: av: 888,av2:8.8.8,cv:OS2.0.6.0.ULKCNXM
+2026-12-09 00:30:42,929 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-09 00:30:43,071 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-09 00:30:43,091 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-09 00:30:43,119 - [INFO::com.android.updater] - UpdateService: onStartCommand: 35
+2026-12-09 00:30:43,119 - [INFO::com.android.updater] - UpdateService: isEnableDownloadThisTime:false
+2026-12-09 00:30:43,145 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-09 00:30:43,145 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:1,mABDownloadType:-1
+2026-12-09 00:30:43,146 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-09 00:30:43,194 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-09 00:30:43,326 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796641872874
+2026-12-09 00:30:43,326 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796747426423
+2026-12-09 00:30:43,516 - [INFO::com.android.updater] - UpdateService: onStartCommand: 35
+2026-12-09 00:30:43,517 - [INFO::com.android.updater] - UpdateService: isEnableDownloadThisTime:false
+2026-12-09 00:30:43,517 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-09 00:30:43,517 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:1,mABDownloadType:-1
+2026-12-09 00:30:43,520 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-09 00:30:43,570 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796641872874
+2026-12-09 00:30:43,570 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796747443155
+2026-12-09 00:30:44,825 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-09 00:30:44,825 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-09 00:30:44,825 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-09 00:30:44,867 - [INFO::com.android.updater] - UpdateService: onStartCommand: 35
+2026-12-09 00:30:44,867 - [INFO::com.android.updater] - UpdateService: isEnableDownloadThisTime:false
+2026-12-09 00:30:44,918 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-09 00:30:44,919 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:1,mABDownloadType:-1
+2026-12-09 00:30:44,921 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-09 00:30:44,930 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-09 00:30:45,085 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796641872874
+2026-12-09 00:30:45,085 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796747443535
+2026-12-09 00:30:45,567 - [INFO::com.android.updater] - UpdateService: onStartCommand: 35
+2026-12-09 00:30:45,567 - [INFO::com.android.updater] - UpdateService: isEnableDownloadThisTime:false
+2026-12-09 00:30:45,567 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-09 00:30:45,567 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:1,mABDownloadType:-1
+2026-12-09 00:30:45,576 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-09 00:30:45,736 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796641872874
+2026-12-09 00:30:45,736 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796747444979
+2026-12-09 00:30:45,865 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-09 00:30:45,870 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-09 00:30:45,876 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-09 00:30:45,899 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-09 00:30:45,910 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:1,mABDownloadType:-1
+2026-12-09 00:30:45,912 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-09 00:30:45,924 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-09 00:30:46,537 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796641872874
+2026-12-09 00:30:46,538 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796747445585
+2026-12-09 00:30:47,187 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-09 00:30:47,187 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:1,mABDownloadType:-1
+2026-12-09 00:30:47,189 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-09 00:30:47,300 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796641872874
+2026-12-09 00:30:47,310 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796747445937
+2026-12-09 00:30:48,011 - [INFO::com.android.updater] - Updater2: onCheckFinish who:2 2 null
+2026-12-09 00:30:48,023 - [INFO::com.android.updater] - Updater2: setCurrentState: change from 1 to0
+2026-12-09 00:30:48,023 - [INFO::com.android.updater] - VersionUtils: checkOtaType: origin romType is 1
+2026-12-09 00:30:48,217 - [INFO::com.android.updater] - UpdateService: onDestroy
+2026-12-09 00:30:48,217 - [ERROR::com.android.updater] - Updater2: release: 
+2026-12-09 00:30:49,940 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-09 00:30:49,940 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-09 00:30:49,941 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-09 00:30:50,023 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-09 00:30:50,098 - [INFO::com.android.updater] - UpdateDownloader: UpdateDownloader: init HandlerThread
+2026-12-09 00:30:50,537 - [INFO::com.android.updater] - ApexDownloader: ApexDownloader: init HandlerThread
+2026-12-09 00:30:50,589 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 1,showRedDot:-1
+2026-12-09 00:30:50,612 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 9,showRedDot:-1
+2026-12-09 00:30:50,629 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 2,showRedDot:-1
+2026-12-09 00:30:50,637 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 12,showRedDot:-1
+2026-12-09 00:30:50,647 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 11,showRedDot:-1
+2026-12-09 00:30:50,659 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 3,showRedDot:-1
+2026-12-09 00:30:50,905 - [ERROR::com.android.updater] - TAG: getGentleNoticeFromJson: {"text":"<p>注意事项<\/p> <li>&#160;系统更新时不会删除任何用户数据，但建议您在更新前做好数据备份<\/li> <li>&#160;软件更新包会在更新完成后自动删除，不会占用您的存储空间<\/li><li>&#160;更新后，为提升使用体验，系统会在后台进行一系列深度优化，期间设备可能出现发热、耗电增加等情况，属于正常现象，此现象将在 1 ~ 3 天内自行恢复<\/li> <li>&#160;在使用过程中遇到任何问题，可以通过“服务与反馈”应用寻求帮助、进行问题反馈<\/li> <li>&#160;更多小米澎湃OS使用技巧，欢迎进入社区讨论<\/li>"}
+2026-12-09 00:30:50,907 - [ERROR::com.android.updater] - updateInfo: UpdateInfo:configObj: {"focusNotify":1,"demoForceUpgrade":null}
+2026-12-09 00:30:51,793 - [ERROR::com.android.updater] - TAG: getGentleNoticeFromJson: {"text":"<p>注意事项<\/p> <li>&#160;系统更新时不会删除任何用户数据，但建议您在更新前做好数据备份<\/li> <li>&#160;软件更新包会在更新完成后自动删除，不会占用您的存储空间<\/li><li>&#160;更新后，为提升使用体验，系统会在后台进行一系列深度优化，期间设备可能出现发热、耗电增加等情况，属于正常现象，此现象将在 1 ~ 3 天内自行恢复<\/li> <li>&#160;在使用过程中遇到任何问题，可以通过“服务与反馈”应用寻求帮助、进行问题反馈<\/li> <li>&#160;更多小米澎湃OS使用技巧，欢迎进入社区讨论<\/li>"}
+2026-12-09 00:30:51,794 - [ERROR::com.android.updater] - updateInfo: UpdateInfo:configObj: {"focusNotify":1,"demoForceUpgrade":null}
+2026-12-09 00:30:51,797 - [ERROR::com.android.updater] - Updater2: mRunningUpdateFile:null
+2026-12-09 00:30:51,798 - [ERROR::com.android.updater] - Updater2: mRunningUpdateUri:null
+2026-12-09 00:30:51,798 - [ERROR::com.android.updater] - Updater2: hasRebooted: 1793187286000installedboottime: 1750132240000
+2026-12-09 00:30:51,944 - [INFO::com.android.updater] - Updater2: Updater2: ReadBigVersionData lastInstalledStr is empty?: true
+2026-12-09 00:30:51,944 - [INFO::com.android.updater] - Updater2: readBigVersionData: big_version_update_json null
+2026-12-09 00:30:51,944 - [INFO::com.android.updater] - Updater2: setCurrentState: change from 0 to0
+2026-12-09 00:30:51,944 - [ERROR::com.android.updater] - Updater2: restoreCurrentState mState = 0
+2026-12-09 00:30:51,946 - [INFO::com.android.updater] - UpdateService: onStartCommand: 35
+2026-12-09 00:30:52,068 - [INFO::com.android.updater] - UpdateService: isEnableDownloadThisTime:false
+2026-12-09 00:30:52,069 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-09 00:30:52,069 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:0,mABDownloadType:-1
+2026-12-09 00:30:52,105 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-09 00:30:52,954 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796641872874
+2026-12-09 00:30:52,954 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796747447189
+2026-12-09 00:30:53,402 - [INFO::com.android.updater] - UpdateService: onStartCommand: 35
+2026-12-09 00:30:53,402 - [INFO::com.android.updater] - UpdateService: isEnableDownloadThisTime:false
+2026-12-09 00:30:53,403 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-09 00:30:53,403 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:0,mABDownloadType:-1
+2026-12-09 00:30:53,404 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-09 00:30:53,512 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796641872874
+2026-12-09 00:30:53,512 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796747452141
+2026-12-09 00:39:13,496 - [INFO::com.android.updater] - AccountChangedReceiver: onReceive: android.accounts.LOGIN_ACCOUNTS_CHANGED
+2026-12-09 00:39:13,558 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 5,showRedDot:-1
+2026-12-09 00:42:28,668 - [INFO::com.android.updater] - AccountChangedReceiver: onReceive: android.accounts.LOGIN_ACCOUNTS_CHANGED
+2026-12-09 00:42:28,682 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 5,showRedDot:-1
+2026-12-09 00:54:18,460 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-09 00:54:18,466 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-09 00:54:18,693 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-09 00:54:18,693 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:0,mABDownloadType:-1
+2026-12-09 00:54:19,443 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-09 00:54:19,444 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-09 00:54:19,587 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-09 00:54:19,588 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:0,mABDownloadType:-1
+2026-12-09 00:54:19,594 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-09 00:54:20,743 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796641872874
+2026-12-09 00:54:20,743 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796747453406
+2026-12-09 00:54:21,121 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-09 00:54:21,122 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-09 00:54:21,139 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-09 00:54:21,172 - [INFO::com.android.updater] - UpdateService: onStartCommand: 35
+2026-12-09 00:54:21,172 - [INFO::com.android.updater] - UpdateService: isEnableDownloadThisTime:false
+2026-12-09 00:54:21,198 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-09 00:54:21,199 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:0,mABDownloadType:-1
+2026-12-09 00:54:21,200 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-09 00:54:21,203 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-09 00:54:21,860 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796641872874
+2026-12-09 00:54:21,863 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796748859613
+2026-12-09 00:54:22,062 - [INFO::com.android.updater] - UpdateService: onStartCommand: 35
+2026-12-09 00:54:22,062 - [INFO::com.android.updater] - UpdateService: isEnableDownloadThisTime:false
+2026-12-09 00:54:22,063 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-09 00:54:22,063 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:0,mABDownloadType:-1
+2026-12-09 00:54:22,065 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-09 00:54:22,188 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796641872874
+2026-12-09 00:54:22,188 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796748861205
+2026-12-09 05:31:14,261 - [ERROR::com.android.updater] - DailyCheckJobService: onStartJob: DailyCheckJobService 102
+2026-12-09 05:31:14,291 - [INFO::com.android.updater] - UpdateService: onStartCommand: 1
+2026-12-09 05:31:14,291 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-09 05:31:14,362 - [INFO::com.android.updater] - Updater2: setCurrentState: change from 0 to1
+2026-12-09 05:31:14,377 - [INFO::com.android.updater] - UpdaterUtils: getChannel from setting: normal
+2026-12-09 05:31:14,402 - [INFO::com.android.updater] - UpdateChecker: previewPlan: false
+2026-12-09 05:31:14,403 - [INFO::com.android.updater] - UpdateChecker: av: 888,av2:8.8.8,cv:OS2.0.6.0.ULKCNXM
+2026-12-09 05:31:15,252 - [ERROR::com.android.updater] - UpdateChecker: checkUpdateInfo: https://update.miui.com/updates/miotaV3.php
+2026-12-09 05:31:15,342 - [ERROR::com.android.updater] - TAG: getGentleNoticeFromJson: {"text":"<p>注意事项<\/p> <li>&#160;系统更新时不会删除任何用户数据，但建议您在更新前做好数据备份<\/li> <li>&#160;软件更新包会在更新完成后自动删除，不会占用您的存储空间<\/li><li>&#160;更新后，为提升使用体验，系统会在后台进行一系列深度优化，期间设备可能出现发热、耗电增加等情况，属于正常现象，此现象将在 1 ~ 3 天内自行恢复<\/li> <li>&#160;在使用过程中遇到任何问题，可以通过“服务与反馈”应用寻求帮助、进行问题反馈<\/li> <li>&#160;更多小米澎湃OS使用技巧，欢迎进入社区讨论<\/li>"}
+2026-12-09 05:31:15,343 - [ERROR::com.android.updater] - updateInfo: UpdateInfo:configObj: {"focusNotify":1,"demoForceUpgrade":null}
+2026-12-09 05:31:15,369 - [INFO::com.android.updater] - UpdaterUtils: getChannel from setting: normal
+2026-12-09 05:31:15,381 - [INFO::com.android.updater] - UpdateChecker: previewPlan: false
+2026-12-09 05:31:15,381 - [INFO::com.android.updater] - UpdateChecker: av: 888,av2:8.8.8,cv:OS2.0.6.0.ULKCNXM
+2026-12-09 05:31:17,151 - [ERROR::com.android.updater] - UpdateChecker: checkUpdateInfo: https://update.miui.com/updates/miotaV3.php
+2026-12-09 05:31:17,255 - [ERROR::com.android.updater] - TAG: getGentleNoticeFromJson: {"text":"<p>注意事项<\/p> <li>&#160;系统更新时不会删除任何用户数据，但建议您在更新前做好数据备份<\/li> <li>&#160;软件更新包会在更新完成后自动删除，不会占用您的存储空间<\/li><li>&#160;更新后，为提升使用体验，系统会在后台进行一系列深度优化，期间设备可能出现发热、耗电增加等情况，属于正常现象，此现象将在 1 ~ 3 天内自行恢复<\/li> <li>&#160;在使用过程中遇到任何问题，可以通过“服务与反馈”应用寻求帮助、进行问题反馈<\/li> <li>&#160;更多小米澎湃OS使用技巧，欢迎进入社区讨论<\/li>"}
+2026-12-09 05:31:17,255 - [ERROR::com.android.updater] - updateInfo: UpdateInfo:configObj: {"focusNotify":1,"demoForceUpgrade":null}
+2026-12-09 05:31:17,258 - [INFO::com.android.updater] - Updater2: onCheckFinish who:2 0 UpdateInfo {
+  userLevel: 9
+  mirrors: https://superota.d.miui.com https://ultimateota.d.miui.com http://superota.d.miui.com 
+  dnsType: 0
+  retryTimes: -1
+  signalMonitor: 0
+  failedThreshold: -1
+  failedTimes: 0
+  failedInterval: -1
+  incompatibleCheck: 1
+  useGota: 0
+  headImage: 
+  TraceId: ff1134acc127e69c21921b15bc010742
+  headImages: {}
+  authResult: 1
+  ctaFlag: 0
+  moduleImg: {}
+  focusNotify: 1
+  demoForceUpgrade: 0
+UserCmtLink: {
+  sw:0
+}
+Latest RomInfo: {
+  type: rom
+  device: matisse
+  name: 2.0.6.0.ULKCNXM
+  codebase: 14.0
+  branchCode: F
+  filesize: 5.8G
+  version: OS2.0.6.0.ULKCNXM
+  versionForApply: 
+  bigVersion: 0
+  osbigversion: 2.0
+  validate: dT4QrC0DRW4P7cG9b3g+Paj4C8N3YQm8NA660o99vMDoo0FBkabFAFpe1Y35w0C+ptCK3gdE7dLw4a3KqtV/iYxZIJLtlns9VUSHtWmO49Boyr+ye6xPxKhi7Yvr0uCcixH1xFoIVnQOu4NNm06e/HNaoetgIJ7b5pWAZXAPwhITm0sOOOOzQoPqI7/Ko2+LIDrQczXQICH47jRYBGYqQ++T4R8pnR6eCxzAlCFB90uUzyWdbZc8k8/HC+/zqrQyV5Qwlzc5GFIS8Oda5Wbp7hllqstyyiw7mtbJUaHySRnssdoNu9W8QSC667GHm/f/3tgqye89T9ISQsfAtYlCtQ==
+  Erase: 0
+  isBeta: 0
+  isGov: 0
+  cardDetail: 1
+  storeCardDetail: 0
+  payload: Payload: {
+FILEHASH: FzGpHJkg4/aWEm/TTqYT50BLzYqykOQvhb0Q/bCMTm8=
+FILESIZE: 6199587905
+METAHASH: cbiKPm4Y2UDdmIPqDqTvg1uuFiZS/Zmt1AQB/pe3Zic=
+METASIZE: 227018
+BINOFFSET: 4495
+}
+}cardDetail: 
+  系统: {
+    type: 5
+    textValue: 
+        合入2025年4月安全补丁，增强系统安全
+  }
+}
+Current RomInfo: {
+  type: rom
+  device: matisse
+  name: 2.0.6.0.ULKCNXM
+  codebase: 14.0
+  branchCode: F
+  filesize: 5.8G
+  version: OS2.0.6.0.ULKCNXM
+  versionForApply: 
+  bigVersion: 0
+  osbigversion: 2.0
+  validate: dT4QrC0DRW4P7cG9b3g+Paj4C8N3YQm8NA660o99vMDoo0FBkabFAFpe1Y35w0C+ptCK3gdE7dLw4a3KqtV/iYxZIJLtlns9VUSHtWmO49Boyr+ye6xPxKhi7Yvr0uCcixH1xFoIVnQOu4NNm06e/HNaoetgIJ7b5pWAZXAPwhITm0sOOOOzQoPqI7/Ko2+LIDrQczXQICH47jRYBGYqQ++T4R8pnR6eCxzAlCFB90uUzyWdbZc8k8/HC+/zqrQyV5Qwlzc5GFIS8Oda5Wbp7hllqstyyiw7mtbJUaHySRnssdoNu9W8QSC667GHm/f/3tgqye89T9ISQsfAtYlCtQ==
+  Erase: 0
+  isBeta: 0
+  isGov: 0
+  cardDetail: 1
+  storeCardDetail: 0
+  payload: Payload: {
+FILEHASH: FzGpHJkg4/aWEm/TTqYT50BLzYqykOQvhb0Q/bCMTm8=
+FILESIZE: 6199587905
+METAHASH: cbiKPm4Y2UDdmIPqDqTvg1uuFiZS/Zmt1AQB/pe3Zic=
+METASIZE: 227018
+BINOFFSET: 4495
+}
+}cardDetail: 
+  系统: {
+    type: 5
+    textValue: 
+        合入2025年4月安全补丁，增强系统安全
+  }
+}
+Incremental null
+Cross null
+Policy {
+id: 24786
+level: 5
+access: 2
+download: 1
+updateS: 2
+updateD: 2
+rebootS: 2
+rebootD: 2
+result: 3
+null
+notification: {
+reddot: 1
+popup_display: 1
+popup_title: null
+popup_content: null
+popup_battery: 30
+popup_frequency: 24
+popup_count: 3
+fNew_title: null
+fNew_content: null
+fNew_button: null
+wBoot_title: null
+wBoot_content: null
+wBoot_button: null
+uFail_title: null
+uFail_content: null
+uFail_button: null
+uSuccess_title: null
+uSuccess_content: null
+uSuccess_button: null
+}
+}
+ABOption: {
+download:4
+}
+null
+PkgRom: null
+Code: {
+code:2000
+message:success
+}
+CrossRomCode: {
+code:2000
+message:success
+}
+LatestRomCode: {
+code:2000
+message:success
+}
+null
+null
+}
+2026-12-09 05:31:17,263 - [INFO::com.android.updater] - SettingsUtil: isBeta:OS2.0.6.0.ULKCNXM;0
+2026-12-09 05:31:17,264 - [INFO::com.android.updater] - Updater2: onCheckFinish: useMiui
+2026-12-09 05:31:17,265 - [INFO::com.android.updater] - Updater2: versionState:0
+2026-12-09 05:31:17,265 - [INFO::com.android.updater] - Updater2: setCurrentState: change from 1 to0
+2026-12-09 05:31:17,266 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 3,showRedDot:-1
+2026-12-09 05:31:17,269 - [ERROR::com.android.updater] - Updater2: mLastUpdataInfo = null?:false
+2026-12-09 05:31:17,331 - [INFO::com.android.updater] - Updater2: getPolicy: AllowWlanDownloadThisTime:falsemAutoMode:true,mAutoDownloadtrue
+2026-12-09 05:31:17,331 - [ERROR::com.android.updater] - Updater2: oriPolicy:Policy {
+id: 0
+level: 5
+access: 0
+download: 2
+updateS: 1
+updateD: 1
+rebootS: 1
+rebootD: 1
+result: 3
+null
+notification: {
+reddot: 1
+popup_display: 1
+popup_title: null
+popup_content: null
+popup_battery: 30
+popup_frequency: 24
+popup_count: 3
+fNew_title: null
+fNew_content: null
+fNew_button: null
+wBoot_title: null
+wBoot_content: null
+wBoot_button: null
+uFail_title: null
+uFail_content: null
+uFail_button: null
+uSuccess_title: null
+uSuccess_content: null
+uSuccess_button: null
+}
+}
+2026-12-09 05:31:17,333 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 0,showRedDot:-1
+2026-12-09 05:31:17,336 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 15,showRedDot:-1
+2026-12-09 05:31:17,336 - [ERROR::com.android.updater] - Updater2: onCheckFinish: mApexHasChecked true mUpdateHasChecked true
+2026-12-09 05:31:17,337 - [INFO::com.android.updater] - VersionUtils: checkOtaType: origin romType is 1
+2026-12-09 05:31:17,338 - [INFO::com.android.updater] - Updater2: oncheckfinish downloadUnderWlan:false,versionState:0 mRooting false who:2,isUserConfimfalse,systemUpdate_type-2
+2026-12-09 05:31:17,339 - [INFO::com.android.updater] - Updater2: who:2,haveNewVersion:false,downloadUnderWlanOnce:false
+2026-12-09 05:31:17,394 - [INFO::com.android.updater] - UpdateService: onDestroy
+2026-12-09 05:31:17,394 - [ERROR::com.android.updater] - Updater2: release: 
+2026-12-09 11:53:39,176 - [ERROR::com.android.updater] - DailyCheckJobService: onStartJob: DailyCheckJobService 100
+2026-12-09 11:53:39,199 - [INFO::com.android.updater] - UpdateDownloader: UpdateDownloader: init HandlerThread
+2026-12-09 11:53:39,202 - [INFO::com.android.updater] - ApexDownloader: ApexDownloader: init HandlerThread
+2026-12-09 11:53:39,204 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 1,showRedDot:-1
+2026-12-09 11:53:39,205 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 9,showRedDot:-1
+2026-12-09 11:53:39,205 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 2,showRedDot:-1
+2026-12-09 11:53:39,205 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 12,showRedDot:-1
+2026-12-09 11:53:39,205 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 11,showRedDot:-1
+2026-12-09 11:53:39,206 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 3,showRedDot:-1
+2026-12-09 11:53:39,258 - [ERROR::com.android.updater] - TAG: getGentleNoticeFromJson: {"text":"<p>注意事项<\/p> <li>&#160;系统更新时不会删除任何用户数据，但建议您在更新前做好数据备份<\/li> <li>&#160;软件更新包会在更新完成后自动删除，不会占用您的存储空间<\/li><li>&#160;更新后，为提升使用体验，系统会在后台进行一系列深度优化，期间设备可能出现发热、耗电增加等情况，属于正常现象，此现象将在 1 ~ 3 天内自行恢复<\/li> <li>&#160;在使用过程中遇到任何问题，可以通过“服务与反馈”应用寻求帮助、进行问题反馈<\/li> <li>&#160;更多小米澎湃OS使用技巧，欢迎进入社区讨论<\/li>"}
+2026-12-09 11:53:39,259 - [ERROR::com.android.updater] - updateInfo: UpdateInfo:configObj: {"focusNotify":1,"demoForceUpgrade":null}
+2026-12-09 11:53:39,303 - [ERROR::com.android.updater] - TAG: getGentleNoticeFromJson: {"text":"<p>注意事项<\/p> <li>&#160;系统更新时不会删除任何用户数据，但建议您在更新前做好数据备份<\/li> <li>&#160;软件更新包会在更新完成后自动删除，不会占用您的存储空间<\/li><li>&#160;更新后，为提升使用体验，系统会在后台进行一系列深度优化，期间设备可能出现发热、耗电增加等情况，属于正常现象，此现象将在 1 ~ 3 天内自行恢复<\/li> <li>&#160;在使用过程中遇到任何问题，可以通过“服务与反馈”应用寻求帮助、进行问题反馈<\/li> <li>&#160;更多小米澎湃OS使用技巧，欢迎进入社区讨论<\/li>"}
+2026-12-09 11:53:39,303 - [ERROR::com.android.updater] - updateInfo: UpdateInfo:configObj: {"focusNotify":1,"demoForceUpgrade":null}
+2026-12-09 11:53:39,304 - [ERROR::com.android.updater] - Updater2: mRunningUpdateFile:null
+2026-12-09 11:53:39,304 - [ERROR::com.android.updater] - Updater2: mRunningUpdateUri:null
+2026-12-09 11:53:39,304 - [ERROR::com.android.updater] - Updater2: hasRebooted: 1793187286000installedboottime: 1750132240000
+2026-12-09 11:53:39,304 - [INFO::com.android.updater] - Updater2: Updater2: ReadBigVersionData lastInstalledStr is empty?: true
+2026-12-09 11:53:39,305 - [INFO::com.android.updater] - Updater2: readBigVersionData: big_version_update_json null
+2026-12-09 11:53:39,305 - [INFO::com.android.updater] - Updater2: setCurrentState: change from 0 to0
+2026-12-09 11:53:39,305 - [ERROR::com.android.updater] - Updater2: restoreCurrentState mState = 0
+2026-12-09 11:53:39,308 - [INFO::com.android.updater] - UpdateService: onStartCommand: 1
+2026-12-09 11:53:39,308 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-09 11:53:39,348 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796765477264
+2026-12-09 11:53:39,349 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796765474293
+2026-12-09 11:53:39,416 - [INFO::com.android.updater] - UpdateService: onDestroy
+2026-12-09 11:53:39,417 - [ERROR::com.android.updater] - Updater2: release: 
+2026-12-09 12:20:55,350 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-09 12:20:55,450 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-09 12:20:55,454 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-09 12:20:55,539 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-09 12:20:55,857 - [INFO::com.android.updater] - UpdateDownloader: UpdateDownloader: init HandlerThread
+2026-12-09 12:20:55,944 - [INFO::com.android.updater] - ApexDownloader: ApexDownloader: init HandlerThread
+2026-12-09 12:20:55,969 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 1,showRedDot:-1
+2026-12-09 12:20:55,973 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 9,showRedDot:-1
+2026-12-09 12:20:56,043 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 2,showRedDot:-1
+2026-12-09 12:20:56,065 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 12,showRedDot:-1
+2026-12-09 12:20:56,087 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 11,showRedDot:-1
+2026-12-09 12:20:56,156 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 3,showRedDot:-1
+2026-12-09 12:20:56,420 - [ERROR::com.android.updater] - TAG: getGentleNoticeFromJson: {"text":"<p>注意事项<\/p> <li>&#160;系统更新时不会删除任何用户数据，但建议您在更新前做好数据备份<\/li> <li>&#160;软件更新包会在更新完成后自动删除，不会占用您的存储空间<\/li><li>&#160;更新后，为提升使用体验，系统会在后台进行一系列深度优化，期间设备可能出现发热、耗电增加等情况，属于正常现象，此现象将在 1 ~ 3 天内自行恢复<\/li> <li>&#160;在使用过程中遇到任何问题，可以通过“服务与反馈”应用寻求帮助、进行问题反馈<\/li> <li>&#160;更多小米澎湃OS使用技巧，欢迎进入社区讨论<\/li>"}
+2026-12-09 12:20:56,421 - [ERROR::com.android.updater] - updateInfo: UpdateInfo:configObj: {"focusNotify":1,"demoForceUpgrade":null}
+2026-12-09 12:20:56,681 - [ERROR::com.android.updater] - TAG: getGentleNoticeFromJson: {"text":"<p>注意事项<\/p> <li>&#160;系统更新时不会删除任何用户数据，但建议您在更新前做好数据备份<\/li> <li>&#160;软件更新包会在更新完成后自动删除，不会占用您的存储空间<\/li><li>&#160;更新后，为提升使用体验，系统会在后台进行一系列深度优化，期间设备可能出现发热、耗电增加等情况，属于正常现象，此现象将在 1 ~ 3 天内自行恢复<\/li> <li>&#160;在使用过程中遇到任何问题，可以通过“服务与反馈”应用寻求帮助、进行问题反馈<\/li> <li>&#160;更多小米澎湃OS使用技巧，欢迎进入社区讨论<\/li>"}
+2026-12-09 12:20:56,689 - [ERROR::com.android.updater] - updateInfo: UpdateInfo:configObj: {"focusNotify":1,"demoForceUpgrade":null}
+2026-12-09 12:20:56,693 - [ERROR::com.android.updater] - Updater2: mRunningUpdateFile:null
+2026-12-09 12:20:56,693 - [ERROR::com.android.updater] - Updater2: mRunningUpdateUri:null
+2026-12-09 12:20:56,694 - [ERROR::com.android.updater] - Updater2: hasRebooted: 1793187286000installedboottime: 1750132240000
+2026-12-09 12:20:56,698 - [INFO::com.android.updater] - Updater2: Updater2: ReadBigVersionData lastInstalledStr is empty?: true
+2026-12-09 12:20:56,700 - [INFO::com.android.updater] - Updater2: readBigVersionData: big_version_update_json null
+2026-12-09 12:20:56,701 - [INFO::com.android.updater] - Updater2: setCurrentState: change from 0 to0
+2026-12-09 12:20:56,701 - [ERROR::com.android.updater] - Updater2: restoreCurrentState mState = 0
+2026-12-09 12:20:56,715 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-09 12:20:56,733 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:0,mABDownloadType:-1
+2026-12-09 12:20:56,738 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-09 12:20:56,870 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796765477264
+2026-12-09 12:20:56,870 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796788419309
+2026-12-09 12:20:57,095 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-09 12:20:57,095 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:0,mABDownloadType:-1
+2026-12-09 12:20:57,104 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-09 12:20:57,396 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796765477264
+2026-12-09 12:20:57,397 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796790056745
+2026-12-09 12:21:19,135 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-09 12:21:19,137 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-09 12:21:19,137 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-09 12:21:19,151 - [INFO::com.android.updater] - UpdateService: onStartCommand: 35
+2026-12-09 12:21:19,152 - [INFO::com.android.updater] - UpdateService: isEnableDownloadThisTime:false
+2026-12-09 12:21:19,158 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-09 12:21:19,159 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:0,mABDownloadType:-1
+2026-12-09 12:21:19,159 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-09 12:21:19,167 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-09 12:21:19,320 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796765477264
+2026-12-09 12:21:19,320 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796790057133
+2026-12-09 12:21:19,453 - [INFO::com.android.updater] - UpdateService: onStartCommand: 35
+2026-12-09 12:21:19,454 - [INFO::com.android.updater] - UpdateService: isEnableDownloadThisTime:false
+2026-12-09 12:21:19,454 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-09 12:21:19,454 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:0,mABDownloadType:-1
+2026-12-09 12:21:19,455 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-09 12:21:19,519 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796765477264
+2026-12-09 12:21:19,521 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796790079160
+2026-12-09 17:45:40,105 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-09 17:45:40,165 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-09 17:45:40,168 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-09 17:45:40,183 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-09 17:45:40,188 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-09 17:45:40,208 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:0,mABDownloadType:-1
+2026-12-09 17:45:40,216 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-09 17:45:40,425 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796765477264
+2026-12-09 17:45:40,426 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796790079456
+2026-12-09 17:45:40,597 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-09 17:45:40,598 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:0,mABDownloadType:-1
+2026-12-09 17:45:40,600 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-09 17:45:40,843 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796765477264
+2026-12-09 17:45:40,844 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796809540249
+2026-12-09 17:54:17,450 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-09 17:54:17,451 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-09 17:54:17,458 - [INFO::com.android.updater] - UpdateService: onStartCommand: 35
+2026-12-09 17:54:17,458 - [INFO::com.android.updater] - UpdateService: isEnableDownloadThisTime:false
+2026-12-09 17:54:17,470 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-09 17:54:17,470 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:0,mABDownloadType:-1
+2026-12-09 17:54:17,472 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-09 17:54:17,575 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796765477264
+2026-12-09 17:54:17,578 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796809540605
+2026-12-09 17:54:17,687 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-09 17:54:17,687 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-09 17:54:17,699 - [INFO::com.android.updater] - UpdateService: onStartCommand: 35
+2026-12-09 17:54:17,699 - [INFO::com.android.updater] - UpdateService: isEnableDownloadThisTime:false
+2026-12-09 17:54:17,706 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-09 17:54:17,706 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:0,mABDownloadType:-1
+2026-12-09 17:54:17,708 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-09 17:54:17,759 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796765477264
+2026-12-09 17:54:17,760 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796810057475
+2026-12-10 06:53:42,953 - [ERROR::com.android.updater] - DailyCheckJobService: onStartJob: DailyCheckJobService 100
+2026-12-10 06:53:42,988 - [INFO::com.android.updater] - UpdateService: onStartCommand: 1
+2026-12-10 06:53:42,989 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-10 06:53:43,061 - [INFO::com.android.updater] - Updater2: setCurrentState: change from 0 to1
+2026-12-10 06:53:43,090 - [INFO::com.android.updater] - UpdaterUtils: getChannel from setting: normal
+2026-12-10 06:53:43,114 - [INFO::com.android.updater] - UpdateChecker: previewPlan: false
+2026-12-10 06:53:43,115 - [INFO::com.android.updater] - UpdateChecker: av: 888,av2:8.8.8,cv:OS2.0.6.0.ULKCNXM
+2026-12-10 06:53:43,758 - [ERROR::com.android.updater] - UpdateChecker: checkUpdateInfo: https://update.miui.com/updates/miotaV3.php
+2026-12-10 06:53:43,796 - [ERROR::com.android.updater] - TAG: getGentleNoticeFromJson: {"text":"<p>注意事项<\/p> <li>&#160;系统更新时不会删除任何用户数据，但建议您在更新前做好数据备份<\/li> <li>&#160;软件更新包会在更新完成后自动删除，不会占用您的存储空间<\/li><li>&#160;更新后，为提升使用体验，系统会在后台进行一系列深度优化，期间设备可能出现发热、耗电增加等情况，属于正常现象，此现象将在 1 ~ 3 天内自行恢复<\/li> <li>&#160;在使用过程中遇到任何问题，可以通过“服务与反馈”应用寻求帮助、进行问题反馈<\/li> <li>&#160;更多小米澎湃OS使用技巧，欢迎进入社区讨论<\/li>"}
+2026-12-10 06:53:43,796 - [ERROR::com.android.updater] - updateInfo: UpdateInfo:configObj: {"focusNotify":1,"demoForceUpgrade":null}
+2026-12-10 06:53:43,798 - [INFO::com.android.updater] - Updater2: onCheckFinish who:2 0 UpdateInfo {
+  userLevel: 9
+  mirrors: https://superota.d.miui.com https://ultimateota.d.miui.com http://superota.d.miui.com 
+  dnsType: 0
+  retryTimes: -1
+  signalMonitor: 0
+  failedThreshold: -1
+  failedTimes: 0
+  failedInterval: -1
+  incompatibleCheck: 1
+  useGota: 0
+  headImage: 
+  TraceId: ff1161211d85eb4a18d01f046d063374
+  headImages: {}
+  authResult: 1
+  ctaFlag: 0
+  moduleImg: {}
+  focusNotify: 1
+  demoForceUpgrade: 0
+UserCmtLink: {
+  sw:0
+}
+Latest RomInfo: {
+  type: rom
+  device: matisse
+  name: 2.0.6.0.ULKCNXM
+  codebase: 14.0
+  branchCode: F
+  filesize: 5.8G
+  version: OS2.0.6.0.ULKCNXM
+  versionForApply: 
+  bigVersion: 0
+  osbigversion: 2.0
+  validate: dT4QrC0DRW4P7cG9b3g+Paj4C8N3YQm8NA660o99vMDoo0FBkabFAFpe1Y35w0C+ptCK3gdE7dLw4a3KqtV/iYxZIJLtlns9VUSHtWmO49Boyr+ye6xPxKhi7Yvr0uCcixH1xFoIVnQOu4NNm06e/HNaoetgIJ7b5pWAZXAPwhITm0sOOOOzQoPqI7/Ko2+LIDrQczXQICH47jRYBGYqQ++T4R8pnR6eCxzAlCFB90uUzyWdbZc8k8/HC+/zqrQyV5Qwlzc5GFIS8Oda5Wbp7hllqstyyiw7mtbJUaHySRnssdoNu9W8QSC667GHm/f/3tgqye89T9ISQsfAtYlCtQ==
+  Erase: 0
+  isBeta: 0
+  isGov: 0
+  cardDetail: 1
+  storeCardDetail: 0
+  payload: Payload: {
+FILEHASH: FzGpHJkg4/aWEm/TTqYT50BLzYqykOQvhb0Q/bCMTm8=
+FILESIZE: 6199587905
+METAHASH: cbiKPm4Y2UDdmIPqDqTvg1uuFiZS/Zmt1AQB/pe3Zic=
+METASIZE: 227018
+BINOFFSET: 4495
+}
+}cardDetail: 
+  系统: {
+    type: 5
+    textValue: 
+        合入2025年4月安全补丁，增强系统安全
+  }
+}
+Current RomInfo: {
+  type: rom
+  device: matisse
+  name: 2.0.6.0.ULKCNXM
+  codebase: 14.0
+  branchCode: F
+  filesize: 5.8G
+  version: OS2.0.6.0.ULKCNXM
+  versionForApply: 
+  bigVersion: 0
+  osbigversion: 2.0
+  validate: dT4QrC0DRW4P7cG9b3g+Paj4C8N3YQm8NA660o99vMDoo0FBkabFAFpe1Y35w0C+ptCK3gdE7dLw4a3KqtV/iYxZIJLtlns9VUSHtWmO49Boyr+ye6xPxKhi7Yvr0uCcixH1xFoIVnQOu4NNm06e/HNaoetgIJ7b5pWAZXAPwhITm0sOOOOzQoPqI7/Ko2+LIDrQczXQICH47jRYBGYqQ++T4R8pnR6eCxzAlCFB90uUzyWdbZc8k8/HC+/zqrQyV5Qwlzc5GFIS8Oda5Wbp7hllqstyyiw7mtbJUaHySRnssdoNu9W8QSC667GHm/f/3tgqye89T9ISQsfAtYlCtQ==
+  Erase: 0
+  isBeta: 0
+  isGov: 0
+  cardDetail: 1
+  storeCardDetail: 0
+  payload: Payload: {
+FILEHASH: FzGpHJkg4/aWEm/TTqYT50BLzYqykOQvhb0Q/bCMTm8=
+FILESIZE: 6199587905
+METAHASH: cbiKPm4Y2UDdmIPqDqTvg1uuFiZS/Zmt1AQB/pe3Zic=
+METASIZE: 227018
+BINOFFSET: 4495
+}
+}cardDetail: 
+  系统: {
+    type: 5
+    textValue: 
+        合入2025年4月安全补丁，增强系统安全
+  }
+}
+Incremental null
+Cross null
+Policy {
+id: 24786
+level: 5
+access: 2
+download: 1
+updateS: 2
+updateD: 2
+rebootS: 2
+rebootD: 2
+result: 3
+null
+notification: {
+reddot: 1
+popup_display: 1
+popup_title: null
+popup_content: null
+popup_battery: 30
+popup_frequency: 24
+popup_count: 3
+fNew_title: null
+fNew_content: null
+fNew_button: null
+wBoot_title: null
+wBoot_content: null
+wBoot_button: null
+uFail_title: null
+uFail_content: null
+uFail_button: null
+uSuccess_title: null
+uSuccess_content: null
+uSuccess_button: null
+}
+}
+ABOption: {
+download:4
+}
+null
+PkgRom: null
+Code: {
+code:2000
+message:success
+}
+CrossRomCode: {
+code:2000
+message:success
+}
+LatestRomCode: {
+code:2000
+message:success
+}
+null
+null
+}
+2026-12-10 06:53:43,800 - [INFO::com.android.updater] - SettingsUtil: isBeta:OS2.0.6.0.ULKCNXM;0
+2026-12-10 06:53:43,802 - [INFO::com.android.updater] - Updater2: onCheckFinish: useMiui
+2026-12-10 06:53:43,803 - [INFO::com.android.updater] - Updater2: versionState:0
+2026-12-10 06:53:43,803 - [INFO::com.android.updater] - Updater2: setCurrentState: change from 1 to0
+2026-12-10 06:53:43,804 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 3,showRedDot:-1
+2026-12-10 06:53:43,806 - [ERROR::com.android.updater] - Updater2: mLastUpdataInfo = null?:false
+2026-12-10 06:53:43,843 - [INFO::com.android.updater] - Updater2: getPolicy: AllowWlanDownloadThisTime:falsemAutoMode:true,mAutoDownloadtrue
+2026-12-10 06:53:43,844 - [ERROR::com.android.updater] - Updater2: oriPolicy:Policy {
+id: 0
+level: 5
+access: 0
+download: 2
+updateS: 1
+updateD: 1
+rebootS: 1
+rebootD: 1
+result: 3
+null
+notification: {
+reddot: 1
+popup_display: 1
+popup_title: null
+popup_content: null
+popup_battery: 30
+popup_frequency: 24
+popup_count: 3
+fNew_title: null
+fNew_content: null
+fNew_button: null
+wBoot_title: null
+wBoot_content: null
+wBoot_button: null
+uFail_title: null
+uFail_content: null
+uFail_button: null
+uSuccess_title: null
+uSuccess_content: null
+uSuccess_button: null
+}
+}
+2026-12-10 06:53:43,845 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 0,showRedDot:-1
+2026-12-10 06:53:43,847 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 15,showRedDot:-1
+2026-12-10 06:53:43,848 - [ERROR::com.android.updater] - Updater2: onCheckFinish: mApexHasChecked true mUpdateHasChecked true
+2026-12-10 06:53:43,848 - [INFO::com.android.updater] - VersionUtils: checkOtaType: origin romType is 1
+2026-12-10 06:53:43,849 - [INFO::com.android.updater] - Updater2: oncheckfinish downloadUnderWlan:false,versionState:0 mRooting false who:2,isUserConfimfalse,systemUpdate_type-2
+2026-12-10 06:53:43,849 - [INFO::com.android.updater] - Updater2: who:2,haveNewVersion:false,downloadUnderWlanOnce:false
+2026-12-10 06:53:43,891 - [INFO::com.android.updater] - UpdateService: onDestroy
+2026-12-10 06:53:43,891 - [ERROR::com.android.updater] - Updater2: release: 
+2026-12-10 15:19:54,671 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-10 15:19:54,710 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-10 15:19:54,716 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-10 15:19:54,726 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-10 15:19:55,831 - [INFO::com.android.updater] - UpdateDownloader: UpdateDownloader: init HandlerThread
+2026-12-10 15:19:55,887 - [INFO::com.android.updater] - ApexDownloader: ApexDownloader: init HandlerThread
+2026-12-10 15:19:55,891 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 1,showRedDot:-1
+2026-12-10 15:19:55,891 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 9,showRedDot:-1
+2026-12-10 15:19:55,892 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 2,showRedDot:-1
+2026-12-10 15:19:55,892 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 12,showRedDot:-1
+2026-12-10 15:19:55,892 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 11,showRedDot:-1
+2026-12-10 15:19:55,893 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 3,showRedDot:-1
+2026-12-10 15:19:55,992 - [ERROR::com.android.updater] - TAG: getGentleNoticeFromJson: {"text":"<p>注意事项<\/p> <li>&#160;系统更新时不会删除任何用户数据，但建议您在更新前做好数据备份<\/li> <li>&#160;软件更新包会在更新完成后自动删除，不会占用您的存储空间<\/li><li>&#160;更新后，为提升使用体验，系统会在后台进行一系列深度优化，期间设备可能出现发热、耗电增加等情况，属于正常现象，此现象将在 1 ~ 3 天内自行恢复<\/li> <li>&#160;在使用过程中遇到任何问题，可以通过“服务与反馈”应用寻求帮助、进行问题反馈<\/li> <li>&#160;更多小米澎湃OS使用技巧，欢迎进入社区讨论<\/li>"}
+2026-12-10 15:19:55,993 - [ERROR::com.android.updater] - updateInfo: UpdateInfo:configObj: {"focusNotify":1,"demoForceUpgrade":null}
+2026-12-10 15:19:56,069 - [ERROR::com.android.updater] - TAG: getGentleNoticeFromJson: {"text":"<p>注意事项<\/p> <li>&#160;系统更新时不会删除任何用户数据，但建议您在更新前做好数据备份<\/li> <li>&#160;软件更新包会在更新完成后自动删除，不会占用您的存储空间<\/li><li>&#160;更新后，为提升使用体验，系统会在后台进行一系列深度优化，期间设备可能出现发热、耗电增加等情况，属于正常现象，此现象将在 1 ~ 3 天内自行恢复<\/li> <li>&#160;在使用过程中遇到任何问题，可以通过“服务与反馈”应用寻求帮助、进行问题反馈<\/li> <li>&#160;更多小米澎湃OS使用技巧，欢迎进入社区讨论<\/li>"}
+2026-12-10 15:19:56,069 - [ERROR::com.android.updater] - updateInfo: UpdateInfo:configObj: {"focusNotify":1,"demoForceUpgrade":null}
+2026-12-10 15:19:56,070 - [ERROR::com.android.updater] - Updater2: mRunningUpdateFile:null
+2026-12-10 15:19:56,070 - [ERROR::com.android.updater] - Updater2: mRunningUpdateUri:null
+2026-12-10 15:19:56,070 - [ERROR::com.android.updater] - Updater2: hasRebooted: 1793187286000installedboottime: 1750132240000
+2026-12-10 15:19:56,070 - [INFO::com.android.updater] - Updater2: Updater2: ReadBigVersionData lastInstalledStr is empty?: true
+2026-12-10 15:19:56,070 - [INFO::com.android.updater] - Updater2: readBigVersionData: big_version_update_json null
+2026-12-10 15:19:56,070 - [INFO::com.android.updater] - Updater2: setCurrentState: change from 0 to0
+2026-12-10 15:19:56,070 - [ERROR::com.android.updater] - Updater2: restoreCurrentState mState = 0
+2026-12-10 15:19:56,084 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-10 15:19:56,085 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:0,mABDownloadType:-1
+2026-12-10 15:19:56,087 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-10 15:19:56,481 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796856823801
+2026-12-10 15:19:56,481 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796856822993
+2026-12-10 15:19:56,589 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-10 15:19:56,589 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:0,mABDownloadType:-1
+2026-12-10 15:19:56,593 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-10 15:19:56,659 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796856823801
+2026-12-10 15:19:56,659 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796887196116
+2026-12-10 15:20:27,854 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-10 15:20:27,870 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-10 15:20:27,881 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-10 15:20:27,888 - [INFO::com.android.updater] - UpdateService: onStartCommand: 35
+2026-12-10 15:20:27,888 - [INFO::com.android.updater] - UpdateService: isEnableDownloadThisTime:false
+2026-12-10 15:20:27,910 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-10 15:20:27,910 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:0,mABDownloadType:-1
+2026-12-10 15:20:27,913 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-10 15:20:27,914 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-10 15:20:27,959 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796856823801
+2026-12-10 15:20:27,959 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796887196597
+2026-12-10 15:20:28,034 - [INFO::com.android.updater] - UpdateService: onStartCommand: 35
+2026-12-10 15:20:28,034 - [INFO::com.android.updater] - UpdateService: isEnableDownloadThisTime:false
+2026-12-10 15:20:28,034 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-10 15:20:28,034 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:0,mABDownloadType:-1
+2026-12-10 15:20:28,036 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-10 15:20:28,094 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796856823801
+2026-12-10 15:20:28,094 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796887227915
+2026-12-10 19:47:05,349 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-10 19:47:05,425 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-10 19:47:05,426 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-10 19:47:05,452 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-10 19:47:05,455 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:0,mABDownloadType:-1
+2026-12-10 19:47:05,458 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-10 19:47:05,464 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-10 19:47:05,688 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796856823801
+2026-12-10 19:47:05,689 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796887228037
+2026-12-10 19:47:06,043 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-10 19:47:06,043 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:0,mABDownloadType:-1
+2026-12-10 19:47:06,062 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-10 19:47:06,181 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796856823801
+2026-12-10 19:47:06,181 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796903225471
+2026-12-10 19:47:14,080 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-10 19:47:14,091 - [INFO::com.android.updater] - a: NetworkChangeReceiver onReceive android.net.conn.CONNECTIVITY_CHANGE
+2026-12-10 19:47:14,091 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-10 19:47:14,122 - [INFO::com.android.updater] - a: NetworkChangeReceiver CONNECTIVITY_ACTION
+2026-12-10 19:47:14,146 - [INFO::com.android.updater] - UpdateService: onStartCommand: 35
+2026-12-10 19:47:14,147 - [INFO::com.android.updater] - UpdateService: isEnableDownloadThisTime:false
+2026-12-10 19:47:14,147 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-10 19:47:14,147 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:0,mABDownloadType:-1
+2026-12-10 19:47:14,219 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-10 19:47:14,294 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796856823801
+2026-12-10 19:47:14,295 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796903226065
+2026-12-10 19:47:14,399 - [INFO::com.android.updater] - UpdateService: onStartCommand: 35
+2026-12-10 19:47:14,399 - [INFO::com.android.updater] - UpdateService: isEnableDownloadThisTime:false
+2026-12-10 19:47:14,400 - [INFO::com.android.updater] - UpdateService: onStartCommand: 22
+2026-12-10 19:47:14,401 - [INFO::com.android.updater] - Updater2: handleNetworkConnectivityChanged: mIsAutoDownloading:false,mState:0,mABDownloadType:-1
+2026-12-10 19:47:14,409 - [INFO::com.android.updater] - Updater2: checkNewVersion by 2 ob: null
+2026-12-10 19:47:14,544 - [ERROR::com.android.updater] - Updater2: No need to check, last check time: 1796856823801
+2026-12-10 19:47:14,544 - [ERROR::com.android.updater] - Updater2: No need to check, last check time Interval : 1796903234242
+2026-12-10 21:23:30,626 - [INFO::com.android.updater] - UpdateService: onStartCommand: 1
+2026-12-10 21:23:30,627 - [INFO::com.android.updater] - Updater2: checkNewVersion by 1 ob: null
+2026-12-10 21:23:30,628 - [INFO::com.android.updater] - Updater2: setCurrentState: change from 0 to1
+2026-12-10 21:23:30,635 - [INFO::com.android.updater] - UpdaterUtils: getChannel from setting: normal
+2026-12-10 21:23:30,651 - [INFO::com.android.updater] - UpdateChecker: previewPlan: false
+2026-12-10 21:23:30,651 - [INFO::com.android.updater] - UpdateChecker: av: 888,av2:8.8.8,cv:OS2.0.6.0.ULKCNXM
+2026-12-10 21:23:30,974 - [ERROR::com.android.updater] - UpdateChecker: checkUpdateInfo: https://update.miui.com/updates/miotaV3.php
+2026-12-10 21:23:31,001 - [ERROR::com.android.updater] - TAG: getGentleNoticeFromJson: {"text":"<p>注意事项<\/p> <li>&#160;系统更新时不会删除任何用户数据，但建议您在更新前做好数据备份<\/li> <li>&#160;软件更新包会在更新完成后自动删除，不会占用您的存储空间<\/li><li>&#160;更新后，为提升使用体验，系统会在后台进行一系列深度优化，期间设备可能出现发热、耗电增加等情况，属于正常现象，此现象将在 1 ~ 3 天内自行恢复<\/li> <li>&#160;在使用过程中遇到任何问题，可以通过“服务与反馈”应用寻求帮助、进行问题反馈<\/li> <li>&#160;更多小米澎湃OS使用技巧，欢迎进入社区讨论<\/li>"}
+2026-12-10 21:23:31,002 - [ERROR::com.android.updater] - updateInfo: UpdateInfo:configObj: {"focusNotify":1,"demoForceUpgrade":null}
+2026-12-10 21:23:31,010 - [INFO::com.android.updater] - Updater2: onCheckFinish who:1 0 UpdateInfo {
+  userLevel: 9
+  mirrors: https://ultimateota.d.miui.com https://superota.d.miui.com http://superota.d.miui.com 
+  dnsType: 0
+  retryTimes: -1
+  signalMonitor: 0
+  failedThreshold: -1
+  failedTimes: 0
+  failedInterval: -1
+  incompatibleCheck: 1
+  useGota: 0
+  headImage: 
+  TraceId: ff11406ec5b73b9eac534cc362090647
+  headImages: {}
+  authResult: 1
+  ctaFlag: 0
+  moduleImg: {}
+  focusNotify: 1
+  demoForceUpgrade: 0
+UserCmtLink: {
+  sw:0
+}
+Latest RomInfo: {
+  type: rom
+  device: matisse
+  name: 2.0.6.0.ULKCNXM
+  codebase: 14.0
+  branchCode: F
+  filesize: 5.8G
+  version: OS2.0.6.0.ULKCNXM
+  versionForApply: 
+  bigVersion: 0
+  osbigversion: 2.0
+  validate: dT4QrC0DRW4P7cG9b3g+Paj4C8N3YQm8NA660o99vMDoo0FBkabFAFpe1Y35w0C+ptCK3gdE7dLw4a3KqtV/iYxZIJLtlns9VUSHtWmO49Boyr+ye6xPxKhi7Yvr0uCcixH1xFoIVnQOu4NNm06e/HNaoetgIJ7b5pWAZXAPwhITm0sOOOOzQoPqI7/Ko2+LIDrQczXQICH47jRYBGYqQ++T4R8pnR6eCxzAlCFB90uUzyWdbZc8k8/HC+/zqrQyV5Qwlzc5GFIS8Oda5Wbp7hllqstyyiw7mtbJUaHySRnssdoNu9W8QSC667GHm/f/3tgqye89T9ISQsfAtYlCtQ==
+  Erase: 0
+  isBeta: 0
+  isGov: 0
+  cardDetail: 1
+  storeCardDetail: 0
+  payload: Payload: {
+FILEHASH: FzGpHJkg4/aWEm/TTqYT50BLzYqykOQvhb0Q/bCMTm8=
+FILESIZE: 6199587905
+METAHASH: cbiKPm4Y2UDdmIPqDqTvg1uuFiZS/Zmt1AQB/pe3Zic=
+METASIZE: 227018
+BINOFFSET: 4495
+}
+}cardDetail: 
+  系统: {
+    type: 5
+    textValue: 
+        合入2025年4月安全补丁，增强系统安全
+  }
+}
+Current RomInfo: {
+  type: rom
+  device: matisse
+  name: 2.0.6.0.ULKCNXM
+  codebase: 14.0
+  branchCode: F
+  filesize: 5.8G
+  version: OS2.0.6.0.ULKCNXM
+  versionForApply: 
+  bigVersion: 0
+  osbigversion: 2.0
+  validate: dT4QrC0DRW4P7cG9b3g+Paj4C8N3YQm8NA660o99vMDoo0FBkabFAFpe1Y35w0C+ptCK3gdE7dLw4a3KqtV/iYxZIJLtlns9VUSHtWmO49Boyr+ye6xPxKhi7Yvr0uCcixH1xFoIVnQOu4NNm06e/HNaoetgIJ7b5pWAZXAPwhITm0sOOOOzQoPqI7/Ko2+LIDrQczXQICH47jRYBGYqQ++T4R8pnR6eCxzAlCFB90uUzyWdbZc8k8/HC+/zqrQyV5Qwlzc5GFIS8Oda5Wbp7hllqstyyiw7mtbJUaHySRnssdoNu9W8QSC667GHm/f/3tgqye89T9ISQsfAtYlCtQ==
+  Erase: 0
+  isBeta: 0
+  isGov: 0
+  cardDetail: 1
+  storeCardDetail: 0
+  payload: Payload: {
+FILEHASH: FzGpHJkg4/aWEm/TTqYT50BLzYqykOQvhb0Q/bCMTm8=
+FILESIZE: 6199587905
+METAHASH: cbiKPm4Y2UDdmIPqDqTvg1uuFiZS/Zmt1AQB/pe3Zic=
+METASIZE: 227018
+BINOFFSET: 4495
+}
+}cardDetail: 
+  系统: {
+    type: 5
+    textValue: 
+        合入2025年4月安全补丁，增强系统安全
+  }
+}
+Incremental null
+Cross null
+Policy {
+id: 24786
+level: 5
+access: 2
+download: 1
+updateS: 2
+updateD: 2
+rebootS: 2
+rebootD: 2
+result: 3
+null
+notification: {
+reddot: 1
+popup_display: 1
+popup_title: null
+popup_content: null
+popup_battery: 30
+popup_frequency: 24
+popup_count: 3
+fNew_title: null
+fNew_content: null
+fNew_button: null
+wBoot_title: null
+wBoot_content: null
+wBoot_button: null
+uFail_title: null
+uFail_content: null
+uFail_button: null
+uSuccess_title: null
+uSuccess_content: null
+uSuccess_button: null
+}
+}
+ABOption: {
+download:4
+}
+null
+PkgRom: null
+Code: {
+code:2000
+message:success
+}
+CrossRomCode: {
+code:2000
+message:success
+}
+LatestRomCode: {
+code:2000
+message:success
+}
+null
+null
+}
+2026-12-10 21:23:31,013 - [INFO::com.android.updater] - SettingsUtil: isBeta:OS2.0.6.0.ULKCNXM;0
+2026-12-10 21:23:31,013 - [INFO::com.android.updater] - Updater2: onCheckFinish: useMiui
+2026-12-10 21:23:31,013 - [INFO::com.android.updater] - Updater2: versionState:0
+2026-12-10 21:23:31,013 - [INFO::com.android.updater] - Updater2: setCurrentState: change from 1 to0
+2026-12-10 21:23:31,014 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 3,showRedDot:-1
+2026-12-10 21:23:31,017 - [ERROR::com.android.updater] - Updater2: mLastUpdataInfo = null?:false
+2026-12-10 21:23:31,044 - [INFO::com.android.updater] - Updater2: getPolicy: AllowWlanDownloadThisTime:falsemAutoMode:true,mAutoDownloadtrue
+2026-12-10 21:23:31,044 - [ERROR::com.android.updater] - Updater2: oriPolicy:Policy {
+id: 0
+level: 5
+access: 0
+download: 2
+updateS: 1
+updateD: 1
+rebootS: 1
+rebootD: 1
+result: 3
+null
+notification: {
+reddot: 1
+popup_display: 1
+popup_title: null
+popup_content: null
+popup_battery: 30
+popup_frequency: 24
+popup_count: 3
+fNew_title: null
+fNew_content: null
+fNew_button: null
+wBoot_title: null
+wBoot_content: null
+wBoot_button: null
+uFail_title: null
+uFail_content: null
+uFail_button: null
+uSuccess_title: null
+uSuccess_content: null
+uSuccess_button: null
+}
+}
+2026-12-10 21:23:31,045 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 0,showRedDot:-1
+2026-12-10 21:23:31,061 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 15,showRedDot:-1
+2026-12-10 21:23:31,062 - [ERROR::com.android.updater] - Updater2: onCheckFinish: mApexHasChecked true mUpdateHasChecked true
+2026-12-10 21:23:31,062 - [INFO::com.android.updater] - VersionUtils: checkOtaType: origin romType is 1
+2026-12-10 21:23:31,062 - [INFO::com.android.updater] - Updater2: oncheckfinish downloadUnderWlan:false,versionState:0 mRooting false who:1,isUserConfimtrue,systemUpdate_type-2
+2026-12-10 21:23:31,062 - [INFO::com.android.updater] - Updater2: who:1,haveNewVersion:false,downloadUnderWlanOnce:false
+2026-12-10 21:23:31,100 - [INFO::com.android.updater] - UpdateService: onDestroy
+2026-12-10 21:23:31,100 - [ERROR::com.android.updater] - Updater2: release: 
+2026-12-10 21:33:00,208 - [INFO::com.android.updater] - UpdateDownloader: UpdateDownloader: init HandlerThread
+2026-12-10 21:33:00,212 - [INFO::com.android.updater] - ApexDownloader: ApexDownloader: init HandlerThread
+2026-12-10 21:33:00,213 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 1,showRedDot:-1
+2026-12-10 21:33:00,214 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 9,showRedDot:-1
+2026-12-10 21:33:00,215 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 2,showRedDot:-1
+2026-12-10 21:33:00,215 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 12,showRedDot:-1
+2026-12-10 21:33:00,215 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 11,showRedDot:-1
+2026-12-10 21:33:00,215 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 3,showRedDot:-1
+2026-12-10 21:33:00,230 - [ERROR::com.android.updater] - TAG: getGentleNoticeFromJson: {"text":"<p>注意事项<\/p> <li>&#160;系统更新时不会删除任何用户数据，但建议您在更新前做好数据备份<\/li> <li>&#160;软件更新包会在更新完成后自动删除，不会占用您的存储空间<\/li><li>&#160;更新后，为提升使用体验，系统会在后台进行一系列深度优化，期间设备可能出现发热、耗电增加等情况，属于正常现象，此现象将在 1 ~ 3 天内自行恢复<\/li> <li>&#160;在使用过程中遇到任何问题，可以通过“服务与反馈”应用寻求帮助、进行问题反馈<\/li> <li>&#160;更多小米澎湃OS使用技巧，欢迎进入社区讨论<\/li>"}
+2026-12-10 21:33:00,230 - [ERROR::com.android.updater] - updateInfo: UpdateInfo:configObj: {"focusNotify":1,"demoForceUpgrade":null}
+2026-12-10 21:33:00,241 - [ERROR::com.android.updater] - TAG: getGentleNoticeFromJson: {"text":"<p>注意事项<\/p> <li>&#160;系统更新时不会删除任何用户数据，但建议您在更新前做好数据备份<\/li> <li>&#160;软件更新包会在更新完成后自动删除，不会占用您的存储空间<\/li><li>&#160;更新后，为提升使用体验，系统会在后台进行一系列深度优化，期间设备可能出现发热、耗电增加等情况，属于正常现象，此现象将在 1 ~ 3 天内自行恢复<\/li> <li>&#160;在使用过程中遇到任何问题，可以通过“服务与反馈”应用寻求帮助、进行问题反馈<\/li> <li>&#160;更多小米澎湃OS使用技巧，欢迎进入社区讨论<\/li>"}
+2026-12-10 21:33:00,241 - [ERROR::com.android.updater] - updateInfo: UpdateInfo:configObj: {"focusNotify":1,"demoForceUpgrade":null}
+2026-12-10 21:33:00,241 - [ERROR::com.android.updater] - Updater2: mRunningUpdateFile:null
+2026-12-10 21:33:00,241 - [ERROR::com.android.updater] - Updater2: mRunningUpdateUri:null
+2026-12-10 21:33:00,241 - [ERROR::com.android.updater] - Updater2: hasRebooted: 1793187286000installedboottime: 1750132240000
+2026-12-10 21:33:00,241 - [INFO::com.android.updater] - Updater2: Updater2: ReadBigVersionData lastInstalledStr is empty?: true
+2026-12-10 21:33:00,242 - [INFO::com.android.updater] - Updater2: readBigVersionData: big_version_update_json null
+2026-12-10 21:33:00,242 - [INFO::com.android.updater] - Updater2: setCurrentState: change from 0 to0
+2026-12-10 21:33:00,242 - [ERROR::com.android.updater] - Updater2: restoreCurrentState mState = 0
+2026-12-10 21:33:00,243 - [INFO::com.android.updater] - UpdateService: onStartCommand: 1
+2026-12-10 21:33:00,243 - [INFO::com.android.updater] - Updater2: checkNewVersion by 1 ob: null
+2026-12-10 21:33:00,245 - [INFO::com.android.updater] - Updater2: setCurrentState: change from 0 to1
+2026-12-10 21:33:00,249 - [INFO::com.android.updater] - UpdaterUtils: getChannel from setting: normal
+2026-12-10 21:33:00,257 - [INFO::com.android.updater] - UpdateChecker: previewPlan: false
+2026-12-10 21:33:00,258 - [INFO::com.android.updater] - UpdateChecker: av: 888,av2:8.8.8,cv:OS2.0.6.0.ULKCNXM
+2026-12-10 21:33:00,668 - [ERROR::com.android.updater] - UpdateChecker: checkUpdateInfo: https://update.miui.com/updates/miotaV3.php
+2026-12-10 21:33:00,703 - [ERROR::com.android.updater] - TAG: getGentleNoticeFromJson: {"text":"<p>注意事项<\/p> <li>&#160;系统更新时不会删除任何用户数据，但建议您在更新前做好数据备份<\/li> <li>&#160;软件更新包会在更新完成后自动删除，不会占用您的存储空间<\/li><li>&#160;更新后，为提升使用体验，系统会在后台进行一系列深度优化，期间设备可能出现发热、耗电增加等情况，属于正常现象，此现象将在 1 ~ 3 天内自行恢复<\/li> <li>&#160;在使用过程中遇到任何问题，可以通过“服务与反馈”应用寻求帮助、进行问题反馈<\/li> <li>&#160;更多小米澎湃OS使用技巧，欢迎进入社区讨论<\/li>"}
+2026-12-10 21:33:00,703 - [ERROR::com.android.updater] - updateInfo: UpdateInfo:configObj: {"focusNotify":1,"demoForceUpgrade":null}
+2026-12-10 21:33:00,707 - [INFO::com.android.updater] - Updater2: onCheckFinish who:1 0 UpdateInfo {
+  userLevel: 9
+  mirrors: https://ultimateota.d.miui.com https://superota.d.miui.com http://superota.d.miui.com 
+  dnsType: 0
+  retryTimes: -1
+  signalMonitor: 0
+  failedThreshold: -1
+  failedTimes: 0
+  failedInterval: -1
+  incompatibleCheck: 1
+  useGota: 0
+  headImage: 
+  TraceId: ff110e52074efa201f2eb875e5088702
+  headImages: {}
+  authResult: 1
+  ctaFlag: 0
+  moduleImg: {}
+  focusNotify: 1
+  demoForceUpgrade: 0
+UserCmtLink: {
+  sw:0
+}
+Latest RomInfo: {
+  type: rom
+  device: matisse
+  name: 2.0.6.0.ULKCNXM
+  codebase: 14.0
+  branchCode: F
+  filesize: 5.8G
+  version: OS2.0.6.0.ULKCNXM
+  versionForApply: 
+  bigVersion: 0
+  osbigversion: 2.0
+  validate: dT4QrC0DRW4P7cG9b3g+Paj4C8N3YQm8NA660o99vMDoo0FBkabFAFpe1Y35w0C+ptCK3gdE7dLw4a3KqtV/iYxZIJLtlns9VUSHtWmO49Boyr+ye6xPxKhi7Yvr0uCcixH1xFoIVnQOu4NNm06e/HNaoetgIJ7b5pWAZXAPwhITm0sOOOOzQoPqI7/Ko2+LIDrQczXQICH47jRYBGYqQ++T4R8pnR6eCxzAlCFB90uUzyWdbZc8k8/HC+/zqrQyV5Qwlzc5GFIS8Oda5Wbp7hllqstyyiw7mtbJUaHySRnssdoNu9W8QSC667GHm/f/3tgqye89T9ISQsfAtYlCtQ==
+  Erase: 0
+  isBeta: 0
+  isGov: 0
+  cardDetail: 1
+  storeCardDetail: 0
+  payload: Payload: {
+FILEHASH: FzGpHJkg4/aWEm/TTqYT50BLzYqykOQvhb0Q/bCMTm8=
+FILESIZE: 6199587905
+METAHASH: cbiKPm4Y2UDdmIPqDqTvg1uuFiZS/Zmt1AQB/pe3Zic=
+METASIZE: 227018
+BINOFFSET: 4495
+}
+}cardDetail: 
+  系统: {
+    type: 5
+    textValue: 
+        合入2025年4月安全补丁，增强系统安全
+  }
+}
+Current RomInfo: {
+  type: rom
+  device: matisse
+  name: 2.0.6.0.ULKCNXM
+  codebase: 14.0
+  branchCode: F
+  filesize: 5.8G
+  version: OS2.0.6.0.ULKCNXM
+  versionForApply: 
+  bigVersion: 0
+  osbigversion: 2.0
+  validate: dT4QrC0DRW4P7cG9b3g+Paj4C8N3YQm8NA660o99vMDoo0FBkabFAFpe1Y35w0C+ptCK3gdE7dLw4a3KqtV/iYxZIJLtlns9VUSHtWmO49Boyr+ye6xPxKhi7Yvr0uCcixH1xFoIVnQOu4NNm06e/HNaoetgIJ7b5pWAZXAPwhITm0sOOOOzQoPqI7/Ko2+LIDrQczXQICH47jRYBGYqQ++T4R8pnR6eCxzAlCFB90uUzyWdbZc8k8/HC+/zqrQyV5Qwlzc5GFIS8Oda5Wbp7hllqstyyiw7mtbJUaHySRnssdoNu9W8QSC667GHm/f/3tgqye89T9ISQsfAtYlCtQ==
+  Erase: 0
+  isBeta: 0
+  isGov: 0
+  cardDetail: 1
+  storeCardDetail: 0
+  payload: Payload: {
+FILEHASH: FzGpHJkg4/aWEm/TTqYT50BLzYqykOQvhb0Q/bCMTm8=
+FILESIZE: 6199587905
+METAHASH: cbiKPm4Y2UDdmIPqDqTvg1uuFiZS/Zmt1AQB/pe3Zic=
+METASIZE: 227018
+BINOFFSET: 4495
+}
+}cardDetail: 
+  系统: {
+    type: 5
+    textValue: 
+        合入2025年4月安全补丁，增强系统安全
+  }
+}
+Incremental null
+Cross null
+Policy {
+id: 24786
+level: 5
+access: 2
+download: 1
+updateS: 2
+updateD: 2
+rebootS: 2
+rebootD: 2
+result: 3
+null
+notification: {
+reddot: 1
+popup_display: 1
+popup_title: null
+popup_content: null
+popup_battery: 30
+popup_frequency: 24
+popup_count: 3
+fNew_title: null
+fNew_content: null
+fNew_button: null
+wBoot_title: null
+wBoot_content: null
+wBoot_button: null
+uFail_title: null
+uFail_content: null
+uFail_button: null
+uSuccess_title: null
+uSuccess_content: null
+uSuccess_button: null
+}
+}
+ABOption: {
+download:4
+}
+null
+PkgRom: null
+Code: {
+code:2000
+message:success
+}
+CrossRomCode: {
+code:2000
+message:success
+}
+LatestRomCode: {
+code:2000
+message:success
+}
+null
+null
+}
+2026-12-10 21:33:00,710 - [INFO::com.android.updater] - SettingsUtil: isBeta:OS2.0.6.0.ULKCNXM;0
+2026-12-10 21:33:00,712 - [INFO::com.android.updater] - Updater2: onCheckFinish: useMiui
+2026-12-10 21:33:00,713 - [INFO::com.android.updater] - Updater2: versionState:0
+2026-12-10 21:33:00,713 - [INFO::com.android.updater] - Updater2: setCurrentState: change from 1 to0
+2026-12-10 21:33:00,714 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 3,showRedDot:-1
+2026-12-10 21:33:00,719 - [ERROR::com.android.updater] - Updater2: mLastUpdataInfo = null?:false
+2026-12-10 21:33:00,748 - [INFO::com.android.updater] - Updater2: getPolicy: AllowWlanDownloadThisTime:falsemAutoMode:true,mAutoDownloadtrue
+2026-12-10 21:33:00,748 - [ERROR::com.android.updater] - Updater2: oriPolicy:Policy {
+id: 0
+level: 5
+access: 0
+download: 2
+updateS: 1
+updateD: 1
+rebootS: 1
+rebootD: 1
+result: 3
+null
+notification: {
+reddot: 1
+popup_display: 1
+popup_title: null
+popup_content: null
+popup_battery: 30
+popup_frequency: 24
+popup_count: 3
+fNew_title: null
+fNew_content: null
+fNew_button: null
+wBoot_title: null
+wBoot_content: null
+wBoot_button: null
+uFail_title: null
+uFail_content: null
+uFail_button: null
+uSuccess_title: null
+uSuccess_content: null
+uSuccess_button: null
+}
+}
+2026-12-10 21:33:00,749 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 0,showRedDot:-1
+2026-12-10 21:33:00,753 - [ERROR::com.android.updater] - SysUtils: cancelNotificationById: 15,showRedDot:-1
+2026-12-10 21:33:00,753 - [ERROR::com.android.updater] - Updater2: onCheckFinish: mApexHasChecked true mUpdateHasChecked true
+2026-12-10 21:33:00,753 - [INFO::com.android.updater] - VersionUtils: checkOtaType: origin romType is 1
+2026-12-10 21:33:00,753 - [INFO::com.android.updater] - Updater2: oncheckfinish downloadUnderWlan:false,versionState:0 mRooting false who:1,isUserConfimtrue,systemUpdate_type-2
+2026-12-10 21:33:00,753 - [INFO::com.android.updater] - Updater2: who:1,haveNewVersion:false,downloadUnderWlanOnce:false
+2026-12-10 21:33:00,792 - [INFO::com.android.updater] - UpdateService: onDestroy
+2026-12-10 21:33:00,792 - [ERROR::com.android.updater] - Updater2: release: 

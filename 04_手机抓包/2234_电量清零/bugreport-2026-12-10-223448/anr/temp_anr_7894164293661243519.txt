@@ -1,0 +1,112 @@
+----- dumping pid: 29947 at 1918835326
+libdebuggerd_client: failed to read "/proc/29947/task/30691/wchan": No such file or directory
+libdebuggerd_client: failed to read "/proc/29947/task/1936/wchan": No such file or directory
+libdebuggerd_client: failed to read status response from tombstoned: timeout reached?
+
+----- Waiting Channels: pid 29947 at 2026-12-09 09:59:00.224473860+0800 -----
+Cmd line: com.jingdong.app.mall:widgetProcess
+
+sysTid=29947     state=R    0
+sysTid=29959     state=S    do_sigtimedwait
+sysTid=29965     state=R    0
+sysTid=29967     state=R    0
+sysTid=29970     state=R    0
+sysTid=29975     state=R    0
+sysTid=29976     state=R    0
+sysTid=29977     state=S    futex_wait_queue_me
+sysTid=29980     state=S    futex_wait_queue_me
+sysTid=29982     state=S    futex_wait_queue_me
+sysTid=29985     state=R    0
+sysTid=29986     state=R    0
+sysTid=29988     state=R    0
+sysTid=29992     state=R    0
+sysTid=30057     state=R    0
+sysTid=30086     state=S    do_epoll_wait
+sysTid=30088     state=S    do_epoll_wait
+sysTid=30112     state=R    0
+sysTid=30125     state=R    0
+sysTid=30127     state=R    0
+sysTid=30128     state=R    0
+sysTid=30198     state=R    0
+sysTid=30220     state=R    0
+sysTid=30227     state=S    futex_wait_queue_me
+sysTid=30229     state=R    0
+sysTid=30232     state=S    futex_wait_queue_me
+sysTid=30236     state=R    0
+sysTid=30239     state=S    futex_wait_queue_me
+sysTid=30249     state=S    futex_wait_queue_me
+sysTid=30408     state=R    0
+sysTid=30410     state=R    0
+sysTid=30411     state=R    0
+sysTid=30412     state=R    0
+sysTid=30417     state=R    0
+sysTid=30419     state=R    0
+sysTid=30420     state=S    futex_wait_queue_me
+sysTid=30423     state=S    futex_wait_queue_me
+sysTid=30424     state=R    0
+sysTid=30425     state=R    0
+sysTid=30426     state=S    futex_wait_queue_me
+sysTid=31088     state=R    0
+sysTid=31097     state=S    futex_wait_queue_me
+sysTid=31102     state=R    0
+sysTid=1896      state=S    0
+sysTid=1898      state=R    0
+sysTid=2232      state=R    0
+
+----- end 29947 -----
+
+libdebuggerd_client: failed to read status response from tombstoned: Try again
+
+----- Waiting Channels: pid 29947 at 2026-12-09 09:59:10.245808014+0800 -----
+Cmd line: com.jingdong.app.mall:widgetProcess
+
+sysTid=29947     state=S    do_freezer_trap
+sysTid=29959     state=S    do_freezer_trap
+sysTid=29965     state=S    do_freezer_trap
+sysTid=29967     state=S    do_freezer_trap
+sysTid=29970     state=S    do_freezer_trap
+sysTid=29975     state=S    do_freezer_trap
+sysTid=29976     state=S    do_freezer_trap
+sysTid=29977     state=S    do_freezer_trap
+sysTid=29980     state=S    do_freezer_trap
+sysTid=29982     state=S    do_freezer_trap
+sysTid=29985     state=S    do_freezer_trap
+sysTid=29986     state=S    do_freezer_trap
+sysTid=29988     state=S    do_freezer_trap
+sysTid=29992     state=S    do_freezer_trap
+sysTid=30057     state=S    do_freezer_trap
+sysTid=30086     state=S    do_freezer_trap
+sysTid=30088     state=S    do_freezer_trap
+sysTid=30112     state=S    do_freezer_trap
+sysTid=30125     state=S    do_freezer_trap
+sysTid=30127     state=S    do_freezer_trap
+sysTid=30128     state=S    do_freezer_trap
+sysTid=30198     state=S    do_freezer_trap
+sysTid=30220     state=S    do_freezer_trap
+sysTid=30227     state=S    do_freezer_trap
+sysTid=30229     state=S    do_freezer_trap
+sysTid=30232     state=S    do_freezer_trap
+sysTid=30236     state=S    do_freezer_trap
+sysTid=30239     state=S    do_freezer_trap
+sysTid=30249     state=S    do_freezer_trap
+sysTid=30408     state=S    do_freezer_trap
+sysTid=30410     state=S    do_freezer_trap
+sysTid=30411     state=S    do_freezer_trap
+sysTid=30412     state=S    do_freezer_trap
+sysTid=30417     state=S    do_freezer_trap
+sysTid=30419     state=S    do_freezer_trap
+sysTid=30420     state=S    do_freezer_trap
+sysTid=30423     state=S    do_freezer_trap
+sysTid=30424     state=S    do_freezer_trap
+sysTid=30425     state=S    do_freezer_trap
+sysTid=30426     state=S    do_freezer_trap
+sysTid=31088     state=S    do_freezer_trap
+sysTid=31097     state=S    do_freezer_trap
+sysTid=31102     state=S    do_freezer_trap
+sysTid=1896      state=S    do_freezer_trap
+sysTid=1898      state=S    do_freezer_trap
+sysTid=2232      state=S    do_freezer_trap
+sysTid=13329     state=S    do_freezer_trap
+
+----- end 29947 -----
+

@@ -1,0 +1,14 @@
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: none
+
+12-10 02:51:12.613 19721 contacts_handler I VA_OfflineDataLoader: reloadModel task begin ...false
+12-10 02:51:12.613 19721 contacts_handler I VA_OfflineDataLoader: reloadModel not forced and network is available,now return
+12-10 03:05:33.282 19721 Single_task_1 I VA_MemorySyncHelper: doSyncIfNeed , needSyncMemory = false , needSyncFavorite = false, needSyncPrivate = 1
+12-10 03:05:33.290 19721 Single_task_1 I VA_MemoryDbAccess: getTotalCount = 0
+12-10 03:05:33.290 19721 Single_task_1 I VA_MemorySyncHelper: needDeleteAll = true, hasSyncClear = true
+12-10 03:05:33.290 19721 Single_task_1 I VA_MemorySyncHelper: NO Need SyncMemory
+12-10 03:40:54.962 19721 androidx.work-1 I VA_ResourceWorker: current upload time = 1796845254961

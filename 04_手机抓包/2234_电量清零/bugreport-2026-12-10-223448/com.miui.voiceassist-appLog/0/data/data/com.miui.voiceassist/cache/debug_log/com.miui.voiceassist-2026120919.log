@@ -1,0 +1,902 @@
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: none
+
+12-09 18:59:03.099 26783 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-09 18:59:03.099 26783 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_OFF:android.intent.action.SCREEN_OFF
+12-09 18:59:03.180 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 18:59:03.193 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 19:00:24.351 26783 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_ON
+12-09 19:00:24.351 26783 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-09 19:00:24.351 26783 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_ON:android.intent.action.SCREEN_ON
+12-09 19:00:25.496 26783 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: SecurityCenterHelper.getUserId:0
+12-09 19:00:25.556 26783 IO_task_24 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.plugin.appbrand.ui.AppBrandUI00}
+12-09 19:00:25.680 26783 IO_task_24 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 19:00:34.693 26783 IO_task_24 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-09 19:00:34.693 26783 IO_task_24 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 19:00:34.757 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 19:00:36.041 26783 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 19:00:36.076 26783 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-09 19:00:36.099 26783 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.miui.home
+12-09 19:00:36.120 26783 IO_task_24 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.plugin.mall.ui.MallIndexUIv2}
+12-09 19:00:36.120 26783 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.home from=com.tencent.mm fromPkg=com.miui.home
+12-09 19:00:36.120 26783 IO_task_24 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 19:00:36.120 26783 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 19:00:36.120 26783 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-09 19:00:36.120 26783 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.tencent.mm
+12-09 19:00:36.132 26783 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.tencent.mm from=com.miui.home fromPkg=com.tencent.mm
+12-09 19:00:37.084 26783 IO_task_24 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.ui.LauncherUI}
+12-09 19:00:37.085 26783 IO_task_24 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 19:00:37.223 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 19:00:41.547 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 19:00:41.550 26783 IO_task_24 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-09 19:00:41.550 26783 IO_task_24 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 19:00:42.234 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 19:00:42.280 26783 IO_task_24 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.plugin.appbrand.ui.AppBrandUI00}
+12-09 19:00:42.281 26783 IO_task_24 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 19:00:42.368 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 19:00:43.246 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 19:02:46.885 26783 IO_task_25 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-09 19:02:46.885 26783 IO_task_25 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 19:02:46.893 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 19:02:48.148 26783 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 19:02:48.148 26783 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-09 19:02:48.149 26783 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.miui.home
+12-09 19:02:48.149 26783 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.home from=com.tencent.mm fromPkg=com.miui.home
+12-09 19:02:48.758 26783 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 19:02:48.758 26783 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-09 19:02:48.758 26783 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.miui.weather2
+12-09 19:02:48.758 26783 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.weather2 from=com.miui.home fromPkg=com.miui.weather2
+12-09 19:02:49.101 26783 IO_task_25 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.weather2/com.miui.weather2.ActivityWeatherMain}
+12-09 19:02:49.101 26783 IO_task_25 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 19:02:50.488 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 19:02:53.252 26783 IO_task_25 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.weather2/com.miui.weather2.ActivityDailyForecastDetail}
+12-09 19:02:53.252 26783 IO_task_25 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 19:04:10.905 26783 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 19:04:10.905 26783 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-09 19:04:10.905 26783 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.android.chrome
+12-09 19:04:10.905 26783 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.android.chrome from=com.miui.weather2 fromPkg=com.android.chrome
+12-09 19:04:11.043 26783 IO_task_26 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.android.chrome/org.chromium.chrome.browser.document.ChromeLauncherActivity}
+12-09 19:04:11.043 26783 IO_task_26 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 19:04:11.317 26783 IO_task_26 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+12-09 19:04:11.318 26783 IO_task_26 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 19:04:11.948 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 19:04:14.253 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 19:04:14.279 26783 IO_task_26 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.weather2/com.miui.weather2.ActivityDailyForecastDetail}
+12-09 19:04:14.279 26783 IO_task_26 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 19:04:15.269 26783 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 19:04:15.270 26783 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-09 19:04:15.270 26783 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.miui.weather2
+12-09 19:04:15.271 26783 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.weather2 from=com.android.chrome fromPkg=com.miui.weather2
+12-09 19:04:19.685 26783 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 19:04:19.685 26783 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-09 19:04:19.685 26783 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.android.chrome
+12-09 19:04:19.685 26783 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.android.chrome from=com.miui.weather2 fromPkg=com.android.chrome
+12-09 19:04:19.716 26783 IO_task_26 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.android.chrome/org.chromium.chrome.browser.document.ChromeLauncherActivity}
+12-09 19:04:19.716 26783 IO_task_26 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 19:04:19.817 26783 IO_task_26 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+12-09 19:04:19.817 26783 IO_task_26 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 19:04:20.653 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 19:04:23.634 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 19:04:23.666 26783 IO_task_26 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.weather2/com.miui.weather2.ActivityDailyForecastDetail}
+12-09 19:04:23.667 26783 IO_task_26 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 19:04:24.618 26783 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 19:04:24.618 26783 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-09 19:04:24.618 26783 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.miui.weather2
+12-09 19:04:24.619 26783 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.weather2 from=com.android.chrome fromPkg=com.miui.weather2
+12-09 19:04:26.408 26783 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_OFF
+12-09 19:04:26.408 26783 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-09 19:04:26.409 26783 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_OFF:android.intent.action.SCREEN_OFF
+12-09 19:05:10.776 26783 IO_task_27 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.weather2/com.miui.weather2.ActivityDailyForecastDetail}
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: none
+
+12-09 19:35:27.982 3398 Work-thread I VA_MemorySyncHelper: doSyncIfNeed scheduled with delay: 18.929666666666666 minutes
+12-09 19:35:27.983 3398 app-initial-0 I VA_ContactsUploadInitializer: initPhoneUploaderListener
+12-09 19:35:27.983 3398 Work-thread E VA_SystemAuthCheck: SecurityManager IS_SUPPORT_AUTH_USER error No field IS_SUPPORT_AUTH_USER in class Lmiui/security/SecurityManager; (declaration of 'miui.security.SecurityManager' appears in /system_ext/framework/miui-framework.jar)
+12-09 19:35:27.984 3398 main I VA_DarkUtils: isDarkModeEnabled: 0
+12-09 19:35:27.985 3398 main I VA_ExecutorFactory: getFixedThreadPoolExecutor
+12-09 19:35:27.986 3398 IO_task_1 I VA_DarkUtils: isDarkModeEnabled: 0
+12-09 19:35:27.987 3398 Work-thread I VA_SystemAuthCheck: isSupportAuthUser result = true
+12-09 19:35:27.988 3398 app-initial-0 I VA_PermissionUtils: permission android.permission.READ_CALL_LOG result = false
+12-09 19:35:27.988 3398 Work-thread I VA_CheckAuthManager: supportAuthCheck : supportOS3AuthCheck = false,   supportNewAuthCheck = true,supportOldAuthCheck = true
+12-09 19:35:27.988 3398 Work-thread I VA_CollectInitHelper: has scan return
+12-09 19:35:27.989 3398 Work-thread I VA_MemoryInitHelper: scanAndCompleteMemoryMeta start ===========
+12-09 19:35:27.989 3398 Work-thread I VA_MemoryInitHelper: hasScanExistMemoryData
+12-09 19:35:27.990 3398 app-initial-0 I VA_PermissionUtils: permission android.permission.READ_CONTACTS result = true
+12-09 19:35:27.993 3398 app-initial-0 I VA_ContactsUploadInitializer: registerContactsObserver: has READ_CONTACTS permission, registerContactsObserver
+12-09 19:35:27.994 3398 IO_task_3 I VA_BlurManagerCompat: isSupportBlur:true
+12-09 19:35:27.994 3398 IO_task_3 I VA_MainBoardBackgroundConfig: background type : 1
+12-09 19:35:27.995 3398 app-initial-1 I VA_BaseLibraryInitializer: create, real_version_code=507013040
+12-09 19:35:27.995 3398 app-initial-0 W VA_FileUtils: readFileFromAssets IOException xiaoai_config_table
+12-09 19:35:27.996 3398 app-initial-0 I VA_CloudConfigInitializer: lastUpdateTime = 1796747475250
+12-09 19:35:27.996 3398 app-initial-0 I VA_XAUpdate:UpdateHelper: parseConfigFromLocal: phone_level_config.json- reload from local file
+12-09 19:35:27.997 3398 main I VA_AppLocTimeObserver:  high version registerActivityObserver success enter 
+12-09 19:35:27.999 3398 main I VA_AccessibilityServiceProviderWrapper: setEnableStatus
+12-09 19:35:28.001 3398 main I VA_FeatureConfigProxy: isPad:false, isFoldDeviceInnerScreen:false
+12-09 19:35:28.003 3398 app-initial-0 I VA_Statistics: track: cache event
+12-09 19:35:28.004 3398 app-initial-0 I VA_DeviceTypeHelper: isLowLevelDevice has cache value:true
+12-09 19:35:28.005 3398 app-initial-0 I VA_CloudConfigInitializer: initScreenRecognitionConfig lastUpdateTime = 1796747640796
+12-09 19:35:28.005 3398 app-initial-0 I VA_CloudConfigInitializer: expiryPeriodMillis = 259200000 delayMillis = 228005
+12-09 19:35:28.006 3398 IO_task_1 I VA_FeatureConfigProxy: isPad:false, isFoldDeviceInnerScreen:false
+12-09 19:35:28.007 3398 main W VA_MediaStreamUtils: getVoiceAssistStreamType11
+12-09 19:35:28.007 3398 IO_task_1 I VA_WindowUtils: getCurrentWindowMetrics width:1080 height:2400context:com.xiaomi.voiceassistant.VAApplication@7b5260d
+12-09 19:35:28.007 3398 app-initial-0 I VA_CloudConfigInitializer: initDeepResearchTipConfig lastUpdateTime = 1796747641813
+12-09 19:35:28.007 3398 app-initial-0 I VA_CloudConfigInitializer: expiryPeriodMillis = 259200000 delayMillis = 7050
+12-09 19:35:28.008 3398 app-initial-0 I VA_CloudConfigInitializer: initBluthDeviceConfig lastUpdateTime = 1796748713469
+12-09 19:35:28.008 3398 app-initial-0 I VA_CloudConfigInitializer: expiryPeriodMillis = 86400000 delayMillis = 138415
+12-09 19:35:28.009 3398 app-initial-0 I VA_CloudConfigInitializer: syncPersonalInfoMemoryData randomNumber = 371442
+12-09 19:35:28.011 3398 Fixed_task_2 I VA_XAUpdate:UpdateHelper: parseConfigFromLocal: screen_recognition_config.json- reload from local file
+12-09 19:35:28.012 3398 IO_task_1 I VA_WindowUtils: getCurrentWindowMetrics width:1080 height:2400context:com.xiaomi.voiceassistant.VAApplication@7b5260d
+12-09 19:35:28.013 3398 Fixed_task_4 I VA_XAUpdate:UpdateHelper: parseConfigFromLocal: bluth_device_config.json- reload from local file
+12-09 19:35:28.014 3398 Fixed_task_3 I VA_XAUpdate:UpdateHelper: parseConfigFromLocal: deep_research_tip_config.json- reload from local file
+12-09 19:35:28.014 3398 IO_task_1 I VA_WindowUtils: getCurrentWindowMetrics width:1080 height:2400context:com.xiaomi.voiceassistant.VAApplication@7b5260d
+12-09 19:35:28.014 3398 app-initial-0 I VA_CloudConfigInitializer: loadPowerKeyTime = PowerKeyTimeConfig{powerkeyChangeVadTime=2000, powerkey3sOnTimeout=3000, powerkey3sOffTimeout=15000}
+12-09 19:35:28.015 3398 app-initial-0 I VA_CloudConfigInitializer: loadAiImgToImgConfig
+12-09 19:35:28.016 3398 app-initial-0 I VA_SimpleTask: Start: UpdateHelper 1796816128016
+12-09 19:35:28.017 3398 app-initial-0 I VA_NewFeatureGuideCacheHelper: cacheData, versionCode not change
+12-09 19:35:28.017 3398 Fixed_task_4 I VA_Statistics: track: cache event
+12-09 19:35:28.019 3398 Fixed_task_3 I VA_Statistics: track: cache event
+12-09 19:35:28.019 3398 Fixed_task_3 I VA_DeepResearchTipConfig: requestDeepResearchTipConfig deepResearchTips:[企业信用评价体系对市场的影响分析, 人民币全球化的基建完善与制度突破, 中东冲突下油价震荡与供应链重构, 详解伊朗停战条款的动机与战略考量, 深度解析AI大模型认知式升级路径, 中东冲突对各国能源转型影响, Sora关停对AI赛道影响解析, 解读高技术制造业PMI领跑逻辑, AI驱动半导体进入万亿美元时代, 国产半导体设备替代进程的影响, 限购限贷取消对楼市回暖趋势分析, OpenClaw部署热潮风险解析, 世界杯票价暴涨背后的体育经济解析, 深度解析库克卸任苹果CEO的影响, 从机器人半马看具身智能商业化进程, 霍尔木兹海峡对国际能源影响的解析, 解析存储短缺的成因和突破路径, 解析拼多多巨罚单背后的电商乱象, 详解龙虾背后的智能体协作AI革命, 解析AI编程工具对开发者的影响, 深度解析中国机器人产业的崛起路径, Cursor估值暴涨背后资本博弈, 解析美伊谈判下的中东局势演进, 解析量子计算与航天探索的关系, 详解实名制争议与AI治理的边界, 剖析苏超背后的草根体育行业发展, 详解标普指数与AI革命的联动影响]
+12-09 19:35:28.020 3398 Fixed_task_2 I VA_Statistics: track: cache event
+12-09 19:35:28.020 3398 Fixed_task_4 I VA_BluthDeviceConfig: applyConfig ids size: 10
+12-09 19:35:28.021 3398 Fixed_task_2 I VA_ScreenRecognitionConfig: requestScreenRecognitionConfig screenRecConfig:ScreenRecConfigBean(onlinePreDetectTimeout=2400, onlinePreDetectPhoneImageLength=0, onlinePreDetectPadImageLength=0)
+12-09 19:35:28.021 3398 IO_task_1 E VA_CardDecorView:fm_root_v5: CardDecorView.init
+12-09 19:35:28.024 3398 pool-8-thread-1 I VA_BaseLibraryInitializer: onInitCompleted
+12-09 19:35:28.026 3398 app-initial-0 I VA_AliveCore:ContentObserver: onChange uri = [content://com.xiaomi.assist.report/bind]
+12-09 19:35:28.037 3398 Work-thread E VA_VoiceTrigger:ForceDoze: SecurityCenterHelper.getUserId:0
+12-09 19:35:28.039 3398 main I VA_UiController: handleScreenManagerUpdated manager = com.xiaomi.voiceassistant.widget.d@4d438b1, screenType = FLOAT_SCREEN, size:0
+12-09 19:35:28.041 3398 Work-thread I VA_XAUpdate:UpdateHelper: parseConfigFromLocal: sync_wakeup_config.json- reload from local file
+12-09 19:35:28.046 3398 app-initial-0 W VA_AliveCore:ContentObserver: uri=content://com.xiaomi.assist.report/bind query bindEntryList=0
+12-09 19:35:28.046 3398 app-initial-0 I VA_AliveCore:ContentObserver: onChange uri = [content://com.xiaomi.assist.report/aliveStatus]
+12-09 19:35:28.047 3398 IO_task_2 I VA_AliveCore:AliveStatusUploader: queryAliveItem start ,debug false
+12-09 19:35:28.047 3398 app-initial-0 I VA_AliveCore:ContentObserver: onChange uri = [content://com.xiaomi.assist.report/coreStats]
+12-09 19:35:28.050 3398 app-initial-0 I VA_AliveCore:ContentObserver: queryCoreStatsItems
+12-09 19:35:28.051 3398 IO_task_2 I VA_AliveCore:AliveStatusUploader: queryAliveItem end ,time interval too short
+12-09 19:35:28.051 3398 Work-thread I VA_Statistics: track: cache event
+12-09 19:35:28.052 3398 Work-thread I VA_lab_wakup_work: updateConfig syncWakeUpConfig = 3
+12-09 19:35:28.055 3398 app-initial-1 I VA_BluetoothWakeSwitchSyncCoordinator: start: register listener, install observer, align once
+12-09 19:35:28.058 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 19:35:28.058 3398 app-initial-0 I VA_AliveCore:ContentObserver: queryCoreStatsItems  size=0
+12-09 19:35:28.058 3398 app-initial-0 I VA_AliveCore:ContentObserver: onChange uri = [content://com.xiaomi.assist.report/coreAlive]
+12-09 19:35:28.058 3398 app-initial-0 I VA_AliveCore:ContentObserver: queryCoreAliveItems
+12-09 19:35:28.066 3398 app-initial-1 I VA_BluetoothWakeUtil: ensureObserverInstalled: registered
+12-09 19:35:28.067 3398 app-initial-1 I VA_ExecutorFactory: getSingleThreadPoolExecutor
+12-09 19:35:28.072 3398 Work-thread I VA_all-offline:AllOfflineService: fromSettings=false
+12-09 19:35:28.072 3398 app-initial-0 I VA_AliveCore:ContentObserver: queryCoreAliveItems  size=0
+12-09 19:35:28.073 3398 Work-thread E VA_VoiceTrigger:ForceDoze: SecurityCenterHelper.getUserId:0
+12-09 19:35:28.076 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-09 19:35:28.076 3398 app-initial-0 I VA_HotUpdateUtils: clearReactNativeCache cacheVersionCode = 507013040, currentVersionCode = 507013040, isForceClear = false
+12-09 19:35:28.077 3398 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.home from=null fromPkg=com.miui.home
+12-09 19:35:28.079 3398 Work-thread W VA_PackageUtilsV2: getVersionCode: error
+12-09 19:35:28.080 3398 main I VA_VAJobService: start job: 110012
+12-09 19:35:28.081 3398 IO_task_3 I VA_SimpleTask: Start: UpdateHelper 1796816128081
+12-09 19:35:28.081 3398 Work-thread I VA_MemUtils: total mem = 11444M
+12-09 19:35:28.082 3398 main I VA_VAJobService: start job: 110007
+12-09 19:35:28.082 3398 Work-thread I VA_PackageUtils: isInstallAllOfflineApp=false versioncodeValid=false isDeviceSupport=true
+12-09 19:35:28.082 3398 app-initial-1 I VA_AiConn:AiConnStatsContentObserver: onChange uri = [content://com.xiaomi.ai.conn.stats/conn]
+12-09 19:35:28.086 3398 Work-thread I VA_all-offline:AllOfflineService: isAllOfflineApkOK = false
+12-09 19:35:28.086 3398 Work-thread I VA_all-offline:AllOfflineService: isAllOfflineApkOK = false
+12-09 19:35:28.087 3398 main I VA_VAJobService: start job: 110008
+12-09 19:35:28.090 3398 Work-thread I VA_TranslationAppInfoUtils:  not update Shortcut
+12-09 19:35:28.091 3398 main I VA_VAJobService: start job: 110011
+12-09 19:35:28.091 3398 Work-thread I VA_CardJsModulePackage: CardJsModulePackage
+12-09 19:35:28.091 3398 Work-thread I VA_AppInitializer: initReactNativeHost cardJsModulePackage hashCode 9049397
+12-09 19:35:28.092 3398 Work-thread I VA_VAReactNativeHost: init reactNativeHostListenerList = 0
+12-09 19:35:28.092 3398 main I VA_VAJobService: start job: 110013
+12-09 19:35:28.096 3398 app-initial-0 I VA_HotUpdateUtils: clearCache bundleNames llmskilllist.bundle
+12-09 19:35:28.096 3398 app-initial-1 W VA_AiConn:AiConnStatsContentObserver: uri=content://com.xiaomi.ai.conn.stats/conn query aiConnEntryList=0
+12-09 19:35:28.097 3398 app-initial-1 I VA_AccountInitializer: canUpdateAccount===false
+12-09 19:35:28.097 3398 app-initial-1 I VA_AccountHelper: getAuthToken start 
+12-09 19:35:28.100 3398 IO_task_5 I VA_SimpleTask: Start: UpdateHelper 1796816128100
+12-09 19:35:28.105 3398 IO_task_3 I VA_CTAUtils: isUseOldVersion isOldFileExit false isNewFileExit true
+12-09 19:35:28.105 3398 IO_task_3 I VA_CTAUtils: isUseOldVersion new file is exists
+12-09 19:35:28.106 3398 IO_task_3 I VA_VAJobService: copyOldVersion new file is exists
+12-09 19:35:28.106 3398 app-initial-0 I VA_HotUpdateUtils: filename: tools.bundle
+12-09 19:35:28.107 3398 pool-8-thread-1 I VA_BaseLibraryInitializer: onLoadCompleted
+12-09 19:35:28.108 3398 app-initial-0 I VA_HotUpdateUtils: filename: stream.bundle
+12-09 19:35:28.108 3398 app-initial-1 I VA_AccountHelper: getAuthToken end account duration=11
+12-09 19:35:28.108 3398 app-initial-0 I VA_HotUpdateUtils: filename: weather.bundle
+12-09 19:35:28.108 3398 app-initial-0 I VA_HotUpdateUtils: filename: translation.bundle
+12-09 19:35:28.108 3398 app-initial-0 I VA_HotUpdateUtils: filename: tools.bundle
+12-09 19:35:28.109 3398 app-initial-0 I VA_HotUpdateUtils: filename: stream.bundle
+12-09 19:35:28.109 3398 app-initial-0 I VA_HotUpdateUtils: filename: weather.bundle
+12-09 19:35:28.109 3398 app-initial-0 I VA_HotUpdateUtils: filename: translation.bundle
+12-09 19:35:28.113 3398 pool-8-thread-1 I VA_DeepThinkingButtonExposure: start
+12-09 19:35:28.117 3398 IO_task_2 I VA_DeviceTypeHelper: isLowLevelDevice has cache value:true
+12-09 19:35:28.117 3398 IO_task_2 I VA_DeviceTypeHelper: isLowLevelDevice has cache value:true
+12-09 19:35:28.119 3398 app-initial-1 I VA_AccountHelper: getServiceTokenResult account duration=0
+12-09 19:35:28.137 3398 Work-thread E VA_FileUtils: loadSleepModeConfig: parseObject=SleepModeConfig{sleepMaxVolume=5, wakeMinVolume=7}
+12-09 19:35:28.140 3398 IO_task_3 I VA_VAJobService: requestPrivacyUpdate privacyUpdate: -5
+12-09 19:35:28.142 3398 app-initial-1 I VA_UIAgent_UIAgent_UIAgentApplication: initUIAgent 
+12-09 19:35:28.145 3398 Work-thread I VA_FileUtils: loadSleepModeConfig: SleepModeConfig{sleepMaxVolume=5, wakeMinVolume=7}
+12-09 19:35:28.145 3398 Work-thread I VA_SleepModeUtils: initConfig: SLEEP_MAX_VOLUME=5 WAKE_MIN_VOLUME=7
+12-09 19:35:28.149 3398 DefaultDispatcher-worker-2 I VA_WindowUtils: getCurrentWindowMetrics width:1080 height:2400context:com.xiaomi.voiceassistant.VAApplication@7b5260d
+12-09 19:35:28.149 3398 DefaultDispatcher-worker-2 I VA_WindowUtils: getCurrentWindowMetrics width:1080 height:2400context:com.xiaomi.voiceassistant.VAApplication@7b5260d
+12-09 19:35:28.149 3398 DefaultDispatcher-worker-1 I VA_UIAgent_UIAgent_UIAgentApplication: phoneUIAgentTime:null
+12-09 19:35:28.154 3398 app-initial-1 I VA_DeviceTypeHelper: isLowLevelDevice has cache value:true
+12-09 19:35:28.156 3398 DefaultDispatcher-worker-2 I VA_WindowUtils: set windowType by reflect:2017
+12-09 19:35:28.163 3398 DefaultDispatcher-worker-1 I VA_UIAgent_UIAgent_MultiUiAgentController: isCrossDeviceState: false
+
+12-09 19:35:28.167 3398 Work-thread I VA_MainProcessInitializer: isCanceledAutoStartTime = true
+12-09 19:35:28.167 3398 Work-thread I VA_SimpleTask: Start: UpdateHelper 1796816128167
+12-09 19:35:28.172 3398 IO_task_3 E VA_VAJobService: requestPrivacyUpdate exception: com.alibaba.fastjson.JSONException: syntax error,except start with { or [,but actually start with int
+12-09 19:35:28.184 3398 Work-thread I VA_AccountInitializer: OnAccountsUpdateListener onAccountsUpdated
+12-09 19:35:28.187 3398 Work-thread W VA_FG_UiSettingsHelper: isDesktopSupportBack is false;source=MAIN_START
+12-09 19:35:28.187 3398 DefaultDispatcher-worker-2 I VA_UIAgent_SimulateGestureManager: init, screenWidth: 1080, screenHeight: 2400
+12-09 19:35:28.188 3398 DefaultDispatcher-worker-2 I VA_UIAgent_UiAgentManager: uiagent sdk init: screenWidth:1080 screenHeight:2400 useInputManager:true configParams:UIAgentConfigParams(disableWhiteListCheck=true, enableSafeCheck=true, useScreenLock=false, usePauseCountdown=false, uiAutoStart=false)
+12-09 19:35:28.195 3398 IO_task_4 I VA_VAJobService: onStartOperationTutorialRankSyncJob mAiSkillPush is false
+12-09 19:35:28.384 3398 IO_task_2 I VA_AuthConfig: isPhone
+12-09 19:35:28.386 3398 IO_task_2 W VA_MiSpeechSDK:MiAiEngine: initEngine: aivsConfig is null
+12-09 19:35:28.391 3398 IO_task_2 I VA_AivsConfigHelper: currentEnv: 0
+12-09 19:35:28.391 3398 IO_task_2 I VA_MiPushManager: getRegId isInit false
+12-09 19:35:28.392 3398 IO_task_2 I VA_MiPushManager: initPush
+12-09 19:35:28.433 3398 IO_task_2 I VA_MiPushManager: initPush Success
+12-09 19:35:28.439 3398 IO_task_2 I VA_MiPushManager: regId isEmpty = false
+12-09 19:35:28.440 3398 IO_task_2 I VA_AivsConfigHelper: regId = 1tT7VoOXuEaBhSKk7XMhhnmNvBxPnNWH9nkGE5Z1/fwenq8ILAnIBaBLl91YfvHJ
+12-09 19:35:28.448 3398 IO_task_2 I VA_FileUtils: loadCommonInfo from cloud config class cm0.c
+12-09 19:35:28.448 3398 IO_task_2 E VA_FileUtils: clearCache dialect_settings_config.json
+12-09 19:35:28.450 3398 IO_task_1 I VA_DeviceTypeHelper: isLowLevelDevice has cache value:true
+12-09 19:35:28.457 3398 IO_task_1 I VA_DeviceTypeHelper: isLowLevelDevice has cache value:true
+12-09 19:35:28.461 3398 pool-15-thread-1 I VA_MiPushManager: regId = 1tT7VoOXuEaBhSKk7XMhhnmNvBxPnNWH9nkGE5Z1/fwenq8ILAnIBaBLl91YfvHJ isUploadRegId = false isMainProcess=true
+12-09 19:35:28.476 3398 IO_task_1 I VA_UiUtils: updateTextScaleAndDensity before: density:2.750000, scaleDensity:2.878820, fontScale:1.046844
+12-09 19:35:28.477 3398 IO_task_1 I VA_UiUtils: updateTextScaleAndDensity after: density:2.750000, scaleDensity:2.750000, fontScale:1.000000
+12-09 19:35:28.483 3398 Work-thread I VA_NetworkStateReceiver: network state changed: true
+12-09 19:35:28.483 3398 Work-thread I VA_MemorySyncHelper: 网络已连接,doSyncIfNeed
+12-09 19:35:28.483 3398 Work-thread I VA_MemorySyncHelper: doSyncIfNeed scheduled with delay: 9.242266666666666 minutes
+12-09 19:35:28.492 3398 IO_task_2 I VA_AivsConfigHelper: Config lang = zh-CN;vendor=null;langs=[zh-CN]
+12-09 19:35:28.492 3398 IO_task_2 I VA_MiSpeechSDK:MiAiEngine: initEngine===createEngine=hasAccount=getAuthorization
+12-09 19:35:28.492 3398 IO_task_2 I VA_MiSpeechSDK:MiAiEngine: EvaluateHelper:false
+12-09 19:35:28.535 3398 IO_task_2 I VA_MiSpeechSDK:MiAiEngine: createClientInfo engineId = getAuthorization_39ea95fd4e914e5da4b4a7de243c3571
+12-09 19:35:28.535 3398 IO_task_2 I VA_MiSpeechSDK:MiAiEngine: createClientInfo engineId = getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b
+12-09 19:35:28.545 3398 IO_task_2 I VA_AivsSDK-[AIVS 14540-IO_task_2] MiHttpClientUtil: start called.
+12-09 19:35:28.564 3398 IO_task_1 I VA_AsrTextView: setGravity 8388611
+12-09 19:35:28.573 3398 IO_task_2 I VA_AivsSDK-[AIVS 14540-IO_task_2] EngineImpl-getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b: init: mix engine=false, channel type=-1
+12-09 19:35:28.574 3398 IO_task_2 I VA_AivsSDK-[AIVS 14540-IO_task_2] EngineImpl-getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b: init: not mix engine, channel type=-1
+12-09 19:35:28.574 3398 IO_task_2 I VA_AivsSDK-[AIVS 14540-IO_task_2] EngineImpl-getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b: onInitMixEngine: not mix engine capability.
+12-09 19:35:28.576 3398 IO_task_2 I VA_AivsSDK-[AIVS 14540-IO_task_2] MiHttpClientUtil: get default builder.
+12-09 19:35:28.576 3398 IO_task_1 I VA_AsrTextView: hintType DEFAULT
+12-09 19:35:28.577 3398 IO_task_1 I VA_AsrTextView: hint 发消息或按住说话...
+12-09 19:35:28.644 3398 IO_task_2 I VA_AivsSDK-[AIVS 14540-IO_task_2] MediaPlayerImpl-getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b: init: sampleRate = 16000
+12-09 19:35:28.644 3398 IO_task_2 I VA_AivsSDK-[AIVS 14540-IO_task_2] MediaPlayerImpl-getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b: release start
+12-09 19:35:28.644 3398 IO_task_2 I VA_AivsSDK-[AIVS 14540-IO_task_2] MediaPlayerImpl-getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b: release end
+12-09 19:35:28.685 3398 IO_task_1 I VA_FeatureConfigProxy: isPad:false, isFoldDeviceInnerScreen:false
+12-09 19:35:28.687 3398 IO_task_1 I VA_MainInputAudioView: setOnAudioViewListener com.xiaomi.voiceassistant.mainui.inputmodulev3.InputModuleViewV3$i@b6731ba
+12-09 19:35:28.711 3398 IO_task_2 I VA_AivsSDK-[AIVS 14540-IO_task_2] EngineImpl-getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b: use cloud control link mode xmd
+12-09 19:35:28.712 3398 IO_task_2 I VA_AivsSDK-[AIVS 14540-IO_task_2] EngineImpl-getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b: changeChannel: channelType=1, isNeedTrackInfo=false
+12-09 19:35:28.712 3398 IO_task_2 I VA_AivsSDK-[AIVS 14540-IO_task_2] MiHttpClientUtil: get default builder.
+12-09 19:35:28.729 3398 IO_task_1 I VA_CachedAsyncInflater: fm_root_v5 onInflateFinished
+12-09 19:35:28.752 3398 PlayerImplThread I VA_AivsSDK-[AIVS 14588-PlayerImplThread] MediaPlayerImpl-getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b: getCodecName: c2.mtk.mp3.decoder
+12-09 19:35:28.758 3398 IO_task_2 I VA_AivsSDK-[AIVS 14540-IO_task_2] MiHttpClientUtil: get default builder.
+12-09 19:35:28.759 3398 IO_task_2 I VA_AivsSDK-[AIVS 14540-IO_task_2] HttpDns: init url:xmd://accessxmd.speech.xiaomixiaoai.com/speech/v1.0/longaccess, channel type:xmd
+12-09 19:35:28.760 3398 IO_task_2 I VA_AivsSDK-[AIVS 14540-IO_task_2] HttpDns: parse: host=accessxmd.speech.xiaomixiaoai.com, port=-1
+12-09 19:35:28.760 3398 IO_task_2 I VA_AivsSDK-[AIVS 14540-IO_task_2] MiHttpClientUtil: get default builder.
+12-09 19:35:28.773 3398 IO_task_2 I VA_AivsSDK-[AIVS 14540-IO_task_2] MiHttpClientUtil: get default builder.
+12-09 19:35:28.777 3398 IO_task_2 W VA_AivsSDK-[AIVS 14540-IO_task_2] certManager: start: start called!
+12-09 19:35:28.790 3398 IO_task_2 I VA_AivsSDK-[AIVS 14540-IO_task_2] certManager: updateParams....
+12-09 19:35:28.811 3398 IO_task_2 W VA_AivsSDK-[AIVS 14540-IO_task_2] EngineImpl-getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b: versionName=1.74.5, versionCode=20260331, engineId=getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b,GIT_COMMIT=3e0fb75dc, spec version=0.1.582
+12-09 19:35:28.811 3398 IO_task_2 I VA_MiSpeechSDK:MiAiEngine: init: ul.j@fcf7d6a engineid: getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b
+12-09 19:35:28.811 3398 IO_task_2 I VA_MiSpeechSDK:MiAiEngine: post updateGlobalContexts, mEngine=getAuthorization
+12-09 19:35:28.812 3398 IO_task_2 I VA_AivsSDK-[AIVS 14540-IO_task_2] OAuthProvider: getAuthHeader: forceRefresh : false isTrack : false
+12-09 19:35:28.817 3398 TrackThread I VA_AivsSDK-[AIVS 14594-TrackThread] BaseTrackStrategy: postTrackInfo:start to post
+12-09 19:35:28.828 3398 TrackThread I VA_AivsSDK-[AIVS 14594-TrackThread] InternalTrackStrategy: sendTrackInfo: 
+12-09 19:35:28.982 3398 main I VA_SystemLocation: getLastKnowLocation from LocationManager
+12-09 19:35:28.993 3398 Scheduled_task_1 I VA_SystemLocation: getLastKnowLocation from LocationManager
+12-09 19:35:28.994 3398 main I VA_SystemLocation: getLastKnowLocation is null:false, providers count: 4
+12-09 19:35:28.994 3398 main I VA_LocationManagerInitializer: Location already available after init, no need to warmup
+12-09 19:35:29.002 3398 Work-thread I VA_AppIconManager: isSupportUninstall=uninstall=false
+12-09 19:35:29.002 3398 Scheduled_task_1 I VA_SystemLocation: getLastKnowLocation is null:false, providers count: 4
+12-09 19:35:29.003 3398 Scheduled_task_1 I VA_AiLocationManager: getLocationAddress: get address from geocoder and updating cache
+12-09 19:35:29.003 3398 Scheduled_task_1 I VA_AiLocationManager: getAddressFromGeocoder: geoCoder getFromLocation
+12-09 19:35:29.005 3398 Work-thread I VA_AudioPlayManager: registerCallback zc0.a$a@40aee27
+12-09 19:35:29.009 3398 Work-thread I VA_SkillEngine: SkillEngine init
+12-09 19:35:29.029 3398 Work-thread I VA_SkillResourceManager: begin init: false
+12-09 19:35:29.030 3398 Work-thread I VA_SkillEngine: SkillCallBack onSuccess
+12-09 19:35:29.041 3398 Scheduled_task_1 I VA_PathIdTrackHelper: initPathId: d8d2419dd55f4d07bd383df2ec57a1d6
+12-09 19:35:29.042 3398 Scheduled_task_1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:35:29.042 3398 Scheduled_task_1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:35:29.043 3398 Scheduled_task_1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:29.044 3398 Scheduled_task_1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:29.045 3398 Scheduled_task_1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:35:29.045 3398 Scheduled_task_1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:29.045 3398 Scheduled_task_1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:29.149 3398 Scheduled_task_1 I VA_Statistics: init complete
+12-09 19:35:29.150 3398 Scheduled_task_1 I VA_Statistics: trackCachedEvent complete
+12-09 19:35:29.150 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:29.150 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:29.151 3398 pool-18-thread-1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:35:29.151 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:29.151 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:29.169 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:29.170 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:29.170 3398 pool-18-thread-1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:35:29.170 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:29.170 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:29.174 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:29.174 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:29.174 3398 pool-18-thread-1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:35:29.174 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:29.175 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:29.178 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:29.178 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:29.178 3398 pool-18-thread-1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:35:29.179 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:29.179 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:29.184 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:29.184 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:29.184 3398 pool-18-thread-1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:35:29.184 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:29.185 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:29.304 3398 main I VA_AivsSDK-[AIVS 2-main] NetworkUtils: onReceive: CONNECTIVITY_ACTION, type=1
+12-09 19:35:29.499 3398 OkHttp https://tracker.xiaomixiaoai.com/... E VA_AivsSDK-[AIVS 14598-OkHttp https://tracker.xiaomixia] TrackCapabilityImpl: onEventTrack: onFailure
+12-09 19:35:29.642 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:29.643 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:29.643 3398 pool-18-thread-1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:35:29.643 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:29.643 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:29.645 3398 main I VA_SimpleTask: Finish: UpdateHelper 1796816128016 used time:1629
+12-09 19:35:29.648 3398 IO_task_2 I VA_AivsSDK-[AIVS 14540-IO_task_2] OAuthProvider: getAuthHeader: forceRefresh : false isTrack : false
+12-09 19:35:29.738 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:29.738 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:29.738 3398 pool-18-thread-1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:35:29.738 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:29.738 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:29.741 3398 main I VA_SimpleTask: Finish: UpdateHelper 1796816128081 used time:1660
+12-09 19:35:29.745 3398 IO_task_2 I VA_AivsSDK-[AIVS 14540-IO_task_2] OAuthProvider: getAuthHeader: forceRefresh : false isTrack : false
+12-09 19:35:29.807 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:29.807 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:29.807 3398 pool-18-thread-1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:35:29.807 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:29.808 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:29.809 3398 main I VA_SimpleTask: Finish: UpdateHelper 1796816128100 used time:1709
+12-09 19:35:29.813 3398 IO_task_4 I VA_AivsSDK-[AIVS 14556-IO_task_4] OAuthProvider: getAuthHeader: forceRefresh : false isTrack : false
+12-09 19:35:29.813 3398 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: updateGlobalContexts===1
+12-09 19:35:29.815 3398 AsyncGlobalContext1 I VA_AsyncGlobalContext: MESSAGE_UPDATE_GLOBAL_CONTEXTS_COMPLETE
+12-09 19:35:29.815 3398 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: MESSAGE_UPDATE_GLOBAL_CONTEXTS_COMPLATE
+12-09 19:35:29.815 3398 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: updateGlobalContexts===2
+12-09 19:35:29.817 3398 MiAiEngine I VA_AgentActionManager: isBootGuide deviceProvisioned:1
+12-09 19:35:29.817 3398 MiAiEngine I VA_AgentActionManager: init ActionManager
+12-09 19:35:29.851 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:29.851 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:29.851 3398 pool-18-thread-1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:35:29.852 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:29.852 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:29.853 3398 main I VA_SimpleTask: Finish: UpdateHelper 1796816128167 used time:1686
+12-09 19:35:30.148 3398 IO_task_4 I VA_XAUpdate:UpdateHelper: notifyDataReceive: downloadinfo=fileName = img_to_img_config.json
+downloadResultSucc = false
+downloadFailReason = serverVersion <= clientVersion : serverVersion = 2 clientVersion = 2
+process = 0
+version = -1
+12-09 19:35:30.150 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:30.150 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:30.151 3398 pool-18-thread-1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:35:30.151 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:30.151 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:30.151 3398 Work-thread I VA_SimpleTask: Start: UpdateHelper 1796816130151
+12-09 19:35:30.153 3398 IO_task_2 I VA_XAUpdate:UpdateHelper: notifyDataReceive: downloadinfo=fileName = screen_recognition_package_black_list_config.json
+downloadResultSucc = false
+downloadFailReason = serverVersion <= clientVersion : serverVersion = 58 clientVersion = 58
+process = 0
+version = -1
+12-09 19:35:30.156 3398 IO_task_3 I VA_XAUpdate:UpdateHelper: notifyDataReceive: downloadinfo=fileName = xiaoai_csj_ad_config.json
+downloadResultSucc = false
+downloadFailReason = serverVersion <= clientVersion : serverVersion = 1 clientVersion = 1
+process = 0
+version = -1
+12-09 19:35:30.161 3398 IO_task_3 E VA_FileUtils: clearCache xiaoai_csj_ad_config.json
+12-09 19:35:30.161 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:30.161 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:30.161 3398 pool-18-thread-1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:35:30.162 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:30.162 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:30.166 3398 IO_task_2 I VA_VAJobService: download white package config = fileName = screen_recognition_package_black_list_config.json
+downloadResultSucc = false
+downloadFailReason = serverVersion <= clientVersion : serverVersion = 58 clientVersion = 58
+process = 0
+version = -1
+12-09 19:35:30.166 3398 IO_task_2 E VA_FileUtils: clearCache screen_recognition_package_black_list_config.json
+12-09 19:35:30.167 3398 IO_task_1 I VA_XAUpdate:UpdateHelper: notifyDataReceive: downloadinfo=fileName = commercial_package_white_list.json
+downloadResultSucc = false
+downloadFailReason = serverVersion <= clientVersion : serverVersion = 3 clientVersion = 3
+process = 0
+version = -1
+12-09 19:35:30.167 3398 IO_task_1 I VA_VAJobService: download white package config = fileName = commercial_package_white_list.json
+downloadResultSucc = false
+downloadFailReason = serverVersion <= clientVersion : serverVersion = 3 clientVersion = 3
+process = 0
+version = -1
+12-09 19:35:30.167 3398 IO_task_1 E VA_FileUtils: clearCache commercial_package_white_list.json
+12-09 19:35:30.167 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:30.168 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:30.168 3398 pool-18-thread-1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:35:30.168 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:30.168 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:30.168 3398 IO_task_5 I VA_CSJAdCloudConfig: xiaoai_csj_ad_config.json is_ad_show_enable=true
+12-09 19:35:30.172 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:30.172 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:30.172 3398 pool-18-thread-1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:35:30.172 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:30.172 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:30.176 3398 IO_task_4 I VA_AiImageModuleProvider: loadAiImageConfig success data = {"ai_gen_image":{"title":""},"img_to_img":{"img_funcs":[{"darkFuncIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/9ea5cf147b894f663651344e3ffadbac-remove_passersby_dark.png","funcAction":"remove_passersby","funcIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/bc44b76e023260968605ef0dc002f6e2-remove_passersby.png","funcId":1,"funcName":"消除路人"},{"darkFuncIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/37e3b07b61cb28fe4de6f69f5f861d46-hd_upscale_dark.png","funcAction":"hd_upscale","funcIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/8024862037be5fbcee0e4267ae39f83c-hd_upscale.png","funcId":2,"funcName":"变高清"},{"darkFuncIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/f3d4e4023b6b9efd1237647fbed15747-image_enlarge_dark.png","funcAction":"image_enlarge","funcIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/50747ec2630291ca251313f2264e9e6f-image_enlarge.png","funcId":3,"funcName":"AI扩图"}],"img_styles":[{"styleIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/7cd382b13c1481ca1e7551735cde007d-food_newyear_style.png","styleId":1,"styleName":"美食滤镜","styleType":"food_newyear_style"},{"styleIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/a28f49b501ee0a282a9d1c6068e84a7e-street_newyear_style.png","styleId":2,"styleName":"一键年味","styleType":"street_newyear_style"},{"styleIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/05e120ae660740508a56c223cf379e2e-photography_ancient_style.png","styleId":3,"styleName":"摄影古风","styleType":"photography_ancient_style"},{"styleIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/db1bd3845f23c6acb78fa11e7f93b9b7-3d_clay_style.png","styleId":4,"styleName":"3D粘土","styleType":"3d_clay_style"},{"styleIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/9d74e3add920072eff3a8712aa1c4dcc-furry_and_cute_style.png","styleId":5,"styleName":"毛茸茸可爱","styleType":"furry_and_cute_style"},{"styleIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/fca4061b8a6da473c799fd7ef6fb24d2-id_photo_style.png","styleId":6,"styleName":"证件照","styleType":"id_photo_style"},{"styleIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/46f8565b2d38723ad87e0faf253be5b9-ai_photo_style.png","styleId":7,"styleName":"AI写真","styleType":"ai_photo_style"},{"styleIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/c6d662561c9287800adbfa215031bd17-ai_dress_up_style.png","styleId":8,"styleName":"AI换装","styleType":"ai_dress_up_style"},{"styleIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/90751f0d61dc6df487dc98449b16a91c-color_comics_style.png","styleId":9,"styleName":"彩色漫画","styleType":"color_comics_style"},{"styleIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/fcc052a922acf50a2884c44c3426e5b7-showa_retro_style.png","styleId":10,"styleName":"昭和复古","styleType":"showa_retro_style"},{"styleIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/98f3a6350039c18f0d684a5f677d19a7-blues_hour_style.png","styleId":11,"styleName":"蓝调时刻","styleType":"blues_hour_style"}],"title":"随心修图"},"txt_to_img":{"img_radios":[{"darkFuncIcon":"","funcAction":"one_to_one","funcIcon":"","funcId":1,"funcName":"1:1"},{"darkFuncIcon":"","funcAction":"four_to_three","funcIcon":"","funcId":2,"funcName":"4:3"},{"darkFuncIcon":"","funcAction":"three_to_four","funcIcon":"","funcId":3,"funcName":"3:4"},{"darkFuncIcon":"","funcAction":"sixteen_to_nine","funcIcon":"","funcId":4,"funcName":"16:9"},{"darkFuncIcon":"","funcAction":"nine_to_sixteen","funcIcon":"","funcId":5,"funcName":"9:16"},{"darkFuncIcon":"","funcAction":"three_to_two","funcIcon":"","funcId":6,"funcName":"3:2"},{"darkFuncIcon":"","funcAction":"two_to_three","funcIcon":"","funcId":7,"funcName":"2:3"}],"img_styles":[{"styleIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/eb8575fa8e9b6fc45488e75533a0d3b3-jixiangnianhua.jpg","styleId":1,"styleName":"吉祥年画","styleType":"jixiangnianhua"},{"styleIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/a4e321ac248186cfc6daf8dcca2b2009-bxueshijie.jpg","styleId":2,"styleName":"冰雪世界","styleType":"bxueshijie"},{"styleIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/16390345d244db3fb62175cd7eadd712-emoji_style.png","styleId":3,"styleName":"Emoji小人","styleType":"emoji_style"},{"styleIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/366a04ecd21e69a4da43e20e454fda6c-retro_comic_girl_style.png","styleId":4,"styleName":"复古漫画女孩","styleType":"retro_comic_girl_style"},{"styleIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/84aae1b510d3ff83db726749afbba211-ghibli_illustrations_style.png","styleId":5,"styleName":"吉卜力插画","styleType":"ghibli_illustrations_style"},{"styleIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/c923fa2884972921254e285bfb3b3c7b-img_v3_02r9_2d97a823-34da-43fd-9b27-25835fc785cg.jpg","styleId":6,"styleName":"水下摄影","styleType":"underwater_photography_style"},{"styleIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/b328ccb7c86af5bad3288c896b3f019f-polaroid_style.png","styleId":7,"styleName":"宝利来风格","styleType":"polaroid_style"},{"styleIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/6005134ab6897b0a0e6fafdbd80a6947-adv_poster_design_style.png","styleId":8,"styleName":"广告海报设计","styleType":"adv_poster_design_style"},{"styleIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/27a71924ba804717aa045ec133fc46e4-japanese_anime_style.png","styleId":9,"styleName":"日漫风格","styleType":"japanese_anime_style"},{"styleIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/dd97706c95f9895771728fea99dadef3-picture_book_style.png","styleId":10,"styleName":"绘本风格","styleType":"picture_book_style"},{"styleIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/e0b46bfbb41e819a4ed22248f1db7990-hong_kong_films_style.png","styleId":11,"styleName":"香港电影","styleType":"hong_kong_films_style"},{"styleIcon":"https://cdn.cnbj1.fds.api.mi-img.com/ai-gray-config-management/prod/h5-factory/2ddca6820291c6f1f5762bb02e45c385-mottled_light_and_shadow_style.png","styleId":12,"styleName":"光影斑驳","styleType":"mottled_light_and_shadow_style"}],"title":"AI文生图"}}
+12-09 19:35:30.177 3398 IO_task_4 E VA_FileUtils: clearCache img_to_img_config.json
+12-09 19:35:30.177 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:30.177 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:30.177 3398 pool-18-thread-1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:35:30.178 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:30.178 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:30.195 3398 IO_task_6 I VA_AivsSDK-[AIVS 14558-IO_task_6] OAuthProvider: getAuthHeader: forceRefresh : false isTrack : false
+12-09 19:35:30.279 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:30.279 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:30.279 3398 pool-18-thread-1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:35:30.280 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:30.280 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:30.281 3398 main I VA_SimpleTask: Finish: UpdateHelper 1796816130151 used time:130
+12-09 19:35:30.463 3398 Scheduled_task_1 I VA_MiPushManager: regId execute 10s later regId = 1tT7VoOXuEaBhSKk7XMhhnmNvBxPnNWH9nkGE5Z1/fwenq8ILAnIBaBLl91YfvHJ
+12-09 19:35:30.464 3398 Scheduled_task_1 I VA_SpeechEngineHelper: getMainEngine: sCacheMainEngine=null
+12-09 19:35:30.464 3398 Scheduled_task_1 I VA_SpeechEngineHelper: initMainEngine isForce= false sCacheMainEngine = null
+12-09 19:35:30.464 3398 Scheduled_task_1 E VA_SpeechEngineHelper:  account mode
+12-09 19:35:30.471 3398 Scheduled_task_1 W VA_MiSpeechSDK:MiAiEngine: initEngine: aivsConfig is null
+12-09 19:35:30.471 3398 Scheduled_task_1 I VA_AivsConfigHelper: currentEnv: 0
+12-09 19:35:30.471 3398 Scheduled_task_1 I VA_MiPushManager: getRegId isInit true
+12-09 19:35:30.472 3398 Scheduled_task_1 I VA_MiPushManager: regId isEmpty = false
+12-09 19:35:30.472 3398 Scheduled_task_1 I VA_AivsConfigHelper: regId = 1tT7VoOXuEaBhSKk7XMhhnmNvBxPnNWH9nkGE5Z1/fwenq8ILAnIBaBLl91YfvHJ
+12-09 19:35:30.472 3398 Scheduled_task_1 I VA_AivsConfigHelper: Config lang = zh-CN;vendor=null;langs=[zh-CN]
+12-09 19:35:30.472 3398 Scheduled_task_1 I VA_MiSpeechSDK:MiAiEngine: initEngine===createEngine=hasAccount=main
+12-09 19:35:30.472 3398 Scheduled_task_1 I VA_MiSpeechSDK:MiAiEngine: EvaluateHelper:false
+12-09 19:35:30.472 3398 Scheduled_task_1 I VA_MiSpeechSDK:MiAiEngine: createClientInfo engineId = main_30fab98a964f46a1bc09bba4822b15b4
+12-09 19:35:30.473 3398 Scheduled_task_1 I VA_MiSpeechSDK:MiAiEngine: createClientInfo engineId = main_c92cf8f1c94243c88835207a1e400fce
+12-09 19:35:30.473 3398 Scheduled_task_1 I VA_AivsSDK-[AIVS 14531-Scheduled_task_1] MiHttpClientUtil: start called.
+12-09 19:35:30.473 3398 Scheduled_task_1 I VA_AivsSDK-[AIVS 14531-Scheduled_task_1] MiHttpClientUtil: already started, skip.
+12-09 19:35:30.473 3398 Scheduled_task_1 I VA_AivsSDK-[AIVS 14531-Scheduled_task_1] EngineImpl-main_c92cf8f1c94243c88835207a1e400fce: init: mix engine=false, channel type=-1
+12-09 19:35:30.473 3398 Scheduled_task_1 I VA_AivsSDK-[AIVS 14531-Scheduled_task_1] EngineImpl-main_c92cf8f1c94243c88835207a1e400fce: init: not mix engine, channel type=-1
+12-09 19:35:30.473 3398 Scheduled_task_1 I VA_AivsSDK-[AIVS 14531-Scheduled_task_1] EngineImpl-main_c92cf8f1c94243c88835207a1e400fce: onInitMixEngine: not mix engine capability.
+12-09 19:35:30.474 3398 Scheduled_task_1 I VA_AivsSDK-[AIVS 14531-Scheduled_task_1] MiHttpClientUtil: get default builder.
+12-09 19:35:30.476 3398 Scheduled_task_1 I VA_AivsSDK-[AIVS 14531-Scheduled_task_1] MediaPlayerImpl-main_c92cf8f1c94243c88835207a1e400fce: init: sampleRate = 16000
+12-09 19:35:30.476 3398 Scheduled_task_1 I VA_AivsSDK-[AIVS 14531-Scheduled_task_1] MediaPlayerImpl-main_c92cf8f1c94243c88835207a1e400fce: release start
+12-09 19:35:30.477 3398 Scheduled_task_1 I VA_AivsSDK-[AIVS 14531-Scheduled_task_1] MediaPlayerImpl-main_c92cf8f1c94243c88835207a1e400fce: release end
+12-09 19:35:30.479 3398 PlayerImplThread I VA_AivsSDK-[AIVS 14623-PlayerImplThread] MediaPlayerImpl-main_c92cf8f1c94243c88835207a1e400fce: getCodecName: c2.mtk.mp3.decoder
+12-09 19:35:30.490 3398 Scheduled_task_1 I VA_AivsSDK-[AIVS 14531-Scheduled_task_1] EngineImpl-main_c92cf8f1c94243c88835207a1e400fce: use cloud control link mode xmd
+12-09 19:35:30.490 3398 Scheduled_task_1 I VA_AivsSDK-[AIVS 14531-Scheduled_task_1] EngineImpl-main_c92cf8f1c94243c88835207a1e400fce: changeChannel: channelType=1, isNeedTrackInfo=false
+12-09 19:35:30.490 3398 Scheduled_task_1 I VA_AivsSDK-[AIVS 14531-Scheduled_task_1] MiHttpClientUtil: get default builder.
+12-09 19:35:30.491 3398 Scheduled_task_1 I VA_AivsSDK-[AIVS 14531-Scheduled_task_1] MiHttpClientUtil: get default builder.
+12-09 19:35:30.491 3398 Scheduled_task_1 I VA_AivsSDK-[AIVS 14531-Scheduled_task_1] HttpDns: init url:xmd://accessxmd.speech.xiaomixiaoai.com/speech/v1.0/longaccess, channel type:xmd
+12-09 19:35:30.491 3398 Scheduled_task_1 I VA_AivsSDK-[AIVS 14531-Scheduled_task_1] HttpDns: parse: host=accessxmd.speech.xiaomixiaoai.com, port=-1
+12-09 19:35:30.491 3398 Scheduled_task_1 I VA_AivsSDK-[AIVS 14531-Scheduled_task_1] MiHttpClientUtil: get default builder.
+12-09 19:35:30.495 3398 Scheduled_task_1 I VA_AivsSDK-[AIVS 14531-Scheduled_task_1] MiHttpClientUtil: get default builder.
+12-09 19:35:30.495 3398 Scheduled_task_1 W VA_AivsSDK-[AIVS 14531-Scheduled_task_1] certManager: start: start called!
+12-09 19:35:30.500 3398 Scheduled_task_1 I VA_AivsSDK-[AIVS 14531-Scheduled_task_1] certManager: already started, ignore.
+12-09 19:35:30.506 3398 Scheduled_task_1 W VA_AivsSDK-[AIVS 14531-Scheduled_task_1] EngineImpl-main_c92cf8f1c94243c88835207a1e400fce: versionName=1.74.5, versionCode=20260331, engineId=main_c92cf8f1c94243c88835207a1e400fce,GIT_COMMIT=3e0fb75dc, spec version=0.1.582
+12-09 19:35:30.506 3398 Scheduled_task_1 I VA_MiSpeechSDK:MiAiEngine: init: ul.j@17b75e2 engineid: main_c92cf8f1c94243c88835207a1e400fce
+12-09 19:35:30.507 3398 Scheduled_task_1 I VA_SkillResourceManager: begin init: true
+12-09 19:35:30.525 3398 TrackThread I VA_AivsSDK-[AIVS 14628-TrackThread] BaseTrackStrategy: postTrackInfo:start to post
+12-09 19:35:30.537 3398 TrackThread I VA_AivsSDK-[AIVS 14628-TrackThread] InternalTrackStrategy: sendTrackInfo: 
+12-09 19:35:30.579 3398 OkHttp https://tracker.xiaomixiaoai.com/... E VA_AivsSDK-[AIVS 14629-OkHttp https://tracker.xiaomixia] TrackCapabilityImpl: onEventTrack: onFailure
+12-09 19:35:30.788 3398 main I VA_AivsSDK-[AIVS 2-main] NetworkUtils: onReceive: CONNECTIVITY_ACTION, type=1
+12-09 19:35:30.792 3398 IO_task_6 I VA_XAUpdate:UpdateHelper: notifyDataReceive: downloadinfo=fileName = xiaoai_wakeup_ding_play_switch
+downloadResultSucc = false
+downloadFailReason = serverVersion <= clientVersion : serverVersion = 1 clientVersion = 1
+process = 0
+version = -1
+12-09 19:35:30.793 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:30.794 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:30.794 3398 pool-18-thread-1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:35:30.794 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:30.795 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:30.797 3398 IO_task_6 I VA_DingRemovableConfig: downloadFile success
+12-09 19:35:30.817 3398 MiAiEngine I VA_AgentActionManager: updateDDFId mDDFId:[536936449,8454145,537067522,65539,6684674,537264129,6881281,6815745,7012353,6946817,7143425,7077889,7274497,7405569,11599873,7340033,7536641,7471105,9699329,8060929,8192001,8257537]
+12-09 19:35:30.819 3398 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: [全量上报] 准备创建AvailableApps，thread=MiAiEngine, engine=getAuthorization
+12-09 19:35:30.821 3398 IO_task_6 E VA_FileUtils: clearCache xiaoai_wakeup_ding_play_switch
+12-09 19:35:30.887 3398 IO_task_4 I VA_DingRemovableConfig: xiaoai_wakeup_ding_play_switch-book_ticket not exist
+12-09 19:35:30.907 3398 IO_task_4 I VA_DingRemovableConfig: xiaoai_wakeup_ding_play_switch-book_ticket_v2 not exist
+12-09 19:35:30.908 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:30.918 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:30.918 3398 pool-18-thread-1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:35:30.918 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:30.918 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:31.010 3398 Scheduled_task_1 I VA_SkillResourceManager: addContactsObserver
+12-09 19:35:31.012 3398 Scheduled_task_1 I VA_MiSpeechSDK:MiAiEngine: post updateGlobalContexts, mEngine=main
+12-09 19:35:31.014 3398 Scheduled_task_1 I VA_MiSpeechSDK:MiAiEngine: doStartIntegrally
+12-09 19:35:31.015 3398 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: miAiEngine  startSpeech startEngine start status: 0 sdk connected: false engine: ul.j@17b75e2
+12-09 19:35:31.015 3398 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: start engine: ul.j@17b75e2
+12-09 19:35:31.015 3398 MiAiEngine I VA_AivsSDK-[AIVS 14621-MiAiEngine] OAuthProvider: getAuthHeader: forceRefresh : false isTrack : false
+12-09 19:35:31.016 3398 MiAiEngine I VA_AivsSDK-[AIVS 14621-MiAiEngine] EngineImpl-main_c92cf8f1c94243c88835207a1e400fce: start
+12-09 19:35:31.017 3398 MiAiEngine I VA_AivsSDK-[AIVS 14621-MiAiEngine] EventManager-main_c92cf8f1c94243c88835207a1e400fce: release: recorded event count=0
+12-09 19:35:31.017 3398 MiAiEngine W VA_AivsSDK-[AIVS 14621-MiAiEngine] XMDChannel-main_c92cf8f1c94243c88835207a1e400fce: stop：not available
+12-09 19:35:31.019 3398 CloudControlManager I VA_AivsSDK-[AIVS 14631-CloudControlManager] CloudControlManager: mRequestInterval : 1014 min
+12-09 19:35:31.019 3398 CloudControlManager I VA_AivsSDK-[AIVS 14631-CloudControlManager] CloudControlManager: startNext: 901 min
+12-09 19:35:31.021 3398 MiAiEngine I VA_AivsSDK-[AIVS 14621-MiAiEngine] ChannelManager-main_c92cf8f1c94243c88835207a1e400fce: asyncConnect: is reconnect = false
+12-09 19:35:31.021 3398 MiAiEngine I VA_AivsSDK-[AIVS 14621-MiAiEngine] ChannelManager-main_c92cf8f1c94243c88835207a1e400fce: reconnect: start new reconnect thread
+12-09 19:35:31.021 3398 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: startEngine: result: mEngineStartStatus = 3
+12-09 19:35:31.022 3398 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: doStartIntegrally: 8
+12-09 19:35:31.022 3398 MiAiEngine I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:31.026 3398 Scheduled_task_1 I VA_AivsConfigHelper: updateAllAivsConfig regId = 1tT7VoOXuEaBhSKk7XMhhnmNvBxPnNWH9nkGE5Z1/fwenq8ILAnIBaBLl91YfvHJ  size = 2
+12-09 19:35:31.027 3398 Scheduled_task_1 I VA_AivsConfigHelper: curRegId = 1tT7VoOXuEaBhSKk7XMhhnmNvBxPnNWH9nkGE5Z1/fwenq8ILAnIBaBLl91YfvHJ
+12-09 19:35:31.027 3398 Scheduled_task_1 I VA_AivsConfigHelper: curRegId = 1tT7VoOXuEaBhSKk7XMhhnmNvBxPnNWH9nkGE5Z1/fwenq8ILAnIBaBLl91YfvHJ
+12-09 19:35:31.031 3398 ConnectThread I VA_AivsSDK-[AIVS 14633-ConnectThread] ChannelManager-main_c92cf8f1c94243c88835207a1e400fce: ReconnectRunnable begin
+12-09 19:35:31.031 3398 ConnectThread W VA_AivsSDK-[AIVS 14633-ConnectThread] ChannelManager-main_c92cf8f1c94243c88835207a1e400fce: ReconnectThread: getSleepTime:0
+12-09 19:35:31.032 3398 MiAiEngine I VA_SystemLocation: getLastKnowLocation: use cache
+12-09 19:35:31.032 3398 ConnectThread I VA_AivsSDK-[AIVS 14633-ConnectThread] EngineImpl-main_c92cf8f1c94243c88835207a1e400fce: use cloud control link mode xmd
+12-09 19:35:31.032 3398 ConnectThread I VA_AivsSDK-[AIVS 14633-ConnectThread] ChannelManager-main_c92cf8f1c94243c88835207a1e400fce: currentChannelType =1, nextChannelType=1
+12-09 19:35:31.033 3398 MiAiEngine I VA_ContextHelper: gps status = 3, location==null?false
+12-09 19:35:31.033 3398 MiAiEngine I VA_TTSVendorSettings: vendor = Default speaker =  vendorId = Default  name= 
+12-09 19:35:31.035 3398 ConnectThread I VA_AivsSDK-[AIVS 14633-ConnectThread] Channel-main_c92cf8f1c94243c88835207a1e400fce: start
+12-09 19:35:31.036 3398 ConnectThread I VA_AivsSDK-[AIVS 14633-ConnectThread] XMDChannel-main_c92cf8f1c94243c88835207a1e400fce: startConnect
+12-09 19:35:31.039 3398 MiAiEngine I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 19:35:31.040 3398 MiAiEngine I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 19:35:31.040 3398 MiAiEngine I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-09 19:35:31.047 3398 ConnectThread I VA_AivsSDK-[AIVS 14633-ConnectThread] HttpDns: getDnsUrl: networkType:WIFI
+12-09 19:35:31.084 3398 ConnectThread I VA_AivsSDK-[AIVS 14633-ConnectThread] HttpDns: getDnsUrl: localIp=111.206.174.162:9200
+12-09 19:35:31.085 3398 ConnectThread I VA_AivsSDK-[AIVS 14633-ConnectThread] OAuthProvider: getAuthHeader: forceRefresh : false isTrack : true
+12-09 19:35:31.086 3398 ConnectThread I VA_AivsSDK-[AIVS 14633-ConnectThread] LiteCryptInterceptor: getCurrentAesKeyOrToken: expireAt=0 , use cached aes key
+12-09 19:35:31.091 3398 ConnectThread I VA_AivsSDK-[AIVS 14633-ConnectThread] LiteCryptInterceptor: getPubkeyInfo: expireAt:1811997385000, now:1796816131091 , aheadTime:925218
+12-09 19:35:31.095 3398 MiAiEngine I VA_MediaStreamUtils: getVolumePercent: volume=40;curVolume=6;maxVolume=15
+12-09 19:35:31.096 3398 MiAiEngine I VA_speech_recognize_DynamicContext: generateApplicationState
+12-09 19:35:31.106 3398 ConnectThread W VA_AivsSDK-[AIVS 14633-ConnectThread] XMDTransceiver: XMD start with build date: Jun  7 2024 11:25:39, commit:cd6c62d940bdaba01c0d786b6de4a14a776090c8
+12-09 19:35:31.111 3398 MiAiEngine I VA_UiController: getCurrentScreenType current is FLOAT_SCREEN
+12-09 19:35:31.111 3398 MiAiEngine I VA_UiManager: getCurrentScreenType screenType = FLOAT_SCREEN
+12-09 19:35:31.118 3398 MiAiEngine I VA_UiController: getCurrentScreenType current is FLOAT_SCREEN
+12-09 19:35:31.118 3398 MiAiEngine I VA_UiManager: getCurrentScreenType screenType = FLOAT_SCREEN
+12-09 19:35:31.118 3398 MiAiEngine I VA_UiController: getCurrentScreenType current is FLOAT_SCREEN
+12-09 19:35:31.118 3398 MiAiEngine I VA_UiManager: getCurrentScreenType screenType = FLOAT_SCREEN
+12-09 19:35:31.118 3398 MiAiEngine I VA_ContextHelper: getTopicDialogContext isSkillPage = false, skillId = null, topicId = null
+12-09 19:35:31.119 3398 MiAiEngine I VA_UiController: getCurrentScreenType current is FLOAT_SCREEN
+12-09 19:35:31.119 3398 MiAiEngine I VA_UiManager: getCurrentScreenType screenType = FLOAT_SCREEN
+12-09 19:35:31.119 3398 MiAiEngine I VA_TTSVendorSettings: vendor = Default speaker =  vendorId = Default  name= 
+12-09 19:35:31.119 3398 MiAiEngine I VA_TTSVendorSettings: vendor = Default speaker =  vendorId = Default  name= 
+12-09 19:35:31.119 3398 MiAiEngine I VA_speech_recognize_DynamicContext: current tone = Default
+12-09 19:35:31.119 3398 MiAiEngine I VA_TTSVendorSettings: vendor = Default speaker =  vendorId = Default  name= 
+12-09 19:35:31.122 3398 MiAiEngine I VA_AccountHelper: the account is a child: false
+12-09 19:35:31.123 3398 MiAiEngine E VA_MapPermissionUtils:  getUid error = com.baidu.BaiduMap
+12-09 19:35:31.126 3398 MiAiEngine I VA_SmartAlarmUtils: isThemeAppSupportSmartAlarm :true
+12-09 19:35:31.129 3398 MiAiEngine I VA_SmartAlarmUtils: isDeskClockAppAdaptSmartAlarmU :true
+12-09 19:35:31.138 3398 MiAiEngine I VA_PreferenceHelper: isSmartAlarmSwitchOpen Ringtone title :miui_week_ringtone uri:file:///system/media/audio/ui/miui_week_ringtone.ogg
+12-09 19:35:31.138 3398 MiAiEngine I VA_SmartAlarmUtils: clock app support smart alarm:true
+12-09 19:35:31.141 3398 MiAiEngine I VA_speech_recognize_DynamicContext: WeChat version: 8.0.80
+12-09 19:35:31.146 3398 ConnectThread W VA_AivsSDK-[AIVS 14633-ConnectThread] LiteCryptXMDClient: connectXMD: ip=111.206.174.162, port=9200, pingInterval=30, connId=3198119314039624843
+12-09 19:35:31.146 3398 ConnectThread I VA_AivsSDK-[AIVS 14633-ConnectThread] XMDChannel-main_c92cf8f1c94243c88835207a1e400fce: connId=3198119314039624843
+12-09 19:35:31.160 3398 Thread-11 W VA_AivsSDK-[AIVS 14634-Thread-11] XMDTransceiver: recv conn(3198119314039624843) MTU Ack, set MTU to 1320
+12-09 19:35:31.161 3398 MiAiEngine I VA_speech_recognize_DynamicContext: PressureSensor is null
+12-09 19:35:31.161 3398 MiAiEngine I VA_TranslationAppInfoUtils: by sys prop, value: null
+12-09 19:35:31.231 3398 onInstruction I VA_AivsSDK-[AIVS 14634-onInstruction] XMDChannel-main_c92cf8f1c94243c88835207a1e400fce: onInstruction: Settings.ConnectionChallenge,default-access-request-id,0
+12-09 19:35:31.243 3398 onInstruction I VA_AivsSDK-[AIVS 14634-onInstruction] XMDChannel-main_c92cf8f1c94243c88835207a1e400fce: handShake: challenge id:Odbzr9jJb8CMIDmEUi69Rl9GYUYBjgl5
+12-09 19:35:31.261 3398 onInstruction I VA_AivsSDK-[AIVS 14634-onInstruction] XMDChannel-main_c92cf8f1c94243c88835207a1e400fce: postEvent: Settings.ConnectionChallengeAck,1bc968930844f5e89c8acd2dbe8202e,5000000, 3198119314039624843
+12-09 19:35:31.288 3398 onInstruction I VA_AivsSDK-[AIVS 14634-onInstruction] XMDChannel-main_c92cf8f1c94243c88835207a1e400fce: sendInitEvent:cca6dff234bf4b879efd9c1fb8bcf57c
+12-09 19:35:31.430 3398 onInstruction I VA_AivsSDK-[AIVS 14634-onInstruction] Channel-main_c92cf8f1c94243c88835207a1e400fce: updateGlobalConfig update success
+12-09 19:35:31.431 3398 onInstruction I VA_AivsSDK-[AIVS 14634-onInstruction] XMDChannel-main_c92cf8f1c94243c88835207a1e400fce: postEvent: Settings.GlobalConfig,cca6dff234bf4b879efd9c1fb8bcf57c,1000000, 3198119314039624843
+12-09 19:35:31.433 3398 onInstruction I VA_AivsSDK-[AIVS 14634-onInstruction] XMDChannel-main_c92cf8f1c94243c88835207a1e400fce: handShake:send ackString, ackEvent:1bc968930844f5e89c8acd2dbe8202e
+12-09 19:35:31.434 3398 onInstruction I VA_AivsSDK-[AIVS 14634-onInstruction] ChannelManager-main_c92cf8f1c94243c88835207a1e400fce: onConnected
+12-09 19:35:31.434 3398 onInstruction I VA_AivsSDK-[AIVS 14634-onInstruction] MediaPlayerImpl-main_c92cf8f1c94243c88835207a1e400fce: interrupt end
+12-09 19:35:31.436 3398 ConnectThread I VA_AivsSDK-[AIVS 14633-ConnectThread] Channel-main_c92cf8f1c94243c88835207a1e400fce: start: connect ok, time=401ms
+12-09 19:35:31.436 3398 ConnectThread I VA_AivsSDK-[AIVS 14633-ConnectThread] ChannelManager-main_c92cf8f1c94243c88835207a1e400fce: ReconnectRunnable end
+12-09 19:35:31.762 3398 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: [全量上报] Added Application.AvailableApps to global contexts (cold start), engine=getAuthorization
+12-09 19:35:31.765 3398 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: [全量上报] post Increment GlobalContext , newContextEvent.getId()=b5b9a56208344d248f4cd22a464ef019
+12-09 19:35:31.767 3398 MiAiEngine I VA_UiController:  dispatchAction for default:IsFloatScreenInForeground, currentScreenManager:com.xiaomi.voiceassistant.widget.d@4d438b1
+12-09 19:35:31.770 3398 MiAiEngine I VA_UiManagerBridgeImpl: getRoleDialogSkillId fullScreen default history record
+12-09 19:35:31.770 3398 MiAiEngine I VA_QueryRecorder: ensureSkillIdIfAbsent: roleDialogSkillId=null
+12-09 19:35:31.793 3398 MiAiEngine I VA_AivsSDK-[AIVS 14559-MiAiEngine] EngineImpl-getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b: postEvent: General.UpdateGlobalContexts,b5b9a56208344d248f4cd22a464ef019
+12-09 19:35:31.795 3398 MiAiEngine W VA_AivsSDK-[AIVS 14559-MiAiEngine] EngineImpl-getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b: versionName=1.74.5, versionCode=20260331, engineId=getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b,GIT_COMMIT=3e0fb75dc, spec version=0.1.582
+12-09 19:35:31.796 3398 MiAiEngine I VA_AivsSDK-[AIVS 14559-MiAiEngine] EngineImpl-getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b: use cloud control link mode xmd
+12-09 19:35:31.796 3398 MiAiEngine I VA_AivsSDK-[AIVS 14559-MiAiEngine] EngineImpl-getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b: currentChannelType =1, nextChannelType=1
+12-09 19:35:31.798 3398 MiAiEngine I VA_AivsSDK-[AIVS 14559-MiAiEngine] ChannelManager-getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b: asyncConnect: is reconnect = false
+12-09 19:35:31.798 3398 MiAiEngine I VA_AivsSDK-[AIVS 14559-MiAiEngine] ChannelManager-getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b: reconnect: start new reconnect thread
+12-09 19:35:31.799 3398 MiAiEngine W VA_MiSpeechSDK:MiAiEngine: postEvent: engine:ul.j@fcf7d6a,postResult:true
+12-09 19:35:31.801 3398 ConnectThread I VA_AivsSDK-[AIVS 14638-ConnectThread] ChannelManager-getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b: ReconnectRunnable begin
+12-09 19:35:31.801 3398 ConnectThread W VA_AivsSDK-[AIVS 14638-ConnectThread] ChannelManager-getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b: ReconnectThread: getSleepTime:0
+12-09 19:35:31.802 3398 ConnectThread I VA_AivsSDK-[AIVS 14638-ConnectThread] EngineImpl-getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b: use cloud control link mode xmd
+12-09 19:35:31.802 3398 ConnectThread I VA_AivsSDK-[AIVS 14638-ConnectThread] ChannelManager-getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b: currentChannelType =1, nextChannelType=1
+12-09 19:35:31.804 3398 ConnectThread I VA_AivsSDK-[AIVS 14638-ConnectThread] Channel-getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b: start
+12-09 19:35:31.805 3398 ConnectThread E VA_AivsSDK-[AIVS 14638-ConnectThread] Channel-getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b: start: trackInfo is empty, should disable track
+12-09 19:35:31.805 3398 ConnectThread W VA_AivsSDK-[AIVS 14638-ConnectThread] ChannelManager-getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b: ReconnectThread: reconnect failed, times=1
+12-09 19:35:31.806 3398 ConnectThread I VA_AivsSDK-[AIVS 14638-ConnectThread] ChannelManager-getAuthorization_ef1eb1828b3d4113ac79eec44d961f4b: ReconnectRunnable end
+12-09 19:35:31.820 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:31.820 3398 pool-18-thread-1 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:31.820 3398 pool-18-thread-1 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 19:35:31.820 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:31.820 3398 pool-18-thread-1 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 19:35:31.824 3398 MiAiEngine I VA_AvailableAppsUploader: [上报] AppListUpload, key_value: {"event_id":"b5b9a56208344d248f4cd22a464ef019","data_type":"all","event_send_time":1796816131818}
+12-09 19:35:31.824 3398 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: updateGlobalContexts===3
+12-09 19:35:31.917 3398 MiAiEngine I VA_speech_recognize_DynamicContext: aiSubtitles = false
+12-09 19:35:31.918 3398 MiAiEngine I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 19:35:31.918 3398 MiAiEngine I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 19:35:31.919 3398 MiAiEngine I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-09 19:35:31.924 3398 MiAiEngine I VA_SuggestProduct: hasAddSuggestWidgets |num:0
+12-09 19:35:31.939 3398 MiAiEngine I VA_ThirdAppStateHelper: isSupportServiceDelivery getBundle: true
+12-09 19:35:31.942 3398 MiAiEngine I VA_ThirdAppStateHelper: isSupportServiceDelivery getBundle: true
+12-09 19:35:31.943 3398 MiAiEngine I VA_TranslationAppInfoUtils: supportVoiceTransBySysProp, value: null
+12-09 19:35:31.950 3398 MiAiEngine I VA_FeatureModeUtils: allow = 1
+12-09 19:35:31.951 3398 MiAiEngine I VA_AppIconManager: isSupportUninstall=uninstall=false
+12-09 19:35:31.957 3398 MiAiEngine I VA_AppHiddenManager: serialNumber 0
+12-09 19:35:31.973 3398 MiAiEngine E VA_SecurityUtils: isFrameWorkSupport, error
+
+12-09 19:35:31.974 3398 MiAiEngine E VA_SecurityUtils: isSupport, not support framework
+12-09 19:35:31.974 3398 MiAiEngine I VA_SecurityUtils: isSupport, result=false
+12-09 19:35:31.975 3398 MiAiEngine I VA_speech_recognize_DynamicContext: generateDialogStateContext useDeepThink = false
+12-09 19:35:31.975 3398 MiAiEngine I VA_UiManagerBridgeImpl: setActualDeepThinkState useDeepThink = false
+12-09 19:35:31.978 3398 MiAiEngine I VA_DeepThinkNotificationManager: setCurrentDeepThinking isCurrentDeepThinking=false
+12-09 19:35:31.978 3398 MiAiEngine I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:31.979 3398 MiAiEngine I VA_UiController: getCurrentScreenType current is FLOAT_SCREEN
+12-09 19:35:31.979 3398 MiAiEngine I VA_UiManager: getCurrentScreenType screenType = FLOAT_SCREEN
+12-09 19:35:31.979 3398 MiAiEngine I VA_speech_recognize_DynamicContext: generateDialogStateContext isSkillPage = false  skillId = null
+12-09 19:35:31.979 3398 MiAiEngine I VA_LocalSearchSwitchHelper: isLocalSearchSwitchOpen: false
+12-09 19:35:31.980 3398 MiAiEngine I VA_speech_recognize_DynamicContext: generateDialogStateContext localSearchSwitch = false
+12-09 19:35:31.980 3398 MiAiEngine I VA_PermissionUtils: permission android.permission.BLUETOOTH_SCAN result = true
+12-09 19:35:31.980 3398 MiAiEngine I VA_PermissionUtils: permission android.permission.BLUETOOTH_ADVERTISE result = true
+12-09 19:35:31.980 3398 MiAiEngine I VA_PermissionUtils: permission android.permission.BLUETOOTH_CONNECT result = true
+12-09 19:35:31.996 3398 main I VA_AppListInitializer: create later
+12-09 19:35:32.027 3398 DefaultDispatcher-worker-2 I VA__LAS_AppChangeListener: register app change listener success
+12-09 19:35:32.040 3398 DefaultDispatcher-worker-2 I VA__LAS_DataCollect: collect sdk_version: 1.0.3
+12-09 19:35:32.043 3398 MiAiEngine I VA_BluetoothUtils: connected:Xiaomi Smart Band 8 Pro 2522
+12-09 19:35:32.090 3398 MiAiEngine I VA_SystemUtils: getCurrentScreenBrightness, currentBrightness = 0.08674656
+12-09 19:35:32.093 3398 MiAiEngine I VA_SystemUtils: convertLinearToGamma linearValue = 0.08674656 --> gammaValue = 0.2959596
+12-09 19:35:32.093 3398 MiAiEngine I VA_SystemUtils: currentGammaScreenBrightness = 0.2959596
+12-09 19:35:32.101 3398 MiAiEngine I VA_SystemUtils: convertLinearToGamma linearValue = 0.499938 --> gammaValue = 0.499938
+12-09 19:35:32.102 3398 MiAiEngine I VA_SystemUtils: maxGamma = 0.499938
+12-09 19:35:32.110 3398 MiAiEngine I VA_speech_recognize_DynamicContext: getDeviceState streamType = media, volume = 40
+12-09 19:35:32.110 3398 MiAiEngine I VA_speech_recognize_DynamicContext: getDeviceState streamType = assistant, volume = 100
+12-09 19:35:32.118 3398 MiAiEngine I VA_PermissionUtils: permission android.permission.READ_PHONE_STATE result = true
+12-09 19:35:32.118 3398 MiAiEngine I VA_PermissionUtils: permission android.permission.READ_EXTERNAL_STORAGE result = true
+12-09 19:35:32.119 3398 MiAiEngine I VA_PermissionUtils: permission android.permission.WRITE_CONTACTS result = false
+12-09 19:35:32.119 3398 MiAiEngine I VA_PermissionUtils: permission android.permission.GET_ACCOUNTS result = false
+12-09 19:35:32.120 3398 MiAiEngine I VA_PermissionUtils: permission android.permission.CALL_PHONE result = true
+12-09 19:35:32.120 3398 MiAiEngine I VA_PermissionUtils: permission android.permission.SEND_SMS result = false
+12-09 19:35:32.124 3398 MiAiEngine I VA_PermissionUtils: permission android.permission.RECORD_AUDIO result = true
+12-09 19:35:32.124 3398 MiAiEngine I VA_PermissionUtils: permission android.permission.READ_PHONE_STATE result = true
+12-09 19:35:32.124 3398 MiAiEngine I VA_PermissionUtils: permission android.permission.RECEIVE_MMS result = false
+12-09 19:35:32.125 3398 MiAiEngine I VA_PermissionUtils: permission android.permission.READ_SMS result = false
+12-09 19:35:32.125 3398 MiAiEngine I VA_PermissionUtils: permission android.permission.RECEIVE_SMS result = false
+12-09 19:35:32.125 3398 MiAiEngine I VA_PermissionUtils: permission android.permission.READ_CALL_LOG result = false
+12-09 19:35:32.126 3398 MiAiEngine I VA_PermissionUtils: permission android.permission.READ_CALENDAR result = true
+12-09 19:35:32.126 3398 MiAiEngine I VA_PermissionUtils: permission android.permission.ACCESS_COARSE_LOCATION result = true
+12-09 19:35:32.127 3398 MiAiEngine I VA_PermissionUtils: permission android.permission.PROCESS_OUTGOING_CALLS result = false
+12-09 19:35:32.127 3398 MiAiEngine I VA_PermissionUtils: permission android.permission.READ_CONTACTS result = true
+12-09 19:35:32.128 3398 MiAiEngine I VA_PermissionUtils: permission android.permission.CAMERA result = true
+12-09 19:35:32.130 3398 MiAiEngine I VA_SystemAuthCheck: hasPassword = true
+12-09 19:35:32.130 3398 MiAiEngine I VA_speech_recognize_DynamicContext: addDeviceAuthInfo, needAuthCheck=false
+12-09 19:35:32.150 3398 DefaultDispatcher-worker-2 I VA__LAS_AppUsageStatsHelper: getAllAppsUsageTime end duration=20ms;timeRange=TODAY
+12-09 19:35:32.251 3398 MiAiEngine I VA_FindDeviceStatusUtils: isOpen result:true
+12-09 19:35:32.251 3398 DefaultDispatcher-worker-2 I VA__LAS_AppUsageStatsHelper: getAllAppsUsageTime end duration=96ms;timeRange=WEEK
+12-09 19:35:32.253 3398 MiAiEngine I VA_SystemLocation: getLastKnowLocation: use cache
+12-09 19:35:32.254 3398 MiAiEngine I VA_PermissionUtils: permission android.permission.BLUETOOTH_SCAN result = true
+12-09 19:35:32.254 3398 MiAiEngine I VA_PermissionUtils: permission android.permission.BLUETOOTH_ADVERTISE result = true
+12-09 19:35:32.254 3398 MiAiEngine I VA_PermissionUtils: permission android.permission.BLUETOOTH_CONNECT result = true
+12-09 19:35:32.257 3398 MiAiEngine I VA_speech_recognize_DynamicContext: BluetoothDevices:1
+12-09 19:35:32.259 3398 MiAiEngine I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 19:35:32.259 3398 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: sendEvent: mFirstEventId = null   isConversation = false
+12-09 19:35:32.260 3398 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: sendEvent: fromPushChannel = false isFullDuplexRound = false
+12-09 19:35:32.260 3398 MiAiEngine I VA_UiController:  dispatchAction for default:IsFloatScreenInForeground, currentScreenManager:com.xiaomi.voiceassistant.widget.d@4d438b1
+12-09 19:35:32.260 3398 MiAiEngine I VA_UiManagerBridgeImpl: getRoleDialogSkillId fullScreen default history record
+12-09 19:35:32.260 3398 MiAiEngine I VA_QueryRecorder: ensureSkillIdIfAbsent: roleDialogSkillId=null
+12-09 19:35:32.368 3398 DefaultDispatcher-worker-2 I VA__LAS_AppUsageStatsHelper: getAllAppsUsageTime end duration=117ms;timeRange=MONTH
+12-09 19:35:32.373 3398 DefaultDispatcher-worker-2 I VA__LAS_AppUsageStatsHelper: get recent active app duration=4
+12-09 19:35:32.397 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.android.browser; false;duration=2
+12-09 19:35:32.416 3398 MiAiEngine I VA_AivsSDK-[AIVS 14621-MiAiEngine] EngineImpl-main_c92cf8f1c94243c88835207a1e400fce: postEvent: Settings.GlobalConfig,9bf4ccda057e45089c90b3cab3fbb474
+12-09 19:35:32.420 3398 UploadThread I VA_AivsSDK-[AIVS 14627-UploadThread] XMDChannel-main_c92cf8f1c94243c88835207a1e400fce: postEvent: Settings.GlobalConfig,9bf4ccda057e45089c90b3cab3fbb474,1000001, 3198119314039624843
+12-09 19:35:32.424 3398 MiAiEngine W VA_MiSpeechSDK:MiAiEngine: postEvent: engine:ul.j@17b75e2,postResult:true
+12-09 19:35:32.424 3398 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: updateGlobalContexts===1
+12-09 19:35:32.425 3398 AsyncGlobalContext1 I VA_AsyncGlobalContext: MESSAGE_UPDATE_GLOBAL_CONTEXTS_COMPLETE
+12-09 19:35:32.425 3398 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: MESSAGE_UPDATE_GLOBAL_CONTEXTS_COMPLATE
+12-09 19:35:32.425 3398 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: updateGlobalContexts===2
+12-09 19:35:32.426 3398 MiAiEngine I VA_AgentActionManager: isBootGuide deviceProvisioned:1
+12-09 19:35:32.434 3398 MiAiEngine I VA_AgentActionManager: updateDDFId mDDFId:[536936449,8454145,537067522,65539,6684674,537264129,6881281,6815745,7012353,6946817,7143425,7077889,7274497,7405569,11599873,7340033,7536641,7471105,9699329,8060929,8192001,8257537]
+12-09 19:35:32.435 3398 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: [全量上报] 跳过：已有其他线程/实例完成冷启动全量上报，thread=MiAiEngine, engine=main
+12-09 19:35:32.436 3398 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: [全量上报] post Increment GlobalContext , newContextEvent.getId()=5524ce544a1341f0a56737ba719ea08d
+12-09 19:35:32.436 3398 MiAiEngine I VA_UiController:  dispatchAction for default:IsFloatScreenInForeground, currentScreenManager:com.xiaomi.voiceassistant.widget.d@4d438b1
+12-09 19:35:32.436 3398 MiAiEngine I VA_UiManagerBridgeImpl: getRoleDialogSkillId fullScreen default history record
+12-09 19:35:32.436 3398 MiAiEngine I VA_QueryRecorder: ensureSkillIdIfAbsent: roleDialogSkillId=null
+12-09 19:35:32.437 3398 MiAiEngine I VA_AivsSDK-[AIVS 14621-MiAiEngine] EngineImpl-main_c92cf8f1c94243c88835207a1e400fce: postEvent: General.UpdateGlobalContexts,5524ce544a1341f0a56737ba719ea08d
+12-09 19:35:32.442 3398 UploadThread I VA_AivsSDK-[AIVS 14627-UploadThread] XMDChannel-main_c92cf8f1c94243c88835207a1e400fce: postEvent: General.UpdateGlobalContexts,5524ce544a1341f0a56737ba719ea08d,1000002, 3198119314039624843
+12-09 19:35:32.444 3398 MiAiEngine W VA_MiSpeechSDK:MiAiEngine: postEvent: engine:ul.j@17b75e2,postResult:true
+12-09 19:35:32.444 3398 MiAiEngine I VA_MiSpeechSDK:MiAiEngine: updateGlobalContexts===3
+12-09 19:35:32.564 3398 onInstruction I VA_AivsSDK-[AIVS 14634-onInstruction] XMDChannel-main_c92cf8f1c94243c88835207a1e400fce: onInstruction: Nlp.StartAnswer,5524ce544a1341f0a56737ba719ea08d,0
+12-09 19:35:32.565 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.android.calendar; false;duration=0
+12-09 19:35:32.574 3398 DownloadThread I VA_AivsSDK-[AIVS 14626-DownloadThread] InstructionManager: handleInstruction:Nlp.StartAnswer,5524ce544a1341f0a56737ba719ea08d
+12-09 19:35:32.575 3398 DownloadThread I VA_UIAgent_UiAgentManager: onCheckAndReport, instruction.fullName:Nlp.StartAnswer
+12-09 19:35:32.576 3398 DownloadThread I VA_UIAgent_UiAgentManager: checkAndReport-uiAgentPhaseIns: null
+12-09 19:35:32.576 3398 DownloadThread I VA_UIAgent_UiAgentManager: onInstruction: instruction.nameSpace:Nlp, instruction.fullName: Nlp.StartAnswer
+12-09 19:35:32.577 3398 DownloadThread I VA_UIAgent_UIAgentInterruptManager: onReceiveInstruction
+12-09 19:35:32.578 3398 DownloadThread I VA_UIAgent_UIAgentInterruptManager: onReceiveInstruction: dialogId: 5524ce544a1341f0a56737ba719ea08d currentDialogId: null uploadResourceEventId: null
+12-09 19:35:32.578 3398 DownloadThread I VA_UIAgent_UIAgentInterruptManager: onReceiveInstruction: dialogId is null
+12-09 19:35:32.579 3398 onInstruction I VA_AivsSDK-[AIVS 14634-onInstruction] XMDChannel-main_c92cf8f1c94243c88835207a1e400fce: onInstruction: Nlp.EventACK,5524ce544a1341f0a56737ba719ea08d,0
+12-09 19:35:32.583 3398 onInstruction I VA_AivsSDK-[AIVS 14634-onInstruction] XMDChannel-main_c92cf8f1c94243c88835207a1e400fce: onInstruction: Nlp.FinishAnswer,5524ce544a1341f0a56737ba719ea08d,0
+12-09 19:35:32.585 3398 onInstruction I VA_AivsSDK-[AIVS 14634-onInstruction] XMDChannel-main_c92cf8f1c94243c88835207a1e400fce: onInstruction: Dialog.Finish,5524ce544a1341f0a56737ba719ea08d,0
+12-09 19:35:32.592 3398 DownloadThread I VA_FusionEngine: dialog = null  instructionDialogId = 5524ce544a1341f0a56737ba719ea08d name = StartAnswer
+12-09 19:35:32.593 3398 DownloadThread I VA_FusionEngine: dialog = null  instructionDialogId = 5524ce544a1341f0a56737ba719ea08d name = StartAnswer
+12-09 19:35:32.595 3398 DownloadThread I VA_GroupInstructionProcessManager: GroupState_Handle {"dependence":null,"dialog_id":{"a":"5524ce544a1341f0a56737ba719ea08d"},"from_ig_id":null,"id":"23cb93d60c244956a30b980c360d433a","ig_id":null,"is_offline":null,"multi_dependence":null,"transaction_id":null,"name":"StartAnswer","namespace":"Nlp"}
+12-09 19:35:32.596 3398 DownloadThread I VA_PushInstructionPreProcess: process: Nlp.StartAnswer Optional[5524ce544a1341f0a56737ba719ea08d]
+12-09 19:35:32.597 3398 DownloadThread I VA_DialogIdPushRunningHelper: removePushRunningDialogId: 5524ce544a1341f0a56737ba719ea08d  fail case not contains
+12-09 19:35:32.597 3398 DownloadThread I VA_PushInstructionProcessManager: GroupState_Process name = StartAnswer igId = -1
+12-09 19:35:32.598 3398 DownloadThread I VA_AivsSDK-[AIVS 14626-DownloadThread] InstructionManager: handleInstruction:Nlp.EventACK,5524ce544a1341f0a56737ba719ea08d
+12-09 19:35:32.598 3398 DownloadThread I VA_UIAgent_UiAgentManager: onCheckAndReport, instruction.fullName:Nlp.EventACK
+12-09 19:35:32.598 3398 DownloadThread I VA_UIAgent_UiAgentManager: checkAndReport-uiAgentPhaseIns: null
+12-09 19:35:32.599 3398 DownloadThread I VA_UIAgent_UiAgentManager: onInstruction: instruction.nameSpace:Nlp, instruction.fullName: Nlp.EventACK
+12-09 19:35:32.599 3398 DownloadThread I VA_UIAgent_UIAgentInterruptManager: onReceiveInstruction
+12-09 19:35:32.599 3398 DownloadThread I VA_UIAgent_UIAgentInterruptManager: onReceiveInstruction: dialogId: 5524ce544a1341f0a56737ba719ea08d currentDialogId: null uploadResourceEventId: null
+12-09 19:35:32.599 3398 DownloadThread I VA_UIAgent_UIAgentInterruptManager: onReceiveInstruction: dialogId is null
+12-09 19:35:32.599 3398 DownloadThread I VA_FusionEngine: dialog = null  instructionDialogId = 5524ce544a1341f0a56737ba719ea08d name = EventACK
+12-09 19:35:32.602 3398 DownloadThread I VA_GroupInstructionProcessManager: GroupState_Handle {"dependence":null,"dialog_id":{"a":"5524ce544a1341f0a56737ba719ea08d"},"from_ig_id":null,"id":"37fcd61730bc45aab422e8cfc281d5aa","ig_id":null,"is_offline":null,"multi_dependence":null,"transaction_id":null,"name":"EventACK","namespace":"Nlp"}
+12-09 19:35:32.602 3398 DownloadThread I VA_PushInstructionPreProcess: process: Nlp.EventACK Optional[5524ce544a1341f0a56737ba719ea08d]
+12-09 19:35:32.607 3398 DownloadThread I VA_DialogIdPushRunningHelper: removePushRunningDialogId: 5524ce544a1341f0a56737ba719ea08d  fail case not contains
+12-09 19:35:32.607 3398 DownloadThread I VA_PushInstructionProcessManager: GroupState_Process name = EventACK igId = -1
+12-09 19:35:32.607 3398 DownloadThread I VA_AivsSDK-[AIVS 14626-DownloadThread] InstructionManager: handleInstruction:Nlp.FinishAnswer,5524ce544a1341f0a56737ba719ea08d
+12-09 19:35:32.608 3398 DownloadThread I VA_UIAgent_UiAgentManager: onCheckAndReport, instruction.fullName:Nlp.FinishAnswer
+12-09 19:35:32.608 3398 DownloadThread I VA_UIAgent_UiAgentManager: checkAndReport-uiAgentPhaseIns: null
+12-09 19:35:32.608 3398 DownloadThread I VA_UIAgent_UiAgentManager: onInstruction: instruction.nameSpace:Nlp, instruction.fullName: Nlp.FinishAnswer
+12-09 19:35:32.608 3398 DownloadThread I VA_UIAgent_UIAgentInterruptManager: onReceiveInstruction
+12-09 19:35:32.608 3398 DownloadThread I VA_UIAgent_UIAgentInterruptManager: onReceiveInstruction: dialogId: 5524ce544a1341f0a56737ba719ea08d currentDialogId: null uploadResourceEventId: null
+12-09 19:35:32.608 3398 DownloadThread I VA_UIAgent_UIAgentInterruptManager: onReceiveInstruction: dialogId is null
+12-09 19:35:32.609 3398 DownloadThread I VA_FusionEngine: dialog = null  instructionDialogId = 5524ce544a1341f0a56737ba719ea08d name = FinishAnswer
+12-09 19:35:32.611 3398 DownloadThread I VA_GroupInstructionProcessManager: GroupState_Handle {"dependence":null,"dialog_id":{"a":"5524ce544a1341f0a56737ba719ea08d"},"from_ig_id":null,"id":"bd13b84a80434baaa8a6e7c10ea9259e","ig_id":null,"is_offline":null,"multi_dependence":null,"transaction_id":null,"name":"FinishAnswer","namespace":"Nlp"}
+12-09 19:35:32.611 3398 DownloadThread I VA_PushInstructionPreProcess: process: Nlp.FinishAnswer Optional[5524ce544a1341f0a56737ba719ea08d]
+12-09 19:35:32.611 3398 DownloadThread I VA_DialogIdPushRunningHelper: removePushRunningDialogId: 5524ce544a1341f0a56737ba719ea08d  fail case not contains
+12-09 19:35:32.612 3398 DownloadThread I VA_PushInstructionProcessManager: GroupState_Process name = FinishAnswer igId = -1
+12-09 19:35:32.612 3398 DownloadThread I VA_AivsSDK-[AIVS 14626-DownloadThread] InstructionManager: handleInstruction:Dialog.Finish,5524ce544a1341f0a56737ba719ea08d
+12-09 19:35:32.614 3398 DownloadThread I VA_AivsSDK-[AIVS 14626-DownloadThread] EngineImpl-main_c92cf8f1c94243c88835207a1e400fce: postEvent: System.Ack,5524ce544a1341f0a56737ba719ea08d
+12-09 19:35:32.615 3398 DownloadThread I VA_AivsSDK-[AIVS 14626-DownloadThread] EventManager-main_c92cf8f1c94243c88835207a1e400fce: process: remove eventKey=5524ce544a1341f0a56737ba719ea08d
+12-09 19:35:32.616 3398 DownloadThread I VA_UIAgent_UiAgentManager: onCheckAndReport, instruction.fullName:Dialog.Finish
+12-09 19:35:32.616 3398 DownloadThread I VA_UIAgent_UiAgentManager: checkAndReport-uiAgentPhaseIns: null
+12-09 19:35:32.616 3398 DownloadThread I VA_UIAgent_UiAgentManager: onInstruction: instruction.nameSpace:Dialog, instruction.fullName: Dialog.Finish
+12-09 19:35:32.617 3398 UploadThread I VA_AivsSDK-[AIVS 14627-UploadThread] XMDChannel-main_c92cf8f1c94243c88835207a1e400fce: postEvent: System.Ack,5524ce544a1341f0a56737ba719ea08d,3000000, 3198119314039624843
+12-09 19:35:32.618 3398 DownloadThread I VA_UIAgent_UIAgentInterruptManager: onReceiveInstruction
+12-09 19:35:32.618 3398 DownloadThread I VA_UIAgent_UIAgentInterruptManager: onReceiveInstruction: dialogId: 5524ce544a1341f0a56737ba719ea08d currentDialogId: null uploadResourceEventId: null
+12-09 19:35:32.618 3398 DownloadThread I VA_UIAgent_UIAgentInterruptManager: onReceiveInstruction: dialogId is null
+12-09 19:35:32.618 3398 DownloadThread I VA_FusionEngine: dialog = null  instructionDialogId = 5524ce544a1341f0a56737ba719ea08d name = Finish
+12-09 19:35:32.621 3398 DownloadThread I VA_GroupInstructionProcessManager: GroupState_Handle {"dependence":null,"dialog_id":{"a":"5524ce544a1341f0a56737ba719ea08d"},"from_ig_id":null,"id":"3393f5d4b0ca4a68ad7547575502c3be139996904244928","ig_id":null,"is_offline":null,"multi_dependence":null,"transaction_id":null,"name":"Finish","namespace":"Dialog"}
+12-09 19:35:32.621 3398 DownloadThread I VA_PushInstructionPreProcess: process: Dialog.Finish Optional[5524ce544a1341f0a56737ba719ea08d]
+12-09 19:35:32.621 3398 DownloadThread I VA_DialogIdPushRunningHelper: removePushRunningDialogId: 5524ce544a1341f0a56737ba719ea08d  fail case not contains
+12-09 19:35:32.622 3398 DownloadThread I VA_PushInstructionProcessManager: GroupState_Process name = Finish igId = -1
+12-09 19:35:32.691 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.android.camera; false;duration=1
+12-09 19:35:32.710 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.android.contacts; false;duration=1
+12-09 19:35:32.715 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.android.contacts; false;duration=0
+12-09 19:35:32.753 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.android.deskclock; false;duration=1
+12-09 19:35:32.769 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.android.fileexplorer; false;duration=0
+12-09 19:35:32.777 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.android.mms; false;duration=0
+12-09 19:35:32.866 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.android.settings; false;duration=1
+12-09 19:35:32.940 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.android.thememanager; false;duration=1
+12-09 19:35:32.992 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.android.vending; false;duration=1
+12-09 19:35:33.003 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.mipay.wallet; false;duration=0
+12-09 19:35:33.013 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.miui.gallery; false;duration=1
+12-09 19:35:33.052 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.miui.miservice; false;duration=1
+12-09 19:35:33.105 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.xiaomi.market; false;duration=2
+12-09 19:35:33.128 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.android.chrome; false;duration=2
+12-09 19:35:33.139 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.android.soundrecorder; false;duration=2
+12-09 19:35:33.151 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.github.kr328.clash.foss; false;duration=0
+12-09 19:35:33.163 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.github.metacubex.clash.meta; false;duration=2
+12-09 19:35:33.185 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.google.android.apps.books; false;duration=1
+12-09 19:35:33.197 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.iflytek.inputmethod; false;duration=1
+12-09 19:35:33.217 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.megacrit.sts2; false;duration=1
+12-09 19:35:33.230 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.miui.calculator; false;duration=1
+12-09 19:35:33.241 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.miui.notes; false;duration=1
+12-09 19:35:33.249 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.miui.weather2; false;duration=0
+12-09 19:35:33.282 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.paypal.android.p2pmobile; false;duration=1
+12-09 19:35:33.294 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.xiaomi.scanner; false;duration=0
+12-09 19:35:33.309 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.yinxiang; false;duration=0
+12-09 19:35:33.358 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.android.providers.downloads.ui; false;duration=1
+12-09 19:35:33.407 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.miui.player; false;duration=1
+12-09 19:35:33.422 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.miui.securitycenter; false;duration=1
+12-09 19:35:33.458 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.miui.video; false;duration=0
+12-09 19:35:33.462 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.miui.voiceassist; false;duration=1
+12-09 19:35:33.471 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: ceui.lisa.pixiv; false;duration=1
+12-09 19:35:33.482 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: cm.aptoide.pt; false;duration=0
+12-09 19:35:33.491 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: cn.com.chsi.chsiapp; false;duration=0
+12-09 19:35:33.503 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: cn.com.langeasy.LangEasyLexis; false;duration=0
+12-09 19:35:33.515 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: cn.cyberIdentity.certification; false;duration=0
+12-09 19:35:33.532 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: cn.wch.bledemo; false;duration=7
+12-09 19:35:33.585 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: cn.wps.moffice_eng; false;duration=3
+12-09 19:35:33.637 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.MobileTicket; false;duration=12
+12-09 19:35:33.696 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.adsk.sketchbook; false;duration=1
+12-09 19:35:33.716 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.android.bankabc; false;duration=2
+12-09 19:35:33.771 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.android.email; false;duration=16
+12-09 19:35:33.813 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.answer.antden; false;duration=2
+12-09 19:35:33.839 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.autonavi.minimap; false;duration=6
+12-09 19:35:33.881 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.baidu.netdisk; false;duration=1
+12-09 19:35:33.900 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.brakefield.painter; false;duration=1
+12-09 19:35:33.917 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.brotato.shooting.survivors.blobfish; false;duration=1
+12-09 19:35:33.940 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.cainiao.wireless; false;duration=1
+12-09 19:35:33.967 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.ct.client; false;duration=6
+12-09 19:35:33.979 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.deepseek.chat; false;duration=2
+12-09 19:35:34.004 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.dragon.read; false;duration=1
+12-09 19:35:34.018 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.duokan.phone.remotecontroller; false;duration=1
+12-09 19:35:34.033 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.duokan.reader; false;duration=1
+12-09 19:35:34.045 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.eg.android.AlipayGphone; false;duration=1
+12-09 19:35:34.062 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.estrongs.android.pop; false;duration=1
+12-09 19:35:34.085 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.github.android; false;duration=1
+12-09 19:35:34.114 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.greenpoint.android.mc10086.activity; false;duration=0
+12-09 19:35:34.129 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.humble.SlayTheSpire; false;duration=1
+12-09 19:35:34.134 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.icbc; false;duration=0
+12-09 19:35:34.149 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.jingdong.app.mall; false;duration=1
+12-09 19:35:34.164 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.jingyao.easybike; false;duration=0
+12-09 19:35:34.174 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.k2tap.master; false;duration=1
+12-09 19:35:34.186 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.kwai.hisense; false;duration=1
+12-09 19:35:34.219 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.larus.nova; false;duration=0
+12-09 19:35:34.230 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.max.xiaoheihe; false;duration=0
+12-09 19:35:34.239 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.medibang.android.paint.tablet; false;duration=1
+12-09 19:35:34.243 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.megacrit.sts2; false;duration=1
+12-09 19:35:34.258 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.mi.health; false;duration=0
+12-09 19:35:34.275 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.microsoft.appmanager; false;duration=1
+12-09 19:35:34.285 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.miui.compass; false;duration=1
+12-09 19:35:34.293 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.miui.huanji; false;duration=1
+12-09 19:35:34.302 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.miui.screenrecorder; false;duration=1
+12-09 19:35:34.311 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.miui.virtualsim; false;duration=0
+12-09 19:35:34.318 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.mmbox.xbrowser.pro; false;duration=1
+12-09 19:35:34.329 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.netease.buff; false;duration=0
+12-09 19:35:34.346 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.netease.cloudmusic; false;duration=0
+12-09 19:35:34.366 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.openai.chatgpt; false;duration=1
+12-09 19:35:34.379 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.oray.sunlogin; false;duration=1
+12-09 19:35:34.400 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.phoenix.read; false;duration=1
+12-09 19:35:34.421 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.quark.browser; false;duration=0
+12-09 19:35:34.431 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.quora.android; false;duration=0
+12-09 19:35:34.441 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.qx.qgbox; false;duration=1
+12-09 19:35:34.458 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.sankuai.meituan; false;duration=1
+12-09 19:35:34.468 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.service.android.gov.cn; false;duration=1
+12-09 19:35:34.479 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.sigma_rt.tcg; false;duration=0
+12-09 19:35:34.500 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.sina.weibo; false;duration=0
+12-09 19:35:34.511 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.sinovatech.unicom.ui; false;duration=1
+12-09 19:35:34.532 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.ss.android.auto; false;duration=1
+12-09 19:35:34.561 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.ss.android.ugc.aweme; false;duration=1
+12-09 19:35:34.571 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.szjlc.mobile; false;duration=1
+12-09 19:35:34.585 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.taobao.idlefish; false;duration=1
+12-09 19:35:34.588 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.taobao.taobao; false;duration=1
+12-09 19:35:34.597 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.taptap; false;duration=1
+12-09 19:35:34.605 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.taptap.game.sandbox.addon; false;duration=1
+12-09 19:35:34.618 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.tencent.androidqqmail; false;duration=1
+12-09 19:35:34.629 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.tencent.hunyuan.app.chat; false;duration=1
+12-09 19:35:34.647 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.tencent.karaoke; false;duration=1
+12-09 19:35:34.661 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.tencent.mm; false;duration=0
+12-09 19:35:34.685 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.tencent.mobileqq; false;duration=0
+12-09 19:35:34.693 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.tencent.tmgp.sgame; false;duration=0
+12-09 19:35:34.702 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.tmri.app.main; false;duration=1
+12-09 19:35:34.722 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.twitter.android; false;duration=1
+12-09 19:35:34.730 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.valvesoftware.android.steam.community; false;duration=0
+12-09 19:35:34.733 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.valvesoftware.steamlink; false;duration=0
+12-09 19:35:34.740 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.wenlvtong.app; false;duration=1
+12-09 19:35:34.748 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.xd.terraria; false;duration=1
+12-09 19:35:34.760 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.xiaomi.gamecenter; false;duration=1
+12-09 19:35:34.774 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.xiaomi.smarthome; false;duration=0
+12-09 19:35:34.783 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.xiaomi.vipaccount; false;duration=1
+12-09 19:35:34.792 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.xiaomi.youpin; false;duration=0
+12-09 19:35:34.799 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.xiaowang.jizhang; false;duration=0
+12-09 19:35:34.817 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.xingin.xhs; false;duration=1
+12-09 19:35:34.826 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.xunmeng.pinduoduo; false;duration=1
+12-09 19:35:34.835 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.yscoco.yssound; false;duration=1
+12-09 19:35:34.849 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: com.zhihu.android; false;duration=1
+12-09 19:35:34.853 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: edu.cn.sdutcmCSchool; false;duration=1
+12-09 19:35:34.856 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: insigma.waybook.jinan; false;duration=0
+12-09 19:35:34.865 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: io.dcloud.HBuilder; false;duration=1
+12-09 19:35:34.868 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: org.bal6tro.android; false;duration=1
+12-09 19:35:34.882 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: org.mozilla.firefox; false;duration=1
+12-09 19:35:34.896 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: org.telegram.messenger; false;duration=1
+12-09 19:35:34.905 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: per.zhj.seefunc; false;duration=1
+12-09 19:35:34.924 3398 DefaultDispatcher-worker-2 I VA__LAS_PackageUtil: filterHideApps pkg: tv.danmaku.bili; false;duration=1
+12-09 19:35:34.938 3398 DefaultDispatcher-worker-2 I VA__LAS_DataCollect: collectLocalAppList end duration=2898ms
+12-09 19:35:34.940 3398 DefaultDispatcher-worker-2 I VA__LAS_LocalAppSearch: doInitInternal total cost=2942ms
+12-09 19:35:34.940 3398 DefaultDispatcher-worker-2 I VA__LAS_LocalAppSearch: initData: completed
+12-09 19:38:08.320 3398 CertMngThread I VA_AivsSDK-[AIVS 14596-CertMngThread] certManager: notifyStatus:CHECK_DONE_NO_REQUEST
+12-09 19:38:08.322 3398 CertMngThread I VA_AivsSDK-[AIVS 14596-CertMngThread] certManager: checkCertRefresh: not time to refresh, skip. ts: 1796816288321
+12-09 19:38:08.323 3398 CertMngThread I VA_AivsSDK-[AIVS 14596-CertMngThread] certManager: periodicCheck done, next check time:1799413694464
+12-09 19:38:08.324 3398 CertMngThread I VA_AivsSDK-[AIVS 14596-CertMngThread] certManager: send certmng status: CHECK_DONE_NO_REQUEST
+12-09 19:38:35.721 3398 IO_task_7 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-09 19:38:35.722 3398 IO_task_7 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 19:38:36.087 3398 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_ON
+12-09 19:38:36.087 3398 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-09 19:38:36.088 3398 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_ON:android.intent.action.SCREEN_ON
+12-09 19:38:37.104 3398 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: SecurityCenterHelper.getUserId:0
+12-09 19:38:39.492 3398 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 19:38:39.507 3398 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 19:38:39.776 3398 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_OFF
+12-09 19:38:39.776 3398 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-09 19:38:39.776 3398 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_OFF:android.intent.action.SCREEN_OFF
+12-09 19:39:01.595 3398 DefaultDispatcher-worker-2 I VA_MAdviseHelper: Before loaded class count: 2643
+12-09 19:39:13.988 3398 AIVS-TimeoutManager-0 W VA_AivsSDK-[AIVS 14636-AIVS-TimeoutManager-0] TimeoutManager-main_c92cf8f1c94243c88835207a1e400fce: KeepAliveCheckRunnable: stop channel
+12-09 19:39:13.990 3398 AIVS-TimeoutManager-0 I VA_AivsSDK-[AIVS 14636-AIVS-TimeoutManager-0] XMDChannel-main_c92cf8f1c94243c88835207a1e400fce: stop
+12-09 19:39:13.993 3398 TrackThread I VA_AivsSDK-[AIVS 14628-TrackThread] BaseTrackStrategy: postTrackInfo:start to post
+12-09 19:39:13.993 3398 XMDChannel-main_c92cf8f1c94243c88835207a1e400fce I VA_AivsSDK-[AIVS 14646-XMDChannel-main_c92cf8f1c94243c8] XMDChannel-main_c92cf8f1c94243c88835207a1e400fce: ReleaseXmdRunnable: release xmdInstance=-5476376666706384000
+12-09 19:39:13.995 3398 TrackThread I VA_AivsSDK-[AIVS 14628-TrackThread] InternalTrackStrategy: sendTrackInfo: 
+12-09 19:39:14.376 3398 OkHttp https://tracker.xiaomixiaoai.com/... E VA_AivsSDK-[AIVS 14647-OkHttp https://tracker.xiaomixia] TrackCapabilityImpl: onEventTrack: onFailure
+12-09 19:54:47.841 3398 RxComputationThreadPool-1 I VA_FestivalInfoHelper: syncFestivalInfo  user device has synced

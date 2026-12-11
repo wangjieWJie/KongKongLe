@@ -1,0 +1,79 @@
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: none
+
+12-10 07:35:17.663 19721 IO_task_11 E VA_VAJobService: requestPrivacyUpdate exception: com.alibaba.fastjson.JSONException: syntax error,except start with { or [,but actually start with int
+12-10 07:35:17.725 19721 pool-12-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 07:35:17.725 19721 pool-12-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 07:35:17.725 19721 pool-12-thread-4 I VA_FullDuplexHelper: supportInternal = false complete
+12-10 07:35:17.725 19721 main I VA_SimpleTask: Finish: UpdateHelper 1796859314523 used time:3202
+12-10 07:35:17.730 19721 IO_task_13 I VA_AivsSDK-[AIVS 14731-IO_task_13] OAuthProvider: getAuthHeader: forceRefresh : false isTrack : false
+12-10 07:35:17.733 19721 pool-12-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 07:35:17.733 19721 pool-12-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 07:35:17.799 19721 pool-12-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 07:35:17.799 19721 pool-12-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 07:35:17.799 19721 pool-12-thread-4 I VA_FullDuplexHelper: supportInternal = false complete
+12-10 07:35:17.799 19721 pool-12-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 07:35:17.799 19721 pool-12-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 07:35:17.801 19721 main I VA_SimpleTask: Finish: UpdateHelper 1796859314555 used time:3246
+12-10 07:35:18.230 19721 IO_task_13 I VA_XAUpdate:UpdateHelper: notifyDataReceive: downloadinfo=fileName = commercial_package_white_list.json
+downloadResultSucc = false
+downloadFailReason = serverVersion <= clientVersion : serverVersion = 3 clientVersion = 3
+process = 0
+version = -1
+12-10 07:35:18.230 19721 IO_task_11 I VA_XAUpdate:UpdateHelper: notifyDataReceive: downloadinfo=fileName = screen_recognition_package_black_list_config.json
+downloadResultSucc = false
+downloadFailReason = serverVersion <= clientVersion : serverVersion = 58 clientVersion = 58
+process = 0
+version = -1
+12-10 07:35:18.231 19721 pool-12-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 07:35:18.232 19721 IO_task_13 I VA_VAJobService: download white package config = fileName = commercial_package_white_list.json
+downloadResultSucc = false
+downloadFailReason = serverVersion <= clientVersion : serverVersion = 3 clientVersion = 3
+process = 0
+version = -1
+12-10 07:35:18.232 19721 IO_task_11 I VA_VAJobService: download white package config = fileName = screen_recognition_package_black_list_config.json
+downloadResultSucc = false
+downloadFailReason = serverVersion <= clientVersion : serverVersion = 58 clientVersion = 58
+process = 0
+version = -1
+12-10 07:35:18.232 19721 IO_task_13 E VA_FileUtils: clearCache commercial_package_white_list.json
+12-10 07:35:18.232 19721 pool-12-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 07:35:18.233 19721 IO_task_11 E VA_FileUtils: clearCache screen_recognition_package_black_list_config.json
+12-10 07:35:18.233 19721 pool-12-thread-4 I VA_FullDuplexHelper: supportInternal = false complete
+12-10 07:35:18.233 19721 pool-12-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 07:35:18.233 19721 pool-12-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 07:35:18.238 19721 pool-12-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 07:35:18.239 19721 pool-12-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 07:35:18.239 19721 pool-12-thread-4 I VA_FullDuplexHelper: supportInternal = false complete
+12-10 07:35:18.239 19721 pool-12-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 07:35:18.239 19721 pool-12-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 09:00:00.359 19721 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 09:00:00.385 19721 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-10 09:00:00.425 19721 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-10 09:00:00.430 19721 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.android.deskclock from=com.miui.home fromPkg=com.android.deskclock
+12-10 09:00:00.441 19721 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.android.deskclock
+12-10 09:00:00.524 19721 IO_task_14 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.android.deskclock/com.android.deskclock.alarm.alert.AlarmAlertFullScreenActivity}
+12-10 09:00:00.545 19721 IO_task_14 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 09:00:01.040 19721 IO_task_14 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.android.deskclock/com.android.deskclock.alarm.alert.AlarmAlertFullScreenActivity}
+12-10 09:00:01.041 19721 IO_task_14 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 09:00:01.614 19721 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_ON
+12-10 09:00:01.614 19721 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-10 09:00:01.615 19721 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_ON:android.intent.action.SCREEN_ON
+12-10 09:00:02.657 19721 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: SecurityCenterHelper.getUserId:0
+12-10 09:00:06.841 19721 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-10 09:00:06.841 19721 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-10 09:00:06.842 19721 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.home from=com.android.deskclock fromPkg=com.miui.home
+12-10 09:00:06.842 19721 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.miui.home
+12-10 09:00:06.859 19721 IO_task_14 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-10 09:00:06.859 19721 IO_task_14 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 09:00:06.859 19721 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 09:00:17.776 19721 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 09:00:17.805 19721 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 09:00:18.036 19721 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_OFF
+12-10 09:00:18.036 19721 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-10 09:00:18.036 19721 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_OFF:android.intent.action.SCREEN_OFF
+12-10 09:40:55.406 19721 androidx.work-4 I VA_ResourceWorker: current upload time = 1796866855406

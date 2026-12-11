@@ -1,0 +1,152 @@
+----- dumping pid: 9917 at 1911807038
+libdebuggerd_client: failed to read status response from tombstoned: timeout reached?
+
+----- Waiting Channels: pid 9917 at 2026-12-09 07:15:10.534943934+0800 -----
+Cmd line: com.jingdong.app.mall:widgetProcess
+
+sysTid=9917      state=S    do_freezer_trap
+sysTid=9923      state=S    do_freezer_trap
+sysTid=9924      state=S    do_freezer_trap
+sysTid=9925      state=S    do_freezer_trap
+sysTid=9926      state=S    do_freezer_trap
+sysTid=9927      state=S    do_freezer_trap
+sysTid=9929      state=S    do_freezer_trap
+sysTid=9930      state=S    do_freezer_trap
+sysTid=9931      state=S    do_freezer_trap
+sysTid=9932      state=S    do_freezer_trap
+sysTid=9933      state=S    do_freezer_trap
+sysTid=9934      state=S    do_freezer_trap
+sysTid=9938      state=S    do_freezer_trap
+sysTid=9939      state=S    do_freezer_trap
+sysTid=9955      state=S    do_freezer_trap
+sysTid=9963      state=S    do_freezer_trap
+sysTid=9965      state=S    do_freezer_trap
+sysTid=9972      state=S    do_freezer_trap
+sysTid=9979      state=S    do_freezer_trap
+sysTid=9981      state=S    do_freezer_trap
+sysTid=9983      state=S    do_freezer_trap
+sysTid=10006     state=S    do_freezer_trap
+sysTid=10040     state=S    do_freezer_trap
+sysTid=10060     state=S    do_freezer_trap
+sysTid=10061     state=S    do_freezer_trap
+sysTid=10062     state=S    do_freezer_trap
+sysTid=10063     state=S    do_freezer_trap
+sysTid=10064     state=S    do_freezer_trap
+sysTid=10065     state=S    do_freezer_trap
+sysTid=10066     state=S    do_freezer_trap
+sysTid=10067     state=S    do_freezer_trap
+sysTid=10068     state=S    do_freezer_trap
+sysTid=10070     state=S    do_freezer_trap
+sysTid=10072     state=S    do_freezer_trap
+sysTid=10356     state=S    do_freezer_trap
+sysTid=10361     state=S    do_freezer_trap
+sysTid=10367     state=S    do_freezer_trap
+sysTid=13081     state=S    do_freezer_trap
+sysTid=13151     state=S    do_freezer_trap
+sysTid=13186     state=S    do_freezer_trap
+sysTid=15717     state=S    do_freezer_trap
+sysTid=15732     state=S    do_freezer_trap
+sysTid=28108     state=S    do_freezer_trap
+sysTid=28144     state=S    do_freezer_trap
+sysTid=28145     state=S    do_freezer_trap
+sysTid=28146     state=S    do_freezer_trap
+sysTid=28147     state=S    do_freezer_trap
+sysTid=28151     state=S    do_freezer_trap
+sysTid=14564     state=S    do_freezer_trap
+sysTid=17029     state=S    do_freezer_trap
+sysTid=22459     state=S    do_freezer_trap
+sysTid=20906     state=S    do_freezer_trap
+sysTid=23081     state=S    do_freezer_trap
+sysTid=6853      state=S    do_freezer_trap
+sysTid=10500     state=S    do_freezer_trap
+sysTid=22642     state=S    do_freezer_trap
+sysTid=25705     state=S    do_freezer_trap
+sysTid=30746     state=S    do_freezer_trap
+sysTid=15339     state=S    do_freezer_trap
+sysTid=15159     state=S    do_freezer_trap
+sysTid=25179     state=S    do_freezer_trap
+sysTid=20101     state=S    do_freezer_trap
+sysTid=6740      state=S    do_freezer_trap
+sysTid=6747      state=S    do_freezer_trap
+sysTid=6781      state=S    do_freezer_trap
+sysTid=19222     state=S    do_freezer_trap
+sysTid=19228     state=S    do_freezer_trap
+sysTid=19230     state=S    do_freezer_trap
+sysTid=19232     state=S    do_freezer_trap
+
+----- end 9917 -----
+
+libdebuggerd_client: failed to read status response from tombstoned: Try again
+
+----- Waiting Channels: pid 9917 at 2026-12-09 07:15:20.556963012+0800 -----
+Cmd line: com.jingdong.app.mall:widgetProcess
+
+sysTid=9917      state=S    do_freezer_trap
+sysTid=9923      state=S    do_freezer_trap
+sysTid=9924      state=S    do_freezer_trap
+sysTid=9925      state=S    do_freezer_trap
+sysTid=9926      state=S    do_freezer_trap
+sysTid=9927      state=S    do_freezer_trap
+sysTid=9929      state=S    do_freezer_trap
+sysTid=9930      state=S    do_freezer_trap
+sysTid=9931      state=S    do_freezer_trap
+sysTid=9932      state=S    do_freezer_trap
+sysTid=9933      state=S    do_freezer_trap
+sysTid=9934      state=S    do_freezer_trap
+sysTid=9938      state=S    do_freezer_trap
+sysTid=9939      state=S    do_freezer_trap
+sysTid=9955      state=S    do_freezer_trap
+sysTid=9963      state=S    do_freezer_trap
+sysTid=9965      state=S    do_freezer_trap
+sysTid=9972      state=S    do_freezer_trap
+sysTid=9979      state=S    do_freezer_trap
+sysTid=9981      state=S    do_freezer_trap
+sysTid=9983      state=S    do_freezer_trap
+sysTid=10006     state=S    do_freezer_trap
+sysTid=10040     state=S    do_freezer_trap
+sysTid=10060     state=S    do_freezer_trap
+sysTid=10061     state=S    do_freezer_trap
+sysTid=10062     state=S    do_freezer_trap
+sysTid=10063     state=S    do_freezer_trap
+sysTid=10064     state=S    do_freezer_trap
+sysTid=10065     state=S    do_freezer_trap
+sysTid=10066     state=S    do_freezer_trap
+sysTid=10067     state=S    do_freezer_trap
+sysTid=10068     state=S    do_freezer_trap
+sysTid=10070     state=S    do_freezer_trap
+sysTid=10072     state=S    do_freezer_trap
+sysTid=10356     state=S    do_freezer_trap
+sysTid=10361     state=S    do_freezer_trap
+sysTid=10367     state=S    do_freezer_trap
+sysTid=13081     state=S    do_freezer_trap
+sysTid=13151     state=S    do_freezer_trap
+sysTid=13186     state=S    do_freezer_trap
+sysTid=15717     state=S    do_freezer_trap
+sysTid=15732     state=S    do_freezer_trap
+sysTid=28108     state=S    do_freezer_trap
+sysTid=28144     state=S    do_freezer_trap
+sysTid=28145     state=S    do_freezer_trap
+sysTid=28146     state=S    do_freezer_trap
+sysTid=28147     state=S    do_freezer_trap
+sysTid=28151     state=S    do_freezer_trap
+sysTid=14564     state=S    do_freezer_trap
+sysTid=17029     state=S    do_freezer_trap
+sysTid=22459     state=S    do_freezer_trap
+sysTid=20906     state=S    do_freezer_trap
+sysTid=23081     state=S    do_freezer_trap
+sysTid=6853      state=S    do_freezer_trap
+sysTid=10500     state=S    do_freezer_trap
+sysTid=22642     state=S    do_freezer_trap
+sysTid=25705     state=S    do_freezer_trap
+sysTid=30746     state=S    do_freezer_trap
+sysTid=15339     state=S    do_freezer_trap
+sysTid=15159     state=S    do_freezer_trap
+sysTid=25179     state=S    do_freezer_trap
+sysTid=6740      state=S    do_freezer_trap
+sysTid=6747      state=S    do_freezer_trap
+sysTid=6781      state=S    do_freezer_trap
+sysTid=24329     state=S    do_freezer_trap
+sysTid=24331     state=S    do_freezer_trap
+
+----- end 9917 -----
+

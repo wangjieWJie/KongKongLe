@@ -1,0 +1,143 @@
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.32.0016
+Voiceassist Version Code: 507013032
+DialogId: none
+
+12-07 23:09:52.877 15609 OkHttp https://speech.xiaomixiaoai.com/... I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.32.0016
+Voiceassist Version Code: 507013032
+DialogId: none
+
+12-09 00:30:42.056 26223 ConnectThread E VA_Engine_MiSpeechSDK:MiAiEngine: aivsError: code->40010006 msg->Channel connection failed, time=5045ms requestId->null
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: 4c1282393df748f7b08658835a65e9cc
+
+12-09 00:43:38.424 29680 main I VA_Engine_VoiceService: VoiceService Start --> action:android.intent.action.ASSIST
+voice_assist_start_from_key:long_press_power_key
+voice_assist_function_key:null
+input_content:null
+key_event_time:0
+key_action:0
+other_device_response:false
+12-09 00:43:42.109 29680 main I VA_Engine_j1: start speech request by voice
+12-09 00:43:42.110 29680 main I VA_Engine_j1: voice wakeup id:null
+12-09 00:43:43.614 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 00:43:47.212 29680 DownloadThread I VA_Engine_InstructionProcessManager: process instruction: SpeechRecognizer.RecognizeResult dialogId: 4c1282393df748f7b08658835a65e9cc
+12-09 00:43:47.216 29680 DownloadThread I VA_Engine_InstructionProcessManager: process instruction: SpeechRecognizer.RecognizeResult dialogId: 4c1282393df748f7b08658835a65e9cc
+12-09 00:43:49.786 29680 SpeechTask I VA_Engine_EngineBridge: forceStop, mMiEngine=y00.a1@f39680a shouldStopTts=true flag=0
+12-09 00:47:15.478 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 00:49:05.361 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 07:15:02.303 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 09:00:02.596 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 10:19:48.007 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 10:23:02.651 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 10:25:24.742 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 10:26:31.384 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 10:28:28.178 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 12:15:56.960 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 16:22:51.991 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 16:34:08.081 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 16:35:20.696 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 16:38:46.089 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 16:40:44.772 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 16:44:08.903 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 16:48:29.306 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 16:50:48.858 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 16:51:51.395 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 16:54:47.230 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 16:59:20.768 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 17:00:39.012 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 17:07:44.288 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 17:11:12.548 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 17:14:20.027 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-09 17:19:15.316 29680 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: none
+
+12-09 17:43:06.951 26783 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: none
+
+12-09 19:35:31.435 3398 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: none
+
+12-10 02:39:20.423 19721 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: none
+
+12-10 14:24:04.333 17985 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: none
+
+12-10 16:03:26.078 30916 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: 351cc2780a784663abeb10efb34dc07d
+
+12-10 20:20:25.411 30092 main I VA_Engine_VoiceService: VoiceService Start --> action:android.intent.action.ASSIST
+voice_assist_start_from_key:long_press_power_key
+voice_assist_function_key:null
+input_content:null
+key_event_time:0
+key_action:0
+other_device_response:false
+12-10 20:20:25.950 30092 main I VA_Engine_j1: start speech request by voice
+12-10 20:20:25.950 30092 main I VA_Engine_j1: voice wakeup id:null
+12-10 20:20:26.040 30092 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-10 20:20:26.259 30092 DownloadThread I VA_Engine_InstructionProcessManager: process instruction: SpeechRecognizer.RecognizeResult dialogId: 351cc2780a784663abeb10efb34dc07d
+12-10 20:20:26.261 30092 DownloadThread I VA_Engine_InstructionProcessManager: process instruction: SpeechRecognizer.RecognizeResult dialogId: 351cc2780a784663abeb10efb34dc07d
+12-10 20:20:26.609 30092 main I VA_Engine_VoiceService: VoiceService Start --> action:android.intent.action.ASSIST
+voice_assist_start_from_key:long_press_power_key
+voice_assist_function_key:null
+input_content:null
+key_event_time:2027093458
+key_action:1
+other_device_response:false
+12-10 20:20:27.740 30092 SpeechTask I VA_Engine_EngineBridge: forceStop, mMiEngine=y00.a1@a40b9b2 shouldStopTts=true flag=16
+12-10 20:23:45.170 30092 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-10 20:29:46.719 30092 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-10 20:36:49.926 30092 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-10 20:49:13.963 30092 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-10 20:59:42.987 30092 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-10 21:11:26.724 30092 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-10 21:14:17.590 30092 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-10 21:18:22.736 30092 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-10 21:21:08.962 30092 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-10 21:23:28.669 30092 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-10 21:26:07.179 30092 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-10 21:29:23.730 30092 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-10 21:30:52.843 30092 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected
+12-10 21:32:59.199 30092 onInstruction I VA_Engine_MiSpeechSDK:MiAiEngine: aivs engine onConnected

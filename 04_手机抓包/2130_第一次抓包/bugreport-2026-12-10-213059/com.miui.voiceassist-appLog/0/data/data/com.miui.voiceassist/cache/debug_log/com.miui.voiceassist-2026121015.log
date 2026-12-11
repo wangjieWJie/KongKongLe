@@ -1,0 +1,53 @@
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: none
+
+12-10 14:52:52.924 17985 IO_task_5 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 15:11:12.594 17985 IO_task_6 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ultra.ui.UltraDetailActivity}
+12-10 15:11:12.596 17985 IO_task_6 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 15:11:38.731 17985 IO_task_7 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity}
+12-10 15:11:38.732 17985 IO_task_7 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 15:11:41.773 17985 IO_task_7 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ultra.ui.UltraDetailActivity}
+12-10 15:11:41.773 17985 IO_task_7 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 15:12:19.059 17985 IO_task_8 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity}
+12-10 15:12:19.060 17985 IO_task_8 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 15:12:53.832 17985 IO_task_9 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity}
+12-10 15:12:53.833 17985 IO_task_9 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 15:13:46.607 17985 IO_task_10 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity}
+12-10 15:13:46.607 17985 IO_task_10 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 15:19:55.495 17985 Work-thread I VA_NetworkStateReceiver: network state changed: true
+12-10 15:19:55.787 17985 Work-thread I VA_MemorySyncHelper: 网络已连接,doSyncIfNeed
+12-10 15:19:55.844 17985 Work-thread I VA_MemorySyncHelper: doSyncIfNeed scheduled with delay: 7.272333333333333 minutes
+12-10 15:19:56.047 17985 main I VA_AivsSDK-[AIVS 2-main] NetworkUtils: onReceive: CONNECTIVITY_ACTION, type=1
+12-10 15:19:56.056 17985 main I VA_AivsSDK-[AIVS 2-main] NetworkUtils: onReceive: CONNECTIVITY_ACTION, type=1
+12-10 15:19:56.057 17985 Work-thread I VA_NetworkStateReceiver: network state changed: true
+12-10 15:19:56.057 17985 Work-thread I VA_MemorySyncHelper: 网络已连接,doSyncIfNeed
+12-10 15:19:56.057 17985 Work-thread I VA_MemorySyncHelper: doSyncIfNeed scheduled with delay: 0.8559666666666667 minutes
+12-10 15:19:56.058 17985 main I VA_AivsSDK-[AIVS 2-main] NetworkUtils: onReceive: CONNECTIVITY_ACTION, type=0
+12-10 15:19:56.058 17985 main I VA_AivsSDK-[AIVS 2-main] NetworkUtils: onReceive: CONNECTIVITY_ACTION, type=0
+12-10 15:20:28.344 17985 main I VA_AivsSDK-[AIVS 2-main] NetworkUtils: onReceive: CONNECTIVITY_ACTION, type=0
+12-10 15:20:28.344 17985 main I VA_AivsSDK-[AIVS 2-main] NetworkUtils: onReceive: CONNECTIVITY_ACTION, type=0
+12-10 15:20:28.345 17985 main I VA_AivsSDK-[AIVS 2-main] NetworkUtils: onReceive: CONNECTIVITY_ACTION, type=1
+12-10 15:20:28.347 17985 Work-thread I VA_NetworkStateReceiver: network state changed: true
+12-10 15:20:28.347 17985 Work-thread I VA_MemorySyncHelper: 网络已连接,doSyncIfNeed
+12-10 15:20:28.348 17985 Work-thread I VA_MemorySyncHelper: doSyncIfNeed scheduled with delay: 3.0311000000000003 minutes
+12-10 15:20:28.364 17985 main I VA_AivsSDK-[AIVS 2-main] NetworkUtils: onReceive: CONNECTIVITY_ACTION, type=1
+12-10 15:20:28.370 17985 Work-thread I VA_NetworkStateReceiver: network state changed: true
+12-10 15:20:28.370 17985 Work-thread I VA_MemorySyncHelper: 网络已连接,doSyncIfNeed
+12-10 15:20:28.370 17985 Work-thread I VA_MemorySyncHelper: doSyncIfNeed scheduled with delay: 21.41395 minutes
+12-10 15:20:47.466 17985 Single_task_1 I VA_MemorySyncHelper: doSyncIfNeed , needSyncMemory = false , needSyncFavorite = false, needSyncPrivate = 1
+12-10 15:20:47.541 17985 Single_task_1 I VA_MemoryDbAccess: getTotalCount = 0
+12-10 15:20:47.541 17985 Single_task_1 I VA_MemorySyncHelper: needDeleteAll = true, hasSyncClear = true
+12-10 15:20:47.542 17985 Single_task_1 I VA_MemorySyncHelper: NO Need SyncMemory
+12-10 15:21:27.648 17985 IO_task_11 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ultra.ui.UltraDetailActivity}
+12-10 15:21:27.670 17985 IO_task_11 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 15:21:47.648 17985 IO_task_12 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity}
+12-10 15:21:47.648 17985 IO_task_12 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 15:23:30.313 17985 Single_task_1 I VA_MemorySyncHelper: doSyncIfNeed , needSyncMemory = false , needSyncFavorite = false, needSyncPrivate = 1
+12-10 15:23:30.318 17985 Single_task_1 I VA_MemoryDbAccess: getTotalCount = 0
+12-10 15:23:30.318 17985 Single_task_1 I VA_MemorySyncHelper: needDeleteAll = true, hasSyncClear = true
+12-10 15:23:30.319 17985 Single_task_1 I VA_MemorySyncHelper: NO Need SyncMemory
+12-10 15:27:12.315 17985 Single_task_1 I VA_MemorySyncHelper: doSyncIfNeed , needSyncMemory = false , needSyncFavorite = false, needSyncPrivate = 1

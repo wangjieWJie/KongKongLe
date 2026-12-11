@@ -1,0 +1,42 @@
+2026-12-10 16:17:47,697 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=20, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 16:17:47,727 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=21, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 16:17:47,747 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=22, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 16:17:47,767 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=23, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 16:17:47,789 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=24, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 16:17:47,809 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=25, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 16:17:47,830 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=26, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 16:17:47,850 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=27, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 16:17:47,865 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=28, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 16:17:47,886 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=30, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 16:17:47,906 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=32, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 16:17:47,926 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=34, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 16:17:47,961 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=35, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 16:17:50,971 - [INFO::com.miui.notes] - Notes:SyncUtils: requestSync done
+2026-12-10 17:17:50,586 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=33, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 17:17:50,621 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=36, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 17:17:50,642 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=37, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 17:17:53,654 - [INFO::com.miui.notes] - Notes:SyncUtils: requestSync done
+2026-12-10 18:19:33,510 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=38, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 18:19:33,550 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=39, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 18:19:36,561 - [INFO::com.miui.notes] - Notes:SyncUtils: requestSync done
+2026-12-10 19:20:34,052 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=20, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 19:20:34,070 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=21, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 19:20:34,086 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=22, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 19:20:34,102 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=23, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 19:20:34,115 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=24, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 19:20:34,131 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=25, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 19:20:34,149 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=26, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 19:20:34,168 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=27, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 19:20:34,185 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=28, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 19:20:34,203 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=30, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 19:20:34,220 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=32, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 19:20:34,240 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=34, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 19:20:34,255 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=35, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 19:20:49,839 - [INFO::com.miui.notes] - Notes:SyncUtils: requestSync done
+2026-12-10 20:20:37,366 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=33, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 20:20:37,393 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=36, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 20:20:37,406 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=37, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 20:20:40,421 - [INFO::com.miui.notes] - Notes:SyncUtils: requestSync done
+2026-12-10 21:21:07,329 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=38, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 21:21:07,389 - [INFO::com.miui.notes] - AlarmReceiver: scheduleTodoAlert: todoId=39, date=1970-01-01 08:00:00, cancel=true
+2026-12-10 21:21:10,397 - [INFO::com.miui.notes] - Notes:SyncUtils: requestSync done

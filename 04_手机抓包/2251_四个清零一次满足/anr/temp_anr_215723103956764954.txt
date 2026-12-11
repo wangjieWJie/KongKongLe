@@ -1,0 +1,109 @@
+----- dumping pid: 15224 at 2018733356
+libdebuggerd_client: failed to read status response from tombstoned: timeout reached?
+
+----- Waiting Channels: pid 15224 at 2026-12-10 16:48:41.324828785+0800 -----
+Cmd line: com.jingdong.app.mall:widgetProcess
+
+sysTid=15224     state=R    do_epoll_wait
+sysTid=15231     state=S    do_sigtimedwait
+sysTid=15232     state=S    pipe_read
+sysTid=15234     state=S    futex_wait_queue_me
+sysTid=15236     state=S    futex_wait_queue_me
+sysTid=15239     state=S    futex_wait_queue_me
+sysTid=15240     state=S    futex_wait_queue_me
+sysTid=15241     state=S    futex_wait_queue_me
+sysTid=15242     state=S    futex_wait_queue_me
+sysTid=15243     state=S    futex_wait_queue_me
+sysTid=15244     state=S    binder_wait_for_work
+sysTid=15247     state=R    0
+sysTid=15248     state=S    do_epoll_wait
+sysTid=15268     state=S    futex_wait_queue_me
+sysTid=15276     state=S    do_epoll_wait
+sysTid=15279     state=S    do_epoll_wait
+sysTid=15280     state=S    binder_wait_for_work
+sysTid=15301     state=S    futex_wait_queue_me
+sysTid=15320     state=S    do_epoll_wait
+sysTid=15321     state=S    eventfd_read
+sysTid=15329     state=S    eventfd_read
+sysTid=15355     state=S    do_epoll_wait
+sysTid=15376     state=S    do_epoll_wait
+sysTid=15380     state=S    futex_wait_queue_me
+sysTid=15381     state=S    futex_wait_queue_me
+sysTid=15382     state=S    futex_wait_queue_me
+sysTid=15383     state=S    futex_wait_queue_me
+sysTid=15388     state=S    futex_wait_queue_me
+sysTid=15401     state=S    futex_wait_queue_me
+sysTid=15446     state=S    futex_wait_queue_me
+sysTid=15447     state=S    do_epoll_wait
+sysTid=15448     state=S    futex_wait_queue_me
+sysTid=15449     state=S    futex_wait_queue_me
+sysTid=15450     state=S    futex_wait_queue_me
+sysTid=15451     state=S    futex_wait_queue_me
+sysTid=15453     state=S    futex_wait_queue_me
+sysTid=15455     state=S    futex_wait_queue_me
+sysTid=15456     state=S    futex_wait_queue_me
+sysTid=15457     state=S    futex_wait_queue_me
+sysTid=15458     state=S    futex_wait_queue_me
+sysTid=15623     state=S    futex_wait_queue_me
+sysTid=15877     state=S    futex_wait_queue_me
+sysTid=15884     state=S    futex_wait_queue_me
+sysTid=15889     state=R    0
+sysTid=22657     state=S    binder_wait_for_work
+
+----- end 15224 -----
+
+libdebuggerd_client: failed to read status response from tombstoned: Try again
+
+----- Waiting Channels: pid 15224 at 2026-12-10 16:48:51.377462401+0800 -----
+Cmd line: com.jingdong.app.mall:widgetProcess
+
+sysTid=15224     state=S    do_freezer_trap
+sysTid=15231     state=S    do_freezer_trap
+sysTid=15232     state=S    do_freezer_trap
+sysTid=15234     state=S    do_freezer_trap
+sysTid=15236     state=S    do_freezer_trap
+sysTid=15239     state=S    do_freezer_trap
+sysTid=15240     state=S    do_freezer_trap
+sysTid=15241     state=S    do_freezer_trap
+sysTid=15242     state=S    do_freezer_trap
+sysTid=15243     state=S    do_freezer_trap
+sysTid=15244     state=S    do_freezer_trap
+sysTid=15247     state=S    do_freezer_trap
+sysTid=15248     state=S    do_freezer_trap
+sysTid=15268     state=S    do_freezer_trap
+sysTid=15276     state=S    do_freezer_trap
+sysTid=15279     state=S    do_freezer_trap
+sysTid=15280     state=S    do_freezer_trap
+sysTid=15301     state=S    do_freezer_trap
+sysTid=15320     state=S    do_freezer_trap
+sysTid=15321     state=S    do_freezer_trap
+sysTid=15329     state=S    do_freezer_trap
+sysTid=15355     state=S    do_freezer_trap
+sysTid=15376     state=S    do_freezer_trap
+sysTid=15380     state=S    do_freezer_trap
+sysTid=15381     state=S    do_freezer_trap
+sysTid=15382     state=S    do_freezer_trap
+sysTid=15383     state=S    do_freezer_trap
+sysTid=15388     state=S    do_freezer_trap
+sysTid=15401     state=S    do_freezer_trap
+sysTid=15446     state=S    do_freezer_trap
+sysTid=15447     state=S    do_freezer_trap
+sysTid=15448     state=S    do_freezer_trap
+sysTid=15449     state=S    do_freezer_trap
+sysTid=15450     state=S    do_freezer_trap
+sysTid=15451     state=S    do_freezer_trap
+sysTid=15453     state=S    do_freezer_trap
+sysTid=15455     state=S    do_freezer_trap
+sysTid=15456     state=S    do_freezer_trap
+sysTid=15457     state=S    do_freezer_trap
+sysTid=15458     state=S    do_freezer_trap
+sysTid=15623     state=S    do_freezer_trap
+sysTid=15877     state=S    do_freezer_trap
+sysTid=15884     state=S    do_freezer_trap
+sysTid=15889     state=S    do_freezer_trap
+sysTid=22657     state=S    do_freezer_trap
+sysTid=22671     state=S    do_freezer_trap
+sysTid=22703     state=S    do_freezer_trap
+
+----- end 15224 -----
+

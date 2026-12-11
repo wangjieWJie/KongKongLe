@@ -1,0 +1,335 @@
+BasicInfo: {VersionName=4.1.276.10, InstanceId=}
+12-09 00:26:28.537 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.android.chrome
+12-09 00:28:09.865 6710 6710 I IDM-AppStaticConfigManager: : onPackageRemoved:com.hicorenational.antifraud
+12-09 00:28:12.767 6710 6710 I IDM-AppStaticConfigManager: : onPackageRemoved:com.tencent.wemeet.app
+12-09 00:28:13.886 6710 6710 I IDM-AppStaticConfigManager: : onPackageRemoved:com.chinasofti.shanghaihuateng.jnmetroapp
+12-09 00:28:15.578 6710 6710 I IDM-AppStaticConfigManager: : onPackageRemoved:com.yek.android.kfc.activitys
+12-09 00:28:16.999 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:28:16.999 6710 6710 I IDM-AppStaticConfigManager: : onPackageRemoved:com.gbcom.gwifi.school
+12-09 00:28:17.103 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:29:13.541 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.taobao.taobao
+12-09 00:29:14.725 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:29:33.152 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.xunmeng.pinduoduo
+12-09 00:29:34.113 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:30:17.983 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.dragon.read
+12-09 00:30:18.910 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:30:21.146 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.home
+12-09 00:30:22.274 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:30:41.010 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.google.android.ext.services
+12-09 00:30:41.039 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-09 00:30:41.233 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.jingdong.app.mall
+12-09 00:30:42.383 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:31:00.789 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.deepseek.chat
+12-09 00:31:01.638 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:33:19.118 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-09 00:35:02.176 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.tencent.mm
+12-09 00:35:02.179 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.tencent.mm
+12-09 00:35:03.332 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:35:05.445 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.android.quicksearchbox
+12-09 00:35:06.162 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:36:52.300 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.larus.nova
+12-09 00:36:54.024 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:36:57.083 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:37:03.430 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.packageinstaller
+12-09 00:37:04.671 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:37:05.762 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:39:20.315 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.eg.android.AlipayGphone
+12-09 00:39:20.476 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.eg.android.AlipayGphone
+12-09 00:39:21.896 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:39:23.430 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:40:53.724 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.ss.android.ugc.aweme
+12-09 00:40:54.787 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:40:55.752 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:41:05.838 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.personalassistant
+12-09 00:41:07.020 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:41:41.699 6710 6710 I IDM-AppStaticConfigManager: : onPackageRemoved:com.tencent.apps.valorant
+12-09 00:41:47.107 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.voiceassist
+12-09 00:41:47.112 6710 6710 I IDM-AppStaticConfigManager: : onPackageRemoved:com.google.android.youtube
+12-09 00:41:47.835 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:42:06.527 6710 6710 I IDM-AppStaticConfigManager: : onPackageRemoved:com.ss.android.ugc.lifeservices
+12-09 00:42:06.624 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:42:36.310 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:42:36.830 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.netease.cloudmusic
+12-09 00:42:38.014 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:42:40.407 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:43:35.599 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-09 00:43:35.600 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-09 00:43:35.607 6710 29844 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-09 00:43:35.650 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 00:43:48.867 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-09 00:43:48.874 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-09 00:43:48.874 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 00:43:48.874 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-09 00:43:48.877 6710 29844 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-09 00:44:00.590 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-09 00:44:00.591 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-09 00:44:00.591 6710 29844 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-09 00:44:00.593 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 00:44:04.812 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.phoenix.read
+12-09 00:44:07.378 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:44:10.325 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:44:57.685 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.tencent.hunyuan.app.chat
+12-09 00:44:59.248 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:45:05.038 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:47:06.073 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:tv.danmaku.bili
+12-09 00:47:07.147 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:47:08.468 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:48:56.056 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.tencent.mobileqq
+12-09 00:48:56.356 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.tencent.mobileqq
+12-09 00:48:57.112 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:48:58.315 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:49:43.400 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.tmri.app.main
+12-09 00:49:44.597 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:49:45.835 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:50:17.601 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:cn.wps.moffice_eng
+12-09 00:50:19.062 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:50:20.039 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:50:24.130 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.k2tap.master
+12-09 00:50:25.096 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:50:56.863 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.tencent.karaoke
+12-09 00:50:58.124 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:51:04.343 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:51:04.639 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.xunmeng.pinduoduo
+12-09 00:51:05.808 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:51:32.835 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.quark.browser
+12-09 00:51:34.033 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:52:14.239 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.xingin.xhs
+12-09 00:52:15.479 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:52:16.751 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:52:30.637 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.mipay.wallet
+12-09 00:52:31.732 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:52:45.922 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.iflytek.inputmethod
+12-09 00:52:47.002 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:52:51.082 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.mmbox.xbrowser.pro
+12-09 00:52:52.247 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:53:00.415 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.xiaomi.xmsf
+12-09 00:53:02.324 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 00:53:03.883 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 03:42:35.116 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-09 04:50:06.492 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-09 04:50:09.005 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-09 05:54:50.151 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-09 07:01:45.513 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-09 07:15:02.089 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-09 07:15:02.099 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-09 07:15:02.100 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 07:15:02.100 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-09 07:15:02.100 6710 22336 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-09 07:15:03.800 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-09 07:15:18.896 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-09 07:15:18.897 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-09 07:15:18.897 6710 22336 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-09 07:15:18.908 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 08:22:00.790 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-09 09:00:01.749 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-09 09:00:01.758 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-09 09:00:01.759 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 09:00:01.759 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-09 09:00:01.759 6710 18197 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-09 09:00:17.098 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-09 09:00:17.099 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-09 09:00:17.099 6710 18197 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-09 09:00:17.100 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 09:29:17.353 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-09 10:19:15.348 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-09 10:19:15.360 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-09 10:19:15.360 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 10:19:15.360 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-09 10:19:15.361 6710 32011 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-09 10:19:42.499 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:per.zhj.seefunc
+12-09 10:19:43.633 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 10:20:03.697 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.oray.sunlogin
+12-09 10:20:04.658 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 10:20:47.951 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.MobileTicket
+12-09 10:20:49.094 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 10:21:44.814 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.xiaomi.smarthome
+12-09 10:21:45.884 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.cleanmaster
+12-09 10:23:20.271 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.mi.health
+12-09 10:33:39.754 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-09 11:38:55.617 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-09 12:13:32.486 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-09 12:13:32.488 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-09 12:13:32.490 6710 16540 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-09 12:13:32.493 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 12:15:52.314 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-09 12:15:52.339 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-09 12:15:52.342 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 12:15:52.342 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-09 12:15:52.342 6710 18162 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-09 12:17:40.976 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.dragon.read
+12-09 12:44:50.160 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-09 12:54:35.838 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-09 12:54:35.841 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-09 12:54:35.843 6710 12646 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-09 12:54:35.871 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 12:55:57.858 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-09 12:55:57.874 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-09 12:55:57.874 6710 12646 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-09 12:55:57.874 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 12:55:57.874 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-09 12:56:05.046 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-09 12:56:05.046 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-09 12:56:05.047 6710 12646 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-09 12:56:05.048 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 12:57:51.847 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-09 12:57:51.847 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-09 12:57:51.848 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 12:57:51.848 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-09 12:57:51.848 6710 14884 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-09 12:59:27.713 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-09 12:59:27.714 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-09 12:59:27.715 6710 15492 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-09 12:59:27.723 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 13:01:31.001 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-09 13:01:31.001 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-09 13:01:31.001 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 13:01:31.001 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-09 13:01:31.001 6710 15756 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-09 13:54:04.883 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-09 14:55:16.756 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-09 16:09:58.768 6710 2389 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 0address is 54:**:**:**:**:22
+12-09 16:11:24.514 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.mi.health
+12-09 16:22:09.186 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-09 16:22:09.186 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-09 16:22:09.188 6710 10082 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-09 16:22:09.208 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 16:22:48.991 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-09 16:22:49.007 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-09 16:22:49.007 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 16:22:49.007 6710 10082 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-09 16:22:49.007 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-09 16:22:49.261 6710 25003 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 2address is 54:**:**:**:**:22
+12-09 16:22:50.140 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-09 16:23:08.687 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.sankuai.meituan
+12-09 17:13:02.749 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-09 17:13:02.749 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-09 17:13:02.756 6710 3258 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-09 17:13:02.768 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 17:13:12.477 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-09 17:13:12.483 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-09 17:13:12.483 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 17:13:12.483 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-09 17:13:12.483 6710 3258 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-09 17:14:05.984 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-09 17:14:05.984 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-09 17:14:05.989 6710 3258 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-09 17:14:05.995 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 17:14:18.832 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-09 17:14:18.834 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-09 17:14:18.834 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 17:14:18.834 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-09 17:14:18.834 6710 3258 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-09 17:14:34.091 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-09 17:14:34.093 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-09 17:14:34.094 6710 3258 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-09 17:14:34.095 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 17:14:40.859 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-09 17:14:40.862 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-09 17:14:40.862 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 17:14:40.862 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-09 17:14:40.862 6710 3258 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-09 17:15:10.837 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-09 17:15:10.839 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-09 17:15:10.839 6710 3258 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-09 17:15:10.841 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 17:15:25.696 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-09 17:15:25.696 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-09 17:15:25.696 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 17:15:25.697 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-09 17:15:25.697 6710 3258 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-09 17:21:55.985 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-09 17:21:55.990 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-09 17:21:55.992 6710 17482 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-09 17:21:56.011 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 17:23:16.730 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-09 17:45:35.957 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-09 17:45:35.970 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-09 17:45:35.979 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 17:45:35.979 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-09 17:45:35.979 6710 28286 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-09 17:45:41.067 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-09 17:45:41.071 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-09 17:45:41.071 6710 28286 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-09 17:45:41.095 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 17:54:13.836 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-09 17:54:13.836 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-09 17:54:13.838 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 17:54:13.838 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-09 17:54:13.843 6710 2668 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-09 17:55:58.229 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-09 17:55:58.229 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-09 17:55:58.230 6710 6600 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-09 17:55:58.232 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 18:03:46.296 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-09 18:03:46.296 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-09 18:03:46.297 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 18:03:46.297 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-09 18:03:46.299 6710 10136 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-09 18:08:22.786 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-09 18:08:22.786 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-09 18:08:22.787 6710 29716 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-09 18:08:22.795 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 18:31:31.925 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-09 18:57:26.164 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-09 18:57:26.167 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-09 18:57:26.167 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 18:57:26.168 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-09 18:57:26.175 6710 9489 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-09 18:58:47.121 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-09 18:58:47.122 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-09 18:58:47.130 6710 11096 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-09 18:58:47.141 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 18:59:00.358 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-09 18:59:00.375 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-09 18:59:00.375 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 18:59:00.375 6710 11096 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-09 18:59:00.375 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-09 18:59:02.824 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-09 18:59:02.825 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-09 18:59:02.825 6710 11096 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-09 18:59:02.827 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 19:00:24.225 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-09 19:00:24.232 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-09 19:00:24.232 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 19:00:24.232 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-09 19:00:24.233 6710 11096 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-09 19:04:26.043 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-09 19:04:26.044 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-09 19:04:26.046 6710 17334 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-09 19:04:26.054 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 19:05:10.969 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-09 19:05:11.019 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-09 19:05:11.019 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 19:05:11.019 6710 17334 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-09 19:05:11.020 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-09 19:05:33.788 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.google.android.ext.services
+12-09 19:06:50.528 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-09 19:06:50.529 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-09 19:06:50.538 6710 21938 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-09 19:06:50.559 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 19:11:18.735 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-09 19:11:18.758 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-09 19:11:18.759 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 19:11:18.759 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-09 19:11:18.761 6710 23689 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-09 19:12:24.626 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.icbc
+12-09 19:20:11.508 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-09 19:20:11.510 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-09 19:20:11.512 6710 29722 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-09 19:20:11.522 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 19:38:35.970 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-09 19:38:35.973 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-09 19:38:35.981 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 19:38:35.981 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-09 19:38:35.983 6710 5186 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-09 19:38:37.523 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-09 19:38:39.562 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-09 19:38:39.564 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-09 19:38:39.567 6710 5186 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-09 19:38:39.567 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 22:59:21.383 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-09 22:59:21.383 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-09 22:59:21.384 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-09 22:59:21.384 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-09 22:59:21.386 6710 8014 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-09 22:59:22.293 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2

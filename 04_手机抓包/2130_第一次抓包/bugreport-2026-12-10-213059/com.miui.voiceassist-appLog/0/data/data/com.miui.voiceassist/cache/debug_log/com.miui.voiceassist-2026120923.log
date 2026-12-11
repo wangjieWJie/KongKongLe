@@ -1,0 +1,161 @@
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: none
+
+12-09 22:59:49.578 3398 IO_task_13 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:00:06.960 3398 IO_task_14 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.socialnotice.view.activity.IntegratedInteractionActivity}
+12-09 23:00:06.961 3398 IO_task_14 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:00:10.200 3398 IO_task_14 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ui.DetailActivity}
+12-09 23:00:10.200 3398 IO_task_14 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:00:18.348 3398 IO_task_14 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.socialnotice.view.activity.IntegratedInteractionActivity}
+12-09 23:00:18.348 3398 IO_task_14 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:00:22.254 3398 IO_task_14 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity}
+12-09 23:00:22.255 3398 IO_task_14 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:00:46.882 3398 IO_task_15 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ui.DetailActivity}
+12-09 23:00:46.882 3398 IO_task_15 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:00:48.856 3398 IO_task_15 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity}
+12-09 23:00:48.856 3398 IO_task_15 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:11:56.289 3398 IO_task_16 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity}
+12-09 23:11:56.309 3398 IO_task_16 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:12:00.735 3398 IO_task_16 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ui.DetailActivity}
+12-09 23:12:00.735 3398 IO_task_16 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:12:07.772 3398 IO_task_16 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity}
+12-09 23:12:07.772 3398 IO_task_16 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:12:30.550 3398 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity}
+12-09 23:12:30.550 3398 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:14:25.609 3398 IO_task_18 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity}
+12-09 23:14:25.609 3398 IO_task_18 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:14:45.954 3398 IO_task_19 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity}
+12-09 23:14:45.955 3398 IO_task_19 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:16:03.110 3398 IO_task_20 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity}
+12-09 23:16:03.110 3398 IO_task_20 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:16:09.621 3398 IO_task_20 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ultra.ui.UltraDetailActivity}
+12-09 23:16:09.621 3398 IO_task_20 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:16:34.501 3398 IO_task_21 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity}
+12-09 23:16:34.502 3398 IO_task_21 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:16:37.829 3398 IO_task_21 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity}
+12-09 23:16:37.829 3398 IO_task_21 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:18:11.813 3398 IO_task_22 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.bytedance.android.xr.refactor.sonata.business.SonataActivity}
+12-09 23:18:11.814 3398 IO_task_22 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:18:17.936 3398 IO_task_22 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity}
+12-09 23:18:17.936 3398 IO_task_22 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:18:22.771 3398 IO_task_22 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.bytedance.android.xr.refactor.sonata.business.SonataActivity}
+12-09 23:18:22.771 3398 IO_task_22 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:19:37.766 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.bytedance.android.xr.business.floatwindow.permission.PermissionRequestDialogActivity}
+12-09 23:19:37.766 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:19:43.294 3398 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.android.settings from=com.ss.android.ugc.aweme fromPkg=com.android.settings
+12-09 23:19:43.315 3398 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.android.settings
+12-09 23:19:43.363 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 23:19:43.396 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-09 23:19:43.699 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.android.settings/com.android.settings.Settings$OverlaySettingsActivity}
+12-09 23:19:43.699 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:19:44.119 3398 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 23:19:45.953 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-09 23:19:45.953 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:19:45.972 3398 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 23:19:46.669 3398 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.tencent.mm from=com.android.settings fromPkg=com.tencent.mm
+12-09 23:19:46.669 3398 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.tencent.mm
+12-09 23:19:46.670 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 23:19:46.670 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-09 23:19:47.240 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-09 23:19:47.241 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:19:47.518 3398 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 23:19:47.587 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.ui.LauncherUI}
+12-09 23:19:47.588 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:19:48.134 3398 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.android.settings from=com.tencent.mm fromPkg=com.android.settings
+12-09 23:19:48.134 3398 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.android.settings
+12-09 23:19:48.134 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 23:19:48.134 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-09 23:19:48.366 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.android.settings/com.android.settings.Settings$OverlaySettingsActivity}
+12-09 23:19:48.367 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:19:49.014 3398 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 23:19:49.116 3398 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 23:19:51.748 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.android.settings/com.android.settings.SubSettings}
+12-09 23:19:51.767 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed activity is com.android.settings.SubSettings-com.android.settings.applications.appinfo.DrawOverlayDetails
+12-09 23:19:51.767 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:19:53.357 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.android.settings/com.android.settings.Settings$OverlaySettingsActivity}
+12-09 23:19:53.357 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:19:53.874 3398 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.ss.android.ugc.aweme from=com.android.settings fromPkg=com.ss.android.ugc.aweme
+12-09 23:19:53.874 3398 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.ss.android.ugc.aweme
+12-09 23:19:53.874 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 23:19:53.875 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-09 23:19:54.482 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.bytedance.android.xr.business.floatwindow.permission.PermissionRequestDialogActivity}
+12-09 23:19:54.482 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:19:54.802 3398 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 23:19:55.255 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity}
+12-09 23:19:55.255 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:20:04.300 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity}
+12-09 23:20:04.300 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:20:11.235 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ui.DetailActivity}
+12-09 23:20:11.235 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:20:12.712 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity}
+12-09 23:20:12.713 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:20:19.592 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.bytedance.android.xr.refactor.sonata.business.SonataActivity}
+12-09 23:20:19.592 3398 IO_task_23 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:32:38.425 3398 IO_task_24 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity}
+12-09 23:32:38.442 3398 IO_task_24 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:32:43.025 3398 IO_task_24 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ui.DetailActivity}
+12-09 23:32:43.025 3398 IO_task_24 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:33:09.859 3398 IO_task_25 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity}
+12-09 23:33:09.859 3398 IO_task_25 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:33:18.262 3398 IO_task_25 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.bytedance.android.xr.refactor.sonata.business.SonataActivity}
+12-09 23:33:18.263 3398 IO_task_25 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:55:43.604 3398 IO_task_26 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity}
+12-09 23:55:43.630 3398 IO_task_26 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:55:45.816 3398 IO_task_26 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity}
+12-09 23:55:45.816 3398 IO_task_26 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:56:59.075 3398 IO_task_27 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.bytedance.android.xr.refactor.sonata.business.SonataActivity}
+12-09 23:56:59.076 3398 IO_task_27 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:58:09.825 3398 IO_task_28 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity}
+12-09 23:58:09.825 3398 IO_task_28 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:58:33.787 3398 IO_task_29 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.profile.ui.HeaderDetailActivity}
+12-09 23:58:33.787 3398 IO_task_29 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:58:43.951 3398 IO_task_29 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity}
+12-09 23:58:43.951 3398 IO_task_29 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:58:53.181 3398 IO_task_29 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-09 23:58:53.181 3398 IO_task_29 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:58:53.267 3398 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 23:58:54.675 3398 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.home from=com.ss.android.ugc.aweme fromPkg=com.miui.home
+12-09 23:58:54.687 3398 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.miui.home
+12-09 23:58:54.713 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 23:58:54.726 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-09 23:58:56.175 3398 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.weather2 from=com.miui.home fromPkg=com.miui.weather2
+12-09 23:58:56.175 3398 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.miui.weather2
+12-09 23:58:56.175 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 23:58:56.175 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-09 23:58:56.462 3398 IO_task_29 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.weather2/com.miui.weather2.ActivityWeatherMain}
+12-09 23:58:56.463 3398 IO_task_29 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:58:57.225 3398 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 23:58:58.549 3398 IO_task_29 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.weather2/com.miui.weather2.ActivityDailyForecastDetail}
+12-09 23:58:58.549 3398 IO_task_29 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:59:05.165 3398 IO_task_29 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.weather2/com.miui.weather2.ActivityWeatherMain}
+12-09 23:59:05.165 3398 IO_task_29 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:59:06.256 3398 IO_task_29 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-09 23:59:06.256 3398 IO_task_29 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:59:06.257 3398 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.home from=com.miui.weather2 fromPkg=com.miui.home
+12-09 23:59:06.257 3398 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.miui.home
+12-09 23:59:06.257 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 23:59:06.264 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-09 23:59:06.946 3398 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 23:59:12.796 3398 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.weather2 from=com.miui.home fromPkg=com.miui.weather2
+12-09 23:59:12.796 3398 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.miui.weather2
+12-09 23:59:12.797 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 23:59:12.797 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-09 23:59:12.844 3398 IO_task_29 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.weather2/com.miui.weather2.ActivityWeatherMain}
+12-09 23:59:12.844 3398 IO_task_29 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:59:13.817 3398 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 23:59:14.290 3398 IO_task_29 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.weather2/com.miui.weather2.ActivityDailyForecastDetail}
+12-09 23:59:14.290 3398 IO_task_29 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:59:25.965 3398 IO_task_29 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.weather2/com.miui.weather2.ActivityWeatherMain}
+12-09 23:59:25.965 3398 IO_task_29 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:59:26.956 3398 IO_task_29 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-09 23:59:26.956 3398 IO_task_29 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:59:26.959 3398 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.home from=com.miui.weather2 fromPkg=com.miui.home
+12-09 23:59:26.959 3398 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.miui.home
+12-09 23:59:26.959 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 23:59:26.959 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-09 23:59:27.622 3398 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 23:59:32.802 3398 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.weather2 from=com.miui.home fromPkg=com.miui.weather2

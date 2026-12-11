@@ -1,0 +1,160 @@
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: 4c1282393df748f7b08658835a65e9cc
+
+12-09 00:57:20.328 29680 Single_task_1 I VA_MemoryDbAccess: getTotalCount = 0
+12-09 00:57:20.329 29680 Single_task_1 I VA_MemorySyncHelper: needDeleteAll = true, hasSyncClear = true
+12-09 00:57:20.329 29680 Single_task_1 I VA_MemorySyncHelper: NO Need SyncMemory
+12-09 01:14:52.450 29680 androidx.work-1 I VA_PathIdTrackHelper: resetPathIdTimer: 30 minutes elapsed, reset path_id
+12-09 01:14:54.127 29680 contacts_handler I VA_PhoneCallAttrsProvider: [PhoneCall] |contactObserver
+12-09 01:14:54.137 29680 contacts_handler I VA_PermissionUtils: permission android.permission.READ_CONTACTS result = true
+12-09 01:14:54.140 29680 contacts_handler I VA_PhoneCallUtils: getUserContactsJsonData start
+12-09 01:14:54.141 29680 contacts_handler I VA_PhoneCallUtils: getUserContactsJsonData cache miss, query from database
+12-09 01:14:54.141 29680 contacts_handler I VA_PermissionUtils: permission android.permission.READ_CONTACTS result = true
+12-09 01:14:54.200 29680 contacts_handler I VA_PhoneCallUtils: userContactsJsonData [contacts size]:40
+12-09 01:14:54.224 29680 contacts_handler I VA_PhoneCallUtils: getUserContactsJsonData contacts = 37
+12-09 01:14:54.261 29680 contacts_handler I VA_PhoneCallAttrsProxy: userContacts size:37
+12-09 01:14:55.630 29680 contacts_handler I VA_PermissionUtils: permission android.permission.READ_CONTACTS result = true
+12-09 01:14:55.633 29680 contacts_handler I VA_PhoneCallUtils: getContactNames
+12-09 01:14:55.667 29680 contacts_handler I VA_AivsSDK-[AIVS 14722-contacts_handler] EngineImpl-main_789981db1158478e848ff21aaf3a9811: updateContactData: not update
+12-09 01:14:56.919 29680 contacts_handler I VA_PackageUtils: isSupportAllOffline = false
+12-09 01:14:56.919 29680 contacts_handler I VA_OfflineDataLoader: reloadModel task begin ...false
+12-09 01:14:56.919 29680 contacts_handler I VA_OfflineDataLoader: reloadModel not forced and network is available,now return
+12-09 01:19:46.703 29680 main I VA_VAJobService: start job: 110004
+12-09 01:19:46.765 29680 main I VA_VAJobService: start job: 110000
+12-09 01:19:46.778 29680 main I VA_VAJobService: start job: 110006
+12-09 01:19:46.780 29680 IO_task_74 I VA_AivsSDK-[AIVS 14727-IO_task_74] EngineImpl-getAuthorization_6b59c8e855f44beb141c612fba5013a: requestAuthorization: start
+12-09 01:19:46.780 29680 IO_task_74 I VA_AivsSDK-[AIVS 14727-IO_task_74] OAuthProvider: getAuthHeader: forceRefresh : true isTrack : false
+12-09 01:19:46.783 29680 IO_task_74 I VA_AivsSDK-[AIVS 14727-IO_task_74] OAuthProvider: requestToken: refresh token
+12-09 01:19:46.831 29680 main I VA_VAJobService: start job: 110010
+12-09 01:19:46.831 29680 main E VA_VAJobService: onStart
+12-09 01:19:46.834 29680 IO_task_73 I VA_SimpleTask: Start: UpdateHelper 1796750386834
+12-09 01:19:46.844 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 01:19:46.856 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 01:19:46.857 29680 main I VA_VAJobService: start job: 110002
+12-09 01:19:46.859 29680 main I VA_VAJobService: start job: 110005
+12-09 01:19:46.873 29680 main I VA_VAJobService: start job: 110004
+12-09 01:19:46.874 29680 IO_task_73 I VA_XAUpdate:UpdateHelper: parseConfigFromLocal: resource_dynamic_list- reload from local file
+12-09 01:19:46.881 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 01:19:46.887 29680 IO_task_73 W VA_XAUpdate:UpdateHelper: initResources ,but response = null || response.getResources() is empty
+12-09 01:19:46.895 29680 pool-7-thread-4 I VA_PathIdTrackHelper: initPathId: 25088c0cd0934cf98c79d7fd10e19544
+12-09 01:19:46.895 29680 pool-7-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 01:19:46.895 29680 pool-7-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 01:19:46.895 29680 pool-7-thread-4 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 01:19:46.896 29680 pool-7-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 01:19:46.896 29680 pool-7-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 01:19:46.898 29680 IO_task_73 I VA_SimpleTask: Start: UpdateHelper 1796750386897
+12-09 01:19:46.919 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 01:19:46.947 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 01:19:47.098 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 01:19:47.219 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 01:19:47.222 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 01:19:47.979 29680 IO_task_74 I VA_AivsSDK-[AIVS 14727-IO_task_74] AuthProvider: getToken: refresh token success
+12-09 01:19:47.980 29680 IO_task_74 I VA_AivsSDK-[AIVS 14727-IO_task_74] ChannelManager-getAuthorization_6b59c8e855f44beb141c612fba5013a: onAuthRefreshed
+12-09 01:19:47.988 29680 IO_task_74 I VA_AivsSDK-[AIVS 14727-IO_task_74] EngineImpl-getAuthorization_6b59c8e855f44beb141c612fba5013a: requestAuthorization: end
+12-09 01:19:47.992 29680 IO_task_76 I VA_AivsSDK-[AIVS 14729-IO_task_76] OAuthProvider: getAuthHeader: forceRefresh : false isTrack : false
+12-09 01:19:47.996 29680 pool-7-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 01:19:47.996 29680 pool-7-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 01:19:47.996 29680 pool-7-thread-4 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 01:19:47.997 29680 pool-7-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 01:19:47.997 29680 pool-7-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 01:19:48.004 29680 IO_task_75 I VA_AivsSDK-[AIVS 14728-IO_task_75] OAuthProvider: getAuthHeader: forceRefresh : false isTrack : false
+12-09 01:19:48.058 29680 IO_task_76 E VA_c: java.net.UnknownHostException: Unable to resolve host "storage.xiaomixiaoai.com": No address associated with hostname
+
+12-09 01:19:48.070 29680 IO_task_76 I VA_c: upload and delete file: 1796643239869.pcm
+12-09 01:19:48.093 29680 IO_task_76 I VA_AivsSDK-[AIVS 14729-IO_task_76] OAuthProvider: getAuthHeader: forceRefresh : false isTrack : false
+12-09 01:19:48.097 29680 IO_task_76 E VA_c: java.net.UnknownHostException: Unable to resolve host "storage.xiaomixiaoai.com": No address associated with hostname
+
+12-09 01:19:48.098 29680 IO_task_76 I VA_c: upload and delete file: 1796643241877.pcm
+12-09 01:19:48.162 29680 IO_task_76 I VA_AivsSDK-[AIVS 14729-IO_task_76] OAuthProvider: getAuthHeader: forceRefresh : false isTrack : false
+12-09 01:19:48.164 29680 IO_task_76 E VA_c: java.net.UnknownHostException: Unable to resolve host "storage.xiaomixiaoai.com": No address associated with hostname
+
+12-09 01:19:48.165 29680 IO_task_76 I VA_c: upload and delete file: 1796748222024.pcm
+12-09 01:19:49.006 29680 pool-7-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 01:19:49.006 29680 pool-7-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 01:19:49.006 29680 pool-7-thread-4 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 01:19:49.006 29680 pool-7-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 01:19:49.006 29680 pool-7-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 01:19:49.017 29680 main I VA_SimpleTask: Finish: UpdateHelper 1796750386834 used time:2183
+12-09 01:19:49.019 29680 IO_task_76 I VA_XAUpdate:DownloadTask: tobeUpdateList size = 1
+12-09 01:19:49.021 29680 IO_task_76 I VA_AivsSDK-[AIVS 14729-IO_task_76] OAuthProvider: getAuthHeader: forceRefresh : false isTrack : false
+12-09 01:19:49.054 29680 main I VA_VAJobService: start job: 110006
+12-09 01:19:49.114 29680 pool-7-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 01:19:49.114 29680 pool-7-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 01:19:49.114 29680 pool-7-thread-4 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 01:19:49.114 29680 pool-7-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 01:19:49.114 29680 pool-7-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 01:19:49.122 29680 main I VA_SimpleTask: Finish: UpdateHelper 1796750386897 used time:2225
+12-09 01:19:49.515 29680 IO_task_76 I VA_XAUpdate:UpdateHelper: notifyDataReceive: downloadinfo=fileName = dialect_settings_config.json
+downloadResultSucc = false
+downloadFailReason = serverVersion <= clientVersion : serverVersion = 5 clientVersion = 5
+process = 0
+version = -1
+12-09 01:19:49.517 29680 pool-7-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 01:19:49.529 29680 pool-7-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 01:19:49.529 29680 pool-7-thread-4 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 01:19:49.529 29680 pool-7-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 01:19:49.529 29680 pool-7-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 01:19:49.533 29680 IO_task_74 I VA_XAUpdate:UpdateHelper: notifyDataReceive: downloadinfo=fileName = resource_dynamic_list
+downloadResultSucc = false
+downloadFailReason = serverVersion <= clientVersion : serverVersion = 254 clientVersion = 254
+process = 0
+version = -1
+12-09 01:19:49.537 29680 IO_task_74 E VA_FileUtils: clearCache resource_dynamic_list
+12-09 01:19:49.537 29680 pool-7-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 01:19:49.537 29680 pool-7-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 01:19:49.538 29680 pool-7-thread-4 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 01:19:49.538 29680 pool-7-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 01:19:49.538 29680 pool-7-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 01:19:49.547 29680 IO_task_76 I VA_DialectUtils: resourceName is null,Continue.
+12-09 01:19:49.547 29680 IO_task_76 I VA_SimpleTask: Start: UpdateHelper 1796750389547
+12-09 01:19:49.553 29680 IO_task_76 I VA_SimpleTask: Start: UpdateHelper 1796750389553
+12-09 01:19:49.554 29680 IO_task_76 E VA_FileUtils: clearCache dialect_settings_config.json
+12-09 01:19:49.555 29680 IO_task_74 I VA_AivsSDK-[AIVS 14727-IO_task_74] OAuthProvider: getAuthHeader: forceRefresh : false isTrack : false
+12-09 01:19:49.634 29680 pool-7-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 01:19:49.649 29680 pool-7-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 01:19:49.649 29680 pool-7-thread-4 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 01:19:49.649 29680 pool-7-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 01:19:49.649 29680 pool-7-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 01:19:49.666 29680 main I VA_SimpleTask: Finish: UpdateHelper 1796750389547 used time:118
+12-09 01:19:49.696 29680 IO_task_76 I VA_AivsSDK-[AIVS 14729-IO_task_76] OAuthProvider: getAuthHeader: forceRefresh : false isTrack : false
+12-09 01:19:49.814 29680 pool-7-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 01:19:49.814 29680 pool-7-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 01:19:49.814 29680 pool-7-thread-4 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 01:19:49.814 29680 pool-7-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 01:19:49.814 29680 pool-7-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 01:19:49.837 29680 main I VA_SimpleTask: Finish: UpdateHelper 1796750389553 used time:283
+12-09 01:19:50.162 29680 IO_task_74 I VA_XAUpdate:UpdateHelper: notifyDataReceive: downloadinfo=fileName = voice_trigger_sichuan
+downloadResultSucc = false
+downloadFailReason = serverVersion <= clientVersion : serverVersion = 1 clientVersion = 1
+process = 0
+version = -1
+12-09 01:19:50.163 29680 pool-7-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 01:19:50.164 29680 pool-7-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 01:19:50.164 29680 pool-7-thread-4 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 01:19:50.164 29680 pool-7-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 01:19:50.164 29680 pool-7-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 01:19:50.168 29680 IO_task_76 I VA_XAUpdate:UpdateHelper: notifyDataReceive: downloadinfo=fileName = voice_trigger_cantonese
+downloadResultSucc = false
+downloadFailReason = serverVersion <= clientVersion : serverVersion = 1 clientVersion = 1
+process = 0
+version = -1
+12-09 01:19:50.186 29680 pool-7-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 01:19:50.187 29680 pool-7-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 01:19:50.187 29680 pool-7-thread-4 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 01:19:50.187 29680 pool-7-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 01:19:50.187 29680 pool-7-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 01:19:50.190 29680 IO_task_76 I VA_DialectUtils: fileName =  voice_trigger_cantonese  unzip path = /storage/emulated/0/Android/data/com.miui.voiceassist/files/voiceTrigger_unzip/
+12-09 01:19:50.190 29680 IO_task_76 I VA_DialectUtils: downloadAndUnzip => download voice_trigger_cantonese success
+12-09 01:19:50.191 29680 IO_task_76 E VA_FileUtils: clearCache voice_trigger_cantonese
+12-09 01:19:50.204 29680 IO_task_74 I VA_DialectUtils: fileName =  voice_trigger_sichuan  unzip path = /storage/emulated/0/Android/data/com.miui.voiceassist/files/voiceTrigger_unzip/
+12-09 01:19:50.219 29680 IO_task_74 I VA_DialectUtils: downloadAndUnzip => download voice_trigger_sichuan success
+12-09 01:19:50.219 29680 IO_task_74 E VA_FileUtils: clearCache voice_trigger_sichuan
+12-09 01:29:38.855 29680 Single_task_1 I VA_MemorySyncHelper: doSyncIfNeed , needSyncMemory = false , needSyncFavorite = false, needSyncPrivate = 1
+12-09 01:29:40.513 29680 Single_task_1 I VA_MemoryDbAccess: getTotalCount = 0
+12-09 01:29:40.513 29680 Single_task_1 I VA_MemorySyncHelper: needDeleteAll = true, hasSyncClear = true
+12-09 01:29:40.514 29680 Single_task_1 I VA_MemorySyncHelper: NO Need SyncMemory
+12-09 01:35:01.051 29680 Single_task_1 I VA_MemorySyncHelper: doSyncIfNeed , needSyncMemory = false , needSyncFavorite = false, needSyncPrivate = 1

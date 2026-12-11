@@ -1,0 +1,12 @@
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: 4c1282393df748f7b08658835a65e9cc
+
+12-09 07:49:51.631 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 07:49:51.643 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 07:49:52.461 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 07:49:52.473 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 08:12:26.847 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!

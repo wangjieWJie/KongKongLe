@@ -1,0 +1,223 @@
+2026-12-08 00:00:02,040 - [INFO::com.android.calendar] - Cal:D:CalendarJobReceiver: onReceive(): intent:Intent { act=com.miui.action.MIDNIGHT flg=0x10 pkg=com.android.calendar cmp=com.android.calendar/com.miui.calendar.job.CalendarJobReceiver }
+2026-12-08 00:00:02,043 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-08 00:00:02,043 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:1/com.android.calendar/com.miui.calendar.job.RemoteJobService)
+2026-12-08 00:00:02,044 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): job exist, return
+2026-12-08 00:00:02,045 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-08 00:00:02,045 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): job exist, return
+2026-12-08 00:00:02,046 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-08 00:00:02,046 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:1/com.android.calendar/com.miui.calendar.job.RemoteJobService)
+2026-12-08 00:00:02,046 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:4/com.android.calendar/com.miui.calendar.job.StatJobService)
+2026-12-08 00:00:02,046 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): job exist, return
+2026-12-08 00:00:02,047 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-08 00:00:02,047 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:1/com.android.calendar/com.miui.calendar.job.RemoteJobService)
+2026-12-08 00:00:02,047 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:4/com.android.calendar/com.miui.calendar.job.StatJobService)
+2026-12-08 00:00:02,047 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:15/com.android.calendar/com.miui.calendar.job.WidgetImageJobService)
+2026-12-08 00:00:02,047 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:13/com.android.calendar/com.miui.calendar.job.DaysOffJobService)
+2026-12-08 00:00:02,047 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:14/com.android.calendar/com.miui.calendar.job.StatDailyJobService)
+2026-12-08 00:00:02,048 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): job exist, return
+2026-12-08 00:00:02,049 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-08 00:00:02,049 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:1/com.android.calendar/com.miui.calendar.job.RemoteJobService)
+2026-12-08 00:00:02,049 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:4/com.android.calendar/com.miui.calendar.job.StatJobService)
+2026-12-08 00:00:02,049 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:15/com.android.calendar/com.miui.calendar.job.WidgetImageJobService)
+2026-12-08 00:00:02,049 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:13/com.android.calendar/com.miui.calendar.job.DaysOffJobService)
+2026-12-08 00:00:02,049 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): job exist, return
+2026-12-08 00:00:02,049 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): DO NOT need DataMigrationAnniversaryJobService, return.
+2026-12-08 00:00:02,050 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-08 00:00:02,051 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:1/com.android.calendar/com.miui.calendar.job.RemoteJobService)
+2026-12-08 00:00:02,051 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:4/com.android.calendar/com.miui.calendar.job.StatJobService)
+2026-12-08 00:00:02,051 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:15/com.android.calendar/com.miui.calendar.job.WidgetImageJobService)
+2026-12-08 00:00:02,051 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): job exist, return
+2026-12-08 00:00:02,068 - [INFO::com.android.calendar] - Cal:D:MidnightReceiver: setMidnightAlarm: 1796745600000
+2026-12-08 00:00:02,184 - [INFO::com.android.calendar] - Cal:D:CalendarApplicationDelegate: DelayedInitializer: versionCode:16002100, sourceDir:/data/app/~~ovnnR-ICCYG1Dv2lhgyXsA==/com.android.calendar-dQOKTpDTU9mKTbhV-gjc-g==/base.apk, lastUpdateTime:1746371047925, providerversioncode:13000102
+2026-12-08 01:50:38,540 - [INFO::com.android.calendar] - Cal:D:MidnightReceiver: setMidnightAlarm: 1796745600000
+2026-12-08 01:50:38,541 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-08 01:50:38,541 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:1/com.android.calendar/com.miui.calendar.job.RemoteJobService)
+2026-12-08 01:50:38,541 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): job exist, return
+2026-12-08 01:50:38,542 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-08 01:50:38,542 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): job exist, return
+2026-12-08 01:50:38,542 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-08 01:50:38,542 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:1/com.android.calendar/com.miui.calendar.job.RemoteJobService)
+2026-12-08 01:50:38,542 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:4/com.android.calendar/com.miui.calendar.job.StatJobService)
+2026-12-08 01:50:38,542 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): job exist, return
+2026-12-08 01:50:38,542 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-08 01:50:38,542 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:1/com.android.calendar/com.miui.calendar.job.RemoteJobService)
+2026-12-08 01:50:38,542 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:4/com.android.calendar/com.miui.calendar.job.StatJobService)
+2026-12-08 01:50:38,542 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:15/com.android.calendar/com.miui.calendar.job.WidgetImageJobService)
+2026-12-08 01:50:38,542 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:13/com.android.calendar/com.miui.calendar.job.DaysOffJobService)
+2026-12-08 01:50:38,542 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:14/com.android.calendar/com.miui.calendar.job.StatDailyJobService)
+2026-12-08 01:50:38,542 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): job exist, return
+2026-12-08 01:50:38,542 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-08 01:50:38,543 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:1/com.android.calendar/com.miui.calendar.job.RemoteJobService)
+2026-12-08 01:50:38,543 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:4/com.android.calendar/com.miui.calendar.job.StatJobService)
+2026-12-08 01:50:38,543 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:15/com.android.calendar/com.miui.calendar.job.WidgetImageJobService)
+2026-12-08 01:50:38,543 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:13/com.android.calendar/com.miui.calendar.job.DaysOffJobService)
+2026-12-08 01:50:38,543 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): job exist, return
+2026-12-08 01:50:38,543 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): DO NOT need DataMigrationAnniversaryJobService, return.
+2026-12-08 01:50:38,556 - [INFO::com.android.calendar] - Cal:D:HolidaySyncHelper: start(): region:CN, locale:zh_CN
+2026-12-08 01:50:38,585 - [INFO::com.android.calendar] - Cal:D:Utils: setGoogleAccountsSyncable(): NOT syncable before, set it syncable
+2026-12-08 01:50:38,586 - [INFO::com.android.calendar] - Cal:D:Utils: setGoogleAccountsSyncable(): NOT syncable before, set it syncable
+2026-12-08 01:50:38,601 - [INFO::com.android.calendar] - Cal:D:HolidayConfig: reminder time : 大雪, startTime=28800, endTime=39600
+2026-12-08 01:50:38,601 - [INFO::com.android.calendar] - Cal:D:HolidayConfig: reminder time : 冬至, startTime=28800, endTime=39600
+2026-12-08 01:50:38,615 - [INFO::com.android.calendar] - Cal:D:FestivalSyncHelper: start(): region:CN, locale:zh_CN
+2026-12-08 01:50:38,845 - [INFO::com.android.calendar] - Cal:D:HolidayConfig: reminder time : 冬至, startTime=28800, endTime=39600
+2026-12-08 01:50:38,845 - [INFO::com.android.calendar] - Cal:D:CalendarAlarmUtils: rescheduleAlarm()
+2026-12-08 01:50:38,847 - [INFO::com.android.calendar] - Cal:D:HolidayAlarm: getNextNotifyMillis() nextNotifyTime=2026-12-22 10:26:06, name=冬至
+2026-12-08 01:50:38,847 - [INFO::com.android.calendar] - Cal:D:LimitAlarm: getNextNotifyMillis(): reminder setting OFF
+2026-12-08 01:50:38,852 - [INFO::com.android.calendar] - Cal:D:CalendarAlarmUtils: rescheduleAlarm(): reminder:2026-12-22 10:26:06
+2026-12-08 01:50:38,865 - [INFO::com.android.calendar] - Cal:D:ThemeImageSyncHelper: [{"categoryId":1,"day":20261208,"id":4127,"imageUrl":{"widget":"https://cdn.calendar.xiaomi.com/calendar-desk/CN20261208_WIDGET_1_1795160398.jpg"},"locale":"CN"},{"categoryId":1,"day":20261209,"id":4128,"imageUrl":{"widget":"https://cdn.calendar.xiaomi.com/calendar-desk/CN20261209_WIDGET_1_1795160414.jpg"},"locale":"CN"},{"categoryId":1,"day":20261210,"id":4129,"imageUrl":{"widget":"https://cdn.calendar.xiaomi.com/calendar-desk/CN20261210_WIDGET_1_1795160430.jpg"},"locale":"CN"}]
+2026-12-08 01:50:56,366 - [INFO::com.android.calendar] - Cal:D:AlertReceiver: onReceive(): intent:Intent { act=android.intent.action.PROVIDER_CHANGED dat=content://com.android.calendar/... flg=0x21000010 cmp=com.android.calendar/.alerts.AlertReceiver }
+2026-12-08 01:50:56,367 - [INFO::com.android.calendar] - Cal:D:AlertReceiver: onReceive(): dat:content://com.android.calendar
+2026-12-08 01:50:56,369 - [INFO::com.android.calendar] - Cal:D:AlertTask: generateAlerts()
+2026-12-08 01:50:56,369 - [INFO::com.android.calendar] - Cal:D:BaseAgendaAlertFactory: getAlerts currentTIme: 1796665861369
+2026-12-08 01:50:56,393 - [INFO::com.android.calendar] - Cal:D:BaseAgendaAlertFactory: getAlerts result size: 0
+2026-12-08 01:50:56,393 - [INFO::com.android.calendar] - Cal:D:BaseAgendaAlertFactory: getAlerts currentTIme: 1796665861393
+2026-12-08 01:50:56,401 - [INFO::com.android.calendar] - Cal:D:BaseAgendaAlertFactory: getAlerts result size: 0
+2026-12-08 01:50:56,401 - [INFO::com.android.calendar] - Cal:D:AlertTask: generateAlerts() agendaAlertList: 0 birthdayAlertList: 0
+2026-12-08 01:52:46,092 - [INFO::com.android.calendar] - Cal:D:AlertReceiver: onReceive(): intent:Intent { act=android.intent.action.PROVIDER_CHANGED dat=content://com.android.calendar/... flg=0x21000010 cmp=com.android.calendar/.alerts.AlertReceiver }
+2026-12-08 01:52:46,092 - [INFO::com.android.calendar] - Cal:D:AlertReceiver: onReceive(): dat:content://com.android.calendar
+2026-12-08 01:52:46,093 - [INFO::com.android.calendar] - Cal:D:AlertTask: generateAlerts()
+2026-12-08 01:52:46,094 - [INFO::com.android.calendar] - Cal:D:BaseAgendaAlertFactory: getAlerts currentTIme: 1796665971094
+2026-12-08 01:52:46,120 - [INFO::com.android.calendar] - Cal:D:BaseAgendaAlertFactory: getAlerts result size: 0
+2026-12-08 01:52:46,120 - [INFO::com.android.calendar] - Cal:D:BaseAgendaAlertFactory: getAlerts currentTIme: 1796665971120
+2026-12-08 01:52:46,130 - [INFO::com.android.calendar] - Cal:D:BaseAgendaAlertFactory: getAlerts result size: 0
+2026-12-08 01:52:46,130 - [INFO::com.android.calendar] - Cal:D:AlertTask: generateAlerts() agendaAlertList: 0 birthdayAlertList: 0
+2026-12-08 13:54:17,208 - [INFO::com.android.calendar] - Cal:D:StatDailyJobService: onStartJob(): isOverrideDeadlineExpired:true
+2026-12-08 13:54:17,227 - [INFO::com.android.calendar] - Cal:D:StatDailyJobService: startJobTask(): start job after 25 hour(s)(-1 for the first time)
+2026-12-08 13:54:17,235 - [INFO::com.android.calendar] - Cal:D:StatDailyJobService: finishJob()
+2026-12-08 13:54:17,241 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): jobInfo:(job:14/com.android.calendar/com.miui.calendar.job.StatDailyJobService)
+2026-12-08 13:54:17,243 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): getBackoffPolicy:1, getMinLatencyMillis:89988642, isPeriodic:false, getIntervalMillis:0, getMaxExecutionDelayMillis:89988642, isRequireDeviceIdle:false, setRequiresCharging:true
+2026-12-08 13:54:17,246 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): result:1
+2026-12-08 13:54:17,257 - [INFO::com.android.calendar] - Cal:D:StatDailyJobService: onStopJob()
+2026-12-08 13:54:17,259 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): jobInfo:(job:14/com.android.calendar/com.miui.calendar.job.StatDailyJobService)
+2026-12-08 13:54:17,259 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): getBackoffPolicy:1, getMinLatencyMillis:92244262, isPeriodic:false, getIntervalMillis:0, getMaxExecutionDelayMillis:92244262, isRequireDeviceIdle:false, setRequiresCharging:true
+2026-12-08 13:54:17,262 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): result:1
+2026-12-08 13:54:17,372 - [INFO::com.android.calendar] - Cal:D:CalendarApplicationDelegate: DelayedInitializer: versionCode:16002100, sourceDir:/data/app/~~ovnnR-ICCYG1Dv2lhgyXsA==/com.android.calendar-dQOKTpDTU9mKTbhV-gjc-g==/base.apk, lastUpdateTime:1746371047925, providerversioncode:13000102
+2026-12-08 16:50:10,163 - [INFO::com.android.calendar] - Cal:D:LimitJobService: onStartJob(): isOverrideDeadlineExpired:true
+2026-12-08 16:50:10,167 - [INFO::com.android.calendar] - Cal:D:LimitJobService: startJobTask(): start job after 76 hour(s)(-1 for the first time)
+2026-12-08 16:50:10,169 - [INFO::com.android.calendar] - Cal:D:LimitJobService: finishJob()
+2026-12-08 16:50:10,173 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): jobInfo:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-08 16:50:10,173 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): getBackoffPolicy:1, getMinLatencyMillis:190332787, isPeriodic:false, getIntervalMillis:0, getMaxExecutionDelayMillis:276732787, isRequireDeviceIdle:false, setRequiresCharging:true
+2026-12-08 16:50:10,177 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): result:1
+2026-12-08 16:50:10,178 - [INFO::com.android.calendar] - Cal:D:WidgetImageJobService: onStartJob(): isOverrideDeadlineExpired:true
+2026-12-08 16:50:10,178 - [INFO::com.android.calendar] - Cal:D:WidgetImageJobService: startJobTask(): start job after 76 hour(s)(-1 for the first time)
+2026-12-08 16:50:10,203 - [INFO::com.android.calendar] - Cal:D:RemoteJobService: onStartJob(): isOverrideDeadlineExpired:true
+2026-12-08 16:50:10,203 - [INFO::com.android.calendar] - Cal:D:RemoteJobService: startJobTask(): start job after 76 hour(s)(-1 for the first time)
+2026-12-08 16:50:10,205 - [INFO::com.android.calendar] - Cal:D:HolidaySyncHelper: start(): region:CN, locale:zh_CN
+2026-12-08 16:50:10,254 - [INFO::com.android.calendar] - Cal:D:RemoteJobService: queryThirdPartyJob()
+2026-12-08 16:50:10,258 - [INFO::com.android.calendar] - Cal:D:RemoteJobService: start query white list
+2026-12-08 16:50:10,265 - [INFO::com.android.calendar] - Cal:D:LimitJobService: onStopJob()
+2026-12-08 16:50:10,266 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): jobInfo:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-08 16:50:10,266 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): getBackoffPolicy:1, getMinLatencyMillis:190332787, isPeriodic:false, getIntervalMillis:0, getMaxExecutionDelayMillis:276732787, isRequireDeviceIdle:false, setRequiresCharging:true
+2026-12-08 16:50:10,269 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): result:1
+2026-12-08 16:50:10,281 - [INFO::com.android.calendar] - Cal:D:FestivalSyncHelper: start(): region:CN, locale:zh_CN
+2026-12-08 16:50:10,613 - [INFO::com.android.calendar] - Cal:D:RemoteJobService: ThirdPartyResponseListener(): data:{"whiteList":[{"packageName":"com.miui.calendardebug","allowInsert":true,"allowInsertDirectly":true,"SHA1":"5C:AE:76:45:22:A3:F8:D9:C8:15:B0:0C:CF:A7:D2:AA:A3:48:A3:2D","repeatLimit":5},{"packageName":"com.android.browser","allowInsert":true,"allowInsertDirectly":true,"SHA1":"7B:6D:C7:07:9C:34:73:9C:E8:11:59:71:9F:B5:EB:61:D2:A0:32:25","repeatLimit":5},{"packageName":"com.xiaomi.gamecenter","allowInsert":true,"allowInsertDirectly":true,"SHA1":"7B:6D:C7:07:9C:34:73:9C:E8:11:59:71:9F:B5:EB:61:D2:A0:32:25","repeatLimit":5},{"packageName":"com.xiaomi.market","allowInsert":true,"allowInsertDirectly":true,"SHA1":"7B:6D:C7:07:9C:34:73:9C:E8:11:59:71:9F:B5:EB:61:D2:A0:32:25","repeatLimit":5},{"packageName":"com.miui.video","allowInsert":true,"allowInsertDirectly":true,"SHA1":"7B:6D:C7:07:9C:34:73:9C:E8:11:59:71:9F:B5:EB:61:D2:A0:32:25","repeatLimit":5},{"packageName":"com.miui.fm","allowInsert":true,"allowInsertDirectly":true,"SHA1":"7B:6D:C7:07:9C:34:73:9C:E8:11:59:71:9F:B5:EB:61:D2:A0:32:25","repeatLimit":5}]}
+2026-12-08 16:50:10,620 - [INFO::com.android.calendar] - Cal:D:RemoteJobService: finishJob()
+2026-12-08 16:50:10,621 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): jobInfo:(job:1/com.android.calendar/com.miui.calendar.job.RemoteJobService)
+2026-12-08 16:50:10,622 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): getBackoffPolicy:1, getMinLatencyMillis:190332787, isPeriodic:false, getIntervalMillis:0, getMaxExecutionDelayMillis:276732787, isRequireDeviceIdle:false, setRequiresCharging:true
+2026-12-08 16:50:10,626 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): result:1
+2026-12-08 16:50:10,640 - [INFO::com.android.calendar] - Cal:D:RemoteJobService: onStopJob()
+2026-12-08 16:50:10,641 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): jobInfo:(job:1/com.android.calendar/com.miui.calendar.job.RemoteJobService)
+2026-12-08 16:50:10,641 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): getBackoffPolicy:1, getMinLatencyMillis:190332787, isPeriodic:false, getIntervalMillis:0, getMaxExecutionDelayMillis:276732787, isRequireDeviceIdle:false, setRequiresCharging:true
+2026-12-08 16:50:10,645 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): result:1
+2026-12-08 16:50:10,651 - [INFO::com.android.calendar] - Cal:D:ThemeImageSyncHelper: [{"categoryId":1,"day":20261208,"id":4127,"imageUrl":{"widget":"https://cdn.calendar.xiaomi.com/calendar-desk/CN20261208_WIDGET_1_1795160398.jpg"},"locale":"CN"},{"categoryId":1,"day":20261209,"id":4128,"imageUrl":{"widget":"https://cdn.calendar.xiaomi.com/calendar-desk/CN20261209_WIDGET_1_1795160414.jpg"},"locale":"CN"},{"categoryId":1,"day":20261210,"id":4129,"imageUrl":{"widget":"https://cdn.calendar.xiaomi.com/calendar-desk/CN20261210_WIDGET_1_1795160430.jpg"},"locale":"CN"}]
+2026-12-08 16:50:10,654 - [INFO::com.android.calendar] - Cal:D:HolidayConfig: reminder time : 冬至, startTime=28800, endTime=39600
+2026-12-08 16:50:10,656 - [INFO::com.android.calendar] - Cal:D:WidgetImageJobService: finishJob()
+2026-12-08 16:50:10,656 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): jobInfo:(job:15/com.android.calendar/com.miui.calendar.job.WidgetImageJobService)
+2026-12-08 16:50:10,657 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): getBackoffPolicy:1, getMinLatencyMillis:190332787, isPeriodic:false, getIntervalMillis:0, getMaxExecutionDelayMillis:276732787, isRequireDeviceIdle:false, setRequiresCharging:true
+2026-12-08 16:50:10,657 - [INFO::com.android.calendar] - Cal:D:HolidayConfig: reminder time : 冬至, startTime=28800, endTime=39600
+2026-12-08 16:50:10,658 - [INFO::com.android.calendar] - Cal:D:CalendarAlarmUtils: rescheduleAlarm()
+2026-12-08 16:50:10,659 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): result:1
+2026-12-08 16:50:10,661 - [INFO::com.android.calendar] - Cal:D:HolidayAlarm: getNextNotifyMillis() nextNotifyTime=2026-12-22 10:26:06, name=冬至
+2026-12-08 16:50:10,661 - [INFO::com.android.calendar] - Cal:D:LimitAlarm: getNextNotifyMillis(): reminder setting OFF
+2026-12-08 16:50:10,668 - [INFO::com.android.calendar] - Cal:D:WidgetImageJobService: onStopJob()
+2026-12-08 16:50:10,669 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): jobInfo:(job:15/com.android.calendar/com.miui.calendar.job.WidgetImageJobService)
+2026-12-08 16:50:10,669 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): getBackoffPolicy:1, getMinLatencyMillis:190332787, isPeriodic:false, getIntervalMillis:0, getMaxExecutionDelayMillis:276732787, isRequireDeviceIdle:false, setRequiresCharging:true
+2026-12-08 16:50:10,673 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): result:1
+2026-12-08 16:50:10,676 - [INFO::com.android.calendar] - Cal:D:CalendarAlarmUtils: rescheduleAlarm(): reminder:2026-12-22 10:26:06
+2026-12-09 00:00:00,747 - [INFO::com.android.calendar] - Cal:D:CalendarJobReceiver: onReceive(): intent:Intent { act=com.miui.action.MIDNIGHT flg=0x10 pkg=com.android.calendar cmp=com.android.calendar/com.miui.calendar.job.CalendarJobReceiver }
+2026-12-09 00:00:00,750 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-09 00:00:00,751 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:4/com.android.calendar/com.miui.calendar.job.StatJobService)
+2026-12-09 00:00:00,751 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:13/com.android.calendar/com.miui.calendar.job.DaysOffJobService)
+2026-12-09 00:00:00,751 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:1/com.android.calendar/com.miui.calendar.job.RemoteJobService)
+2026-12-09 00:00:00,751 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): job exist, return
+2026-12-09 00:00:00,752 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-09 00:00:00,752 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): job exist, return
+2026-12-09 00:00:00,755 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-09 00:00:00,755 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:4/com.android.calendar/com.miui.calendar.job.StatJobService)
+2026-12-09 00:00:00,755 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): job exist, return
+2026-12-09 00:00:00,756 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-09 00:00:00,756 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:4/com.android.calendar/com.miui.calendar.job.StatJobService)
+2026-12-09 00:00:00,756 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:13/com.android.calendar/com.miui.calendar.job.DaysOffJobService)
+2026-12-09 00:00:00,756 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:1/com.android.calendar/com.miui.calendar.job.RemoteJobService)
+2026-12-09 00:00:00,757 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:15/com.android.calendar/com.miui.calendar.job.WidgetImageJobService)
+2026-12-09 00:00:00,757 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:14/com.android.calendar/com.miui.calendar.job.StatDailyJobService)
+2026-12-09 00:00:00,757 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): job exist, return
+2026-12-09 00:00:00,757 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-09 00:00:00,758 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:4/com.android.calendar/com.miui.calendar.job.StatJobService)
+2026-12-09 00:00:00,758 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:13/com.android.calendar/com.miui.calendar.job.DaysOffJobService)
+2026-12-09 00:00:00,758 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): job exist, return
+2026-12-09 00:00:00,758 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): DO NOT need DataMigrationAnniversaryJobService, return.
+2026-12-09 00:00:00,758 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-09 00:00:00,759 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:4/com.android.calendar/com.miui.calendar.job.StatJobService)
+2026-12-09 00:00:00,759 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:13/com.android.calendar/com.miui.calendar.job.DaysOffJobService)
+2026-12-09 00:00:00,759 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:1/com.android.calendar/com.miui.calendar.job.RemoteJobService)
+2026-12-09 00:00:00,759 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:15/com.android.calendar/com.miui.calendar.job.WidgetImageJobService)
+2026-12-09 00:00:00,759 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): job exist, return
+2026-12-09 00:00:00,771 - [INFO::com.android.calendar] - Cal:D:MidnightReceiver: setMidnightAlarm: 1796832000000
+2026-12-09 00:00:00,877 - [INFO::com.android.calendar] - Cal:D:CalendarApplicationDelegate: DelayedInitializer: versionCode:16002100, sourceDir:/data/app/~~ovnnR-ICCYG1Dv2lhgyXsA==/com.android.calendar-dQOKTpDTU9mKTbhV-gjc-g==/base.apk, lastUpdateTime:1746371047925, providerversioncode:13000102
+2026-12-09 15:31:47,124 - [INFO::com.android.calendar] - Cal:D:StatDailyJobService: onStartJob(): isOverrideDeadlineExpired:true
+2026-12-09 15:31:47,131 - [INFO::com.android.calendar] - Cal:D:StatDailyJobService: startJobTask(): start job after 25 hour(s)(-1 for the first time)
+2026-12-09 15:31:47,137 - [INFO::com.android.calendar] - Cal:D:StatDailyJobService: finishJob()
+2026-12-09 15:31:47,145 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): jobInfo:(job:14/com.android.calendar/com.miui.calendar.job.StatDailyJobService)
+2026-12-09 15:31:47,145 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): getBackoffPolicy:1, getMinLatencyMillis:89988642, isPeriodic:false, getIntervalMillis:0, getMaxExecutionDelayMillis:89988642, isRequireDeviceIdle:false, setRequiresCharging:true
+2026-12-09 15:31:47,157 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): result:1
+2026-12-09 15:31:47,168 - [INFO::com.android.calendar] - Cal:D:StatDailyJobService: onStopJob()
+2026-12-09 15:31:47,169 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): jobInfo:(job:14/com.android.calendar/com.miui.calendar.job.StatDailyJobService)
+2026-12-09 15:31:47,169 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): getBackoffPolicy:1, getMinLatencyMillis:92244262, isPeriodic:false, getIntervalMillis:0, getMaxExecutionDelayMillis:92244262, isRequireDeviceIdle:false, setRequiresCharging:true
+2026-12-09 15:31:47,176 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): result:1
+2026-12-09 15:31:47,278 - [INFO::com.android.calendar] - Cal:D:CalendarApplicationDelegate: DelayedInitializer: versionCode:16002100, sourceDir:/data/app/~~ovnnR-ICCYG1Dv2lhgyXsA==/com.android.calendar-dQOKTpDTU9mKTbhV-gjc-g==/base.apk, lastUpdateTime:1746371047925, providerversioncode:13000102
+2026-12-09 19:02:50,345 - [INFO::com.android.calendar] - Cal:D:CalendarApplicationDelegate: DelayedInitializer: versionCode:16002100, sourceDir:/data/app/~~ovnnR-ICCYG1Dv2lhgyXsA==/com.android.calendar-dQOKTpDTU9mKTbhV-gjc-g==/base.apk, lastUpdateTime:1746371047925, providerversioncode:13000102
+2026-12-09 23:58:56,388 - [INFO::com.android.calendar] - Cal:D:CalendarApplicationDelegate: DelayedInitializer: versionCode:16002100, sourceDir:/data/app/~~ovnnR-ICCYG1Dv2lhgyXsA==/com.android.calendar-dQOKTpDTU9mKTbhV-gjc-g==/base.apk, lastUpdateTime:1746371047925, providerversioncode:13000102
+2026-12-10 00:00:00,200 - [INFO::com.android.calendar] - Cal:D:CalendarJobReceiver: onReceive(): intent:Intent { act=com.miui.action.MIDNIGHT flg=0x10 pkg=com.android.calendar cmp=com.android.calendar/com.miui.calendar.job.CalendarJobReceiver }
+2026-12-10 00:00:00,210 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-10 00:00:00,210 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:4/com.android.calendar/com.miui.calendar.job.StatJobService)
+2026-12-10 00:00:00,210 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:13/com.android.calendar/com.miui.calendar.job.DaysOffJobService)
+2026-12-10 00:00:00,210 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:1/com.android.calendar/com.miui.calendar.job.RemoteJobService)
+2026-12-10 00:00:00,210 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): job exist, return
+2026-12-10 00:00:00,211 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-10 00:00:00,211 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): job exist, return
+2026-12-10 00:00:00,212 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-10 00:00:00,213 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:4/com.android.calendar/com.miui.calendar.job.StatJobService)
+2026-12-10 00:00:00,213 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): job exist, return
+2026-12-10 00:00:00,214 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-10 00:00:00,214 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:4/com.android.calendar/com.miui.calendar.job.StatJobService)
+2026-12-10 00:00:00,214 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:13/com.android.calendar/com.miui.calendar.job.DaysOffJobService)
+2026-12-10 00:00:00,214 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:1/com.android.calendar/com.miui.calendar.job.RemoteJobService)
+2026-12-10 00:00:00,214 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:14/com.android.calendar/com.miui.calendar.job.StatDailyJobService)
+2026-12-10 00:00:00,214 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): job exist, return
+2026-12-10 00:00:00,215 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-10 00:00:00,215 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:4/com.android.calendar/com.miui.calendar.job.StatJobService)
+2026-12-10 00:00:00,215 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:13/com.android.calendar/com.miui.calendar.job.DaysOffJobService)
+2026-12-10 00:00:00,215 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): job exist, return
+2026-12-10 00:00:00,215 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): DO NOT need DataMigrationAnniversaryJobService, return.
+2026-12-10 00:00:00,216 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:2/com.android.calendar/com.miui.calendar.job.LimitJobService)
+2026-12-10 00:00:00,216 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:4/com.android.calendar/com.miui.calendar.job.StatJobService)
+2026-12-10 00:00:00,216 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:13/com.android.calendar/com.miui.calendar.job.DaysOffJobService)
+2026-12-10 00:00:00,217 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:1/com.android.calendar/com.miui.calendar.job.RemoteJobService)
+2026-12-10 00:00:00,218 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:14/com.android.calendar/com.miui.calendar.job.StatDailyJobService)
+2026-12-10 00:00:00,218 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): info:(job:15/com.android.calendar/com.miui.calendar.job.WidgetImageJobService)
+2026-12-10 00:00:00,218 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): job exist, return
+2026-12-10 00:00:00,256 - [INFO::com.android.calendar] - Cal:D:MidnightReceiver: setMidnightAlarm: 1796918400000
+2026-12-10 17:09:49,709 - [INFO::com.android.calendar] - Cal:D:StatDailyJobService: onStartJob(): isOverrideDeadlineExpired:true
+2026-12-10 17:09:49,719 - [INFO::com.android.calendar] - Cal:D:StatDailyJobService: startJobTask(): start job after 25 hour(s)(-1 for the first time)
+2026-12-10 17:09:49,727 - [INFO::com.android.calendar] - Cal:D:StatDailyJobService: finishJob()
+2026-12-10 17:09:49,732 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): jobInfo:(job:14/com.android.calendar/com.miui.calendar.job.StatDailyJobService)
+2026-12-10 17:09:49,733 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): getBackoffPolicy:1, getMinLatencyMillis:89988642, isPeriodic:false, getIntervalMillis:0, getMaxExecutionDelayMillis:89988642, isRequireDeviceIdle:false, setRequiresCharging:true
+2026-12-10 17:09:49,745 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): result:1
+2026-12-10 17:09:49,757 - [INFO::com.android.calendar] - Cal:D:StatDailyJobService: onStopJob()
+2026-12-10 17:09:49,758 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): jobInfo:(job:14/com.android.calendar/com.miui.calendar.job.StatDailyJobService)
+2026-12-10 17:09:49,759 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): getBackoffPolicy:1, getMinLatencyMillis:92244262, isPeriodic:false, getIntervalMillis:0, getMaxExecutionDelayMillis:92244262, isRequireDeviceIdle:false, setRequiresCharging:true
+2026-12-10 17:09:49,765 - [INFO::com.android.calendar] - Cal:D:JobUtils: setSchedule(): result:1
+2026-12-10 17:09:49,879 - [INFO::com.android.calendar] - Cal:D:CalendarApplicationDelegate: DelayedInitializer: versionCode:16002100, sourceDir:/data/app/~~ovnnR-ICCYG1Dv2lhgyXsA==/com.android.calendar-dQOKTpDTU9mKTbhV-gjc-g==/base.apk, lastUpdateTime:1746371047925, providerversioncode:13000102
+2026-12-10 21:29:15,285 - [INFO::com.android.calendar] - Cal:D:CalendarApplicationDelegate: DelayedInitializer: versionCode:16002100, sourceDir:/data/app/~~ovnnR-ICCYG1Dv2lhgyXsA==/com.android.calendar-dQOKTpDTU9mKTbhV-gjc-g==/base.apk, lastUpdateTime:1746371047925, providerversioncode:13000102
+2026-12-10 22:37:48,417 - [INFO::com.android.calendar] - Cal:D:CalendarApplicationDelegate: DelayedInitializer: versionCode:16002100, sourceDir:/data/app/~~ovnnR-ICCYG1Dv2lhgyXsA==/com.android.calendar-dQOKTpDTU9mKTbhV-gjc-g==/base.apk, lastUpdateTime:1746371047925, providerversioncode:13000102

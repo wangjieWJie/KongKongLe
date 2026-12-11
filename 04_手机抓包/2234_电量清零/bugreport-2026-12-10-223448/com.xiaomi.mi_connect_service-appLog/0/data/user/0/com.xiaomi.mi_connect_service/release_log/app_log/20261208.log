@@ -1,0 +1,734 @@
+BasicInfo: {VersionName=4.1.276.10, InstanceId=ZjhiOGFhYWEtZmY1NS00MDRjLTkyZDgtYWEzM2MwYWUzMWNl
+}
+12-08 00:58:58.793 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 00:58:58.799 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 00:58:58.799 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 00:58:58.799 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 00:58:58.799 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 00:58:58.799 10216 11350 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 00:58:58.799 10216 11350 I IDM-MiConnectService: isScreenOn: true
+12-08 00:59:03.012 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 00:59:03.012 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 00:59:03.012 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 00:59:03.014 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 00:59:03.827 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 00:59:03.827 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 00:59:03.827 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 00:59:03.827 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 00:59:03.827 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 00:59:03.827 10216 11350 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 00:59:03.827 10216 11350 I IDM-MiConnectService: isScreenOn: true
+12-08 00:59:05.599 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 00:59:05.601 10216 10216 I IDM-MiConnectService: onStartCommand START_NOT_STICKY
+12-08 00:59:05.603 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 00:59:05.603 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 00:59:05.604 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 00:59:05.604 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession 037662df-ff59-444b-b190-1b0663b45154
+12-08 00:59:05.605 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 00:59:05.605 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 00:59:05.606 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 00:59:05.606 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 00:59:05.606 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 00:59:05.659 10216 10216 I IDM-MiConnectService: onStartCommand START_NOT_STICKY
+12-08 00:59:05.666 10216 12153 I IDM-MiConnectService: setCallBack appmgr appid: 2,roleType: 2
+12-08 00:59:05.669 10216 12153 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 2
+12-08 00:59:05.669 10216 12153 I IDM-WifiGovernor: Common: isAvailable enter
+12-08 00:59:05.669 10216 12153 I IDM-WifiGovernor: Common: isAvailable exit: true
+12-08 00:59:05.686 10216 12153 I IDM-App: setSuppSetting
+12-08 00:59:05.687 10216 12153 I IDM-LocalAppClient: resetServerUpdateState
+12-08 00:59:05.687 10216 12153 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 00:59:05.687 10216 12153 I IDM-DiscoveryManager: update 2
+12-08 00:59:05.690 10216 12153 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 00:59:05.690 10216 12153 I IDM-MiConnectService: isScreenOn: true
+12-08 00:59:05.878 10216 10578 E IDM-IDMConfigCache: updatePkgCache appServicesConfigs == 0
+12-08 00:59:05.921 10216 10578 E IDM-IDMConfigCache: updatePkgCache appServicesConfigs == 0
+12-08 00:59:06.083 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 00:59:06.083 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 00:59:06.083 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 00:59:06.084 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 00:59:06.084 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 00:59:06.086 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 00:59:06.086 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession a0fd8823-697c-4ae1-88b6-1d4c84f1f3c8
+12-08 00:59:06.086 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 00:59:06.086 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 00:59:06.087 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 00:59:06.087 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 00:59:06.087 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 00:59:35.693 10216 24213 I IDM-Performance: discovery:{appid=2, duration=-1, disct=DEFAULT, pver=v1}
+12-08 00:59:36.087 10216 24213 I IDM-Performance: discovery:{appid=5, duration=-1, disct=DEFAULT, pver=v1}
+12-08 01:00:09.832 10216 12153 I IDM-MiConnectService: stopDiscoveryInner appId = 2
+12-08 01:00:09.833 10216 12153 I IDM-DiscoveryManager: update 2
+12-08 01:00:09.836 10216 12153 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 01:00:09.836 10216 12153 I IDM-MiConnectService: isScreenOn: true
+12-08 01:00:09.846 10216 1963 E IDM-c: iAccepter is null.
+12-08 01:00:09.847 10216 12153 I IDM-MiConnectService: destroy: appmgr appId:2 roleType:2
+12-08 01:00:09.847 10216 12153 I IDM-MiConnectService: stopDiscoveryInner appId = 2
+12-08 01:02:12.687 10216 10216 I IDM-MiConnectService: onStartCommand START_NOT_STICKY
+12-08 01:02:12.710 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 01:02:12.710 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 01:02:12.712 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 01:02:12.714 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 01:02:12.715 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession 4f9ba367-c0ef-4c2a-b9bf-6fab51c31f26
+12-08 01:02:12.715 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 01:02:12.715 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 01:02:12.715 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 01:02:12.715 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 01:02:12.715 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 01:02:12.725 10216 10216 I IDM-MiConnectService: onStartCommand START_NOT_STICKY
+12-08 01:02:12.729 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 01:02:12.729 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 01:02:12.729 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 01:02:12.731 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 01:02:12.731 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession 56c75d4f-0f6a-4a86-a984-9f690989c3f8
+12-08 01:02:12.731 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 01:02:12.731 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 01:02:12.732 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 01:02:12.732 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 01:02:12.732 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 01:02:12.733 10216 12153 I IDM-MiConnectService: setCallBack appmgr appid: 2,roleType: 2
+12-08 01:02:12.734 10216 12153 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 2
+12-08 01:02:12.734 10216 12153 I IDM-WifiGovernor: Common: isAvailable enter
+12-08 01:02:12.734 10216 12153 I IDM-WifiGovernor: Common: isAvailable exit: true
+12-08 01:02:12.739 10216 12153 I IDM-App: setSuppSetting
+12-08 01:02:12.739 10216 12153 I IDM-LocalAppClient: resetServerUpdateState
+12-08 01:02:12.739 10216 12153 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 01:02:12.739 10216 12153 I IDM-DiscoveryManager: update 2
+12-08 01:02:12.739 10216 12153 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 01:02:12.739 10216 12153 I IDM-MiConnectService: isScreenOn: true
+12-08 01:02:12.939 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 01:02:12.939 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 01:02:12.939 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 01:02:12.941 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 01:02:12.941 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 01:02:12.943 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 01:02:12.944 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession 443dd514-66b5-4bea-8539-914e343a1ea5
+12-08 01:02:12.944 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 01:02:12.944 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 01:02:12.944 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 01:02:12.944 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 01:02:12.944 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 01:02:12.996 10216 10578 E IDM-IDMConfigCache: updatePkgCache appServicesConfigs == 0
+12-08 01:02:13.023 10216 10578 E IDM-IDMConfigCache: updatePkgCache appServicesConfigs == 0
+12-08 01:02:42.739 10216 24212 I IDM-Performance: discovery:{appid=2, duration=-1, disct=DEFAULT, pver=v1}
+12-08 01:02:42.944 10216 24212 I IDM-Performance: discovery:{appid=5, duration=-1, disct=DEFAULT, pver=v1}
+12-08 01:03:15.176 10216 12153 I IDM-MiConnectService: stopDiscoveryInner appId = 2
+12-08 01:03:15.176 10216 12153 I IDM-DiscoveryManager: update 2
+12-08 01:03:15.179 10216 12153 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 01:03:15.179 10216 12153 I IDM-MiConnectService: isScreenOn: true
+12-08 01:03:15.180 10216 12043 E IDM-c: iAccepter is null.
+12-08 01:03:15.181 10216 12153 I IDM-MiConnectService: destroy: appmgr appId:2 roleType:2
+12-08 01:03:15.181 10216 12153 I IDM-MiConnectService: stopDiscoveryInner appId = 2
+12-08 01:11:06.423 10216 11482 I IDM-MiConnectService: destroy: appmgr appId:5 roleType:2
+12-08 01:11:06.423 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 01:11:06.423 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 01:11:06.423 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 01:50:10.957 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 01:50:10.957 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 01:50:10.957 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 01:50:10.957 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 01:50:37.135 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 01:50:37.135 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 01:50:37.135 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 01:50:37.135 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 01:50:37.135 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 01:50:54.783 10216 10216 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.tsmclient
+12-08 01:52:05.111 10216 10216 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.tsmclient
+12-08 01:53:05.179 10216 10216 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.tsmclient
+12-08 02:01:01.851 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 02:01:01.851 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 02:01:01.851 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 02:01:01.851 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 07:15:02.708 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 07:15:02.708 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 07:15:02.708 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 07:15:02.708 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 07:15:02.708 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 07:15:25.083 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 07:15:25.083 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 07:15:25.083 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 07:15:25.083 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 09:00:01.337 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 09:00:01.337 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 09:00:01.337 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 09:00:01.337 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 09:00:01.337 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 09:00:17.960 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 09:00:17.960 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 09:00:17.960 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 09:00:17.960 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 11:27:45.791 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 11:27:45.791 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 11:27:45.791 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 11:27:45.791 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 11:27:45.791 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 11:28:56.424 10216 10216 I IDM-MiConnectService: onStartCommand START_NOT_STICKY
+12-08 11:28:56.459 10216 11482 I IDM-MiConnectService: setCallBack appmgr appid: 5,roleType: 2
+12-08 11:28:56.459 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 11:28:56.472 10216 11482 I IDM-App: setSuppSetting
+12-08 11:28:56.472 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession 2cfce3d6-e568-4a59-9e32-28f60faf2bf6
+12-08 11:28:56.472 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 11:28:56.472 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 11:28:56.472 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 11:28:56.472 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 11:28:56.472 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 11:28:56.711 10216 10578 E IDM-IDMConfigCache: updatePkgCache appServicesConfigs == 0
+12-08 11:28:59.326 10216 10216 I IDM-AppStaticConfigManager: : onPackageChanged:com.mi.health
+12-08 11:29:26.492 10216 14285 I IDM-Performance: discovery:{appid=5, duration=-1, disct=DEFAULT, pver=v1}
+12-08 11:43:01.945 10216 11482 I IDM-MiConnectService: destroy: appmgr appId:5 roleType:2
+12-08 11:43:01.945 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 11:43:01.945 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 11:43:01.950 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 12:40:48.859 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 12:40:48.860 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 12:40:48.860 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 12:40:48.860 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 12:46:30.836 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 12:46:30.836 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 12:46:30.836 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 12:46:30.836 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 12:46:30.836 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 12:55:51.758 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 12:55:51.758 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 12:55:51.758 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 12:55:51.758 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 13:00:05.815 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 13:00:05.815 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 13:00:05.815 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 13:00:05.815 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 13:00:05.815 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 13:11:51.914 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 13:11:51.914 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 13:11:51.914 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 13:11:51.914 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 13:12:39.653 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 13:12:39.653 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 13:12:39.653 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 13:12:39.653 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 13:12:39.653 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 13:15:51.937 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 13:15:51.937 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 13:15:51.937 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 13:15:51.937 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 13:17:52.451 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 13:17:52.451 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 13:17:52.451 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 13:17:52.451 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 13:17:52.451 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 13:56:55.826 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 13:56:55.826 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 13:56:55.827 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 13:56:55.827 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 13:58:54.975 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 13:58:54.975 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 13:58:54.975 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 13:58:54.975 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 13:58:54.975 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 17:09:29.848 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 17:09:29.848 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 17:09:29.848 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 17:09:29.848 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 17:11:15.054 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 17:11:15.054 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 17:11:15.054 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 17:11:15.054 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 17:11:15.057 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 18:15:05.701 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 18:15:05.702 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 18:15:05.702 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 18:15:05.702 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 18:15:19.860 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 18:15:19.860 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 18:15:19.860 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 18:15:19.860 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 18:15:19.860 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 18:15:46.691 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 18:15:46.691 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 18:15:46.691 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 18:15:46.691 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 18:18:09.499 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 18:18:09.499 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 18:18:09.499 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 18:18:09.499 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 18:18:09.499 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 18:45:03.186 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 18:45:03.186 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 18:45:03.186 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 18:45:03.186 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 19:30:53.905 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 19:30:53.906 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 19:30:53.906 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 19:30:53.906 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 19:30:53.906 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 19:38:13.254 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 19:38:13.254 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 19:38:13.254 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 19:38:13.254 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 19:39:11.356 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 19:39:11.356 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 19:39:11.356 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 19:39:11.356 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 19:39:11.356 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 19:40:23.149 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 19:40:23.149 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 19:40:23.149 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 19:40:23.149 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 19:48:29.842 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 19:48:29.842 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 19:48:29.842 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 19:48:29.842 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 19:48:29.842 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 19:52:09.621 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 19:52:09.621 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 19:52:09.621 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 19:52:09.621 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 19:52:33.312 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 19:52:33.313 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 19:52:33.313 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 19:52:33.314 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 19:52:33.314 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 19:52:58.853 10216 10216 I IDM-MiConnectService: onStartCommand START_NOT_STICKY
+12-08 19:52:58.867 10216 10735 E IDM-SdkProxyManagerJni: unregisterCallback error: pid=13697, proxy_id == null
+12-08 19:52:58.880 10216 10735 I IDM-SdkProxyManagerJni: registerCallback success: proxy_id=171, pid=13697, uid=10128
+12-08 19:52:58.923 10216 15886 I IDM-MiConnectService: setCallBack appmgr appid: 7,roleType: 2
+12-08 19:52:58.923 10216 15886 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 7
+12-08 19:52:58.930 10216 15886 I IDM-App: setSuppSetting
+12-08 19:52:58.931 10216 15886 I IDM-LocalAppClient: resetServerUpdateState
+12-08 19:52:58.931 10216 15886 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 19:52:58.931 10216 15886 I IDM-DiscoveryManager: update 2
+12-08 19:52:58.931 10216 15886 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 19:52:58.931 10216 15886 I IDM-MiConnectService: isScreenOn: true
+12-08 19:52:59.332 10216 10578 E IDM-IDMConfigCache: updatePkgCache appServicesConfigs == 0
+12-08 19:52:59.359 10216 10578 E IDM-IDMConfigCache: updatePkgCache appServicesConfigs == 0
+12-08 19:53:00.848 10216 15886 I IDM-MiConnectService: destroy: appmgr appId:7 roleType:2
+12-08 19:53:00.848 10216 15886 I IDM-MiConnectService: stopDiscoveryInner appId = 7
+12-08 19:53:00.848 10216 15886 I IDM-DiscoveryManager: update 2
+12-08 19:53:00.937 10216 10578 E IDM-IDMConfigCache: updatePkgCache appServicesConfigs == 0
+12-08 19:54:22.452 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 19:54:22.452 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 19:54:22.452 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 19:54:22.452 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 19:57:41.265 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 19:57:41.265 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 19:57:41.265 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 19:57:41.265 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 19:57:41.265 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 19:58:39.977 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 19:58:39.977 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 19:58:39.977 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 19:58:39.977 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 20:25:53.243 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 20:25:53.243 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 20:25:53.243 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 20:25:53.243 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 20:25:53.243 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 20:26:09.668 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 20:26:09.668 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 20:26:09.668 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 20:26:09.668 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 20:28:17.530 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 20:28:17.531 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 20:28:17.531 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 20:28:17.531 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 20:28:17.531 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 20:29:16.768 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 20:29:16.768 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 20:29:16.768 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 20:29:16.768 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 20:37:08.286 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 20:37:08.287 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 20:37:08.287 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 20:37:08.287 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 20:37:08.287 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 20:37:28.779 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 20:37:28.779 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 20:37:28.779 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 20:37:28.779 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 20:48:17.753 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 20:48:17.753 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 20:48:17.753 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 20:48:17.753 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 20:48:17.753 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 20:54:38.014 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 20:54:38.014 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 20:54:38.014 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 20:54:38.014 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 21:00:20.560 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 21:00:20.560 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 21:00:20.560 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 21:00:20.560 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 21:00:20.560 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 21:08:47.697 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 21:08:47.697 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 21:08:47.697 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 21:08:47.697 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 21:12:59.982 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 21:12:59.982 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 21:12:59.982 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 21:12:59.982 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 21:12:59.982 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 21:53:24.425 10216 10216 I IDM-MiConnectService: onStartCommand START_NOT_STICKY
+12-08 21:53:24.448 10216 10216 I IDM-MiConnectService: onStartCommand START_NOT_STICKY
+12-08 21:53:24.482 10216 11482 I IDM-MiConnectService: setCallBack appmgr appid: 5,roleType: 2
+12-08 21:53:24.483 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 21:53:24.491 10216 11482 I IDM-App: setSuppSetting
+12-08 21:53:24.492 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession aa2f24a5-57e5-43eb-80c7-5281c45e2a7e
+12-08 21:53:24.492 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 21:53:24.492 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 21:53:24.493 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 21:53:24.493 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 21:53:24.493 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 21:53:24.503 10216 10216 I IDM-MiConnectService: onStartCommand START_NOT_STICKY
+12-08 21:53:24.507 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 21:53:24.507 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 21:53:24.510 10216 12153 I IDM-MiConnectService: setCallBack appmgr appid: 2,roleType: 2
+12-08 21:53:24.513 10216 12153 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 2
+12-08 21:53:24.513 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 21:53:24.514 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 21:53:24.514 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession 64ab40bf-c414-4fca-91ce-c9232b634614
+12-08 21:53:24.514 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 21:53:24.514 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 21:53:24.514 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 21:53:24.514 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 21:53:24.514 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 21:53:24.515 10216 12153 I IDM-WifiGovernor: Common: isAvailable enter
+12-08 21:53:24.518 10216 12153 I IDM-WifiGovernor: Common: isAvailable exit: true
+12-08 21:53:24.533 10216 12153 I IDM-App: setSuppSetting
+12-08 21:53:24.534 10216 12153 I IDM-LocalAppClient: resetServerUpdateState
+12-08 21:53:24.534 10216 12153 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 21:53:24.534 10216 12153 I IDM-DiscoveryManager: update 2
+12-08 21:53:24.535 10216 12153 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 21:53:24.535 10216 12153 I IDM-MiConnectService: isScreenOn: true
+12-08 21:53:24.691 10216 10578 E IDM-IDMConfigCache: updatePkgCache appServicesConfigs == 0
+12-08 21:53:24.708 10216 10578 E IDM-IDMConfigCache: updatePkgCache appServicesConfigs == 0
+12-08 21:53:24.721 10216 10578 E IDM-IDMConfigCache: updatePkgCache appServicesConfigs == 0
+12-08 21:53:24.817 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 21:53:24.818 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 21:53:24.818 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 21:53:24.818 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 21:53:24.818 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 21:53:24.820 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 21:53:24.820 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession 811680a1-fe14-494d-8df4-5ac5bfec764a
+12-08 21:53:24.820 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 21:53:24.820 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 21:53:24.820 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 21:53:24.821 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 21:53:24.821 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 21:53:54.536 10216 14285 I IDM-Performance: discovery:{appid=2, duration=-1, disct=DEFAULT, pver=v1}
+12-08 21:53:54.821 10216 14285 I IDM-Performance: discovery:{appid=5, duration=-1, disct=DEFAULT, pver=v1}
+12-08 21:54:34.171 10216 12153 I IDM-MiConnectService: stopDiscoveryInner appId = 2
+12-08 21:54:34.171 10216 12153 I IDM-DiscoveryManager: update 2
+12-08 21:54:34.174 10216 12153 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 21:54:34.174 10216 12153 I IDM-MiConnectService: isScreenOn: true
+12-08 21:54:34.177 10216 1963 E IDM-c: iAccepter is null.
+12-08 21:54:34.178 10216 12153 I IDM-MiConnectService: destroy: appmgr appId:2 roleType:2
+12-08 21:54:34.178 10216 12153 I IDM-MiConnectService: stopDiscoveryInner appId = 2
+12-08 21:56:52.592 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 21:56:52.592 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 21:56:52.592 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 21:56:52.593 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 21:56:52.593 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession bc672071-8eed-4c8b-a325-3a6224dc4501
+12-08 21:56:52.593 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 21:56:52.593 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 21:56:52.593 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 21:56:52.593 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 21:56:52.593 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 21:56:52.616 10216 10216 I IDM-MiConnectService: onStartCommand START_NOT_STICKY
+12-08 21:56:52.634 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 21:56:52.634 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 21:56:52.634 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 21:56:52.636 10216 10216 I IDM-MiConnectService: onStartCommand START_NOT_STICKY
+12-08 21:56:52.643 10216 12153 I IDM-MiConnectService: setCallBack appmgr appid: 2,roleType: 2
+12-08 21:56:52.645 10216 12153 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 2
+12-08 21:56:52.648 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 21:56:52.648 10216 12153 I IDM-WifiGovernor: Common: isAvailable enter
+12-08 21:56:52.648 10216 12153 I IDM-WifiGovernor: Common: isAvailable exit: true
+12-08 21:56:52.654 10216 12153 I IDM-App: setSuppSetting
+12-08 21:56:52.655 10216 12153 I IDM-LocalAppClient: resetServerUpdateState
+12-08 21:56:52.655 10216 12153 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 21:56:52.655 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession d9ef9cbc-1014-4034-a7ac-0e3a0eae9ef2
+12-08 21:56:52.655 10216 12153 I IDM-DiscoveryManager: update 2
+12-08 21:56:52.655 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 21:56:52.655 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 21:56:52.655 10216 12153 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 21:56:52.656 10216 12153 I IDM-MiConnectService: isScreenOn: true
+12-08 21:56:52.656 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 21:56:52.658 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 21:56:52.658 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 21:56:52.826 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 21:56:52.826 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 21:56:52.826 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 21:56:52.827 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 21:56:52.827 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 21:56:52.827 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 21:56:52.828 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession 8ea3899c-25ec-4968-aaad-8ca176737f3a
+12-08 21:56:52.828 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 21:56:52.828 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 21:56:52.828 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 21:56:52.828 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 21:56:52.828 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 21:56:52.881 10216 10578 E IDM-IDMConfigCache: updatePkgCache appServicesConfigs == 0
+12-08 21:56:52.897 10216 10578 E IDM-IDMConfigCache: updatePkgCache appServicesConfigs == 0
+12-08 21:57:22.656 10216 24213 I IDM-Performance: discovery:{appid=2, duration=-1, disct=DEFAULT, pver=v1}
+12-08 21:57:22.829 10216 24213 I IDM-Performance: discovery:{appid=5, duration=-1, disct=DEFAULT, pver=v1}
+12-08 21:57:56.188 10216 12153 I IDM-MiConnectService: stopDiscoveryInner appId = 2
+12-08 21:57:56.188 10216 12153 I IDM-DiscoveryManager: update 2
+12-08 21:57:56.192 10216 12153 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 21:57:56.192 10216 12153 I IDM-MiConnectService: isScreenOn: true
+12-08 21:57:56.197 10216 12043 E IDM-c: iAccepter is null.
+12-08 21:57:56.197 10216 12153 I IDM-MiConnectService: destroy: appmgr appId:2 roleType:2
+12-08 21:57:56.197 10216 12153 I IDM-MiConnectService: stopDiscoveryInner appId = 2
+12-08 21:58:11.440 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 21:58:11.440 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 21:58:11.440 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 21:58:11.441 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 21:58:11.441 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession 50fb30b9-8632-4f79-9ff2-14db00ce8c56
+12-08 21:58:11.441 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 21:58:11.441 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 21:58:11.442 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 21:58:11.442 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 21:58:11.442 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 21:58:11.453 10216 10216 I IDM-MiConnectService: onStartCommand START_NOT_STICKY
+12-08 21:58:11.468 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 21:58:11.468 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 21:58:11.469 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 21:58:11.469 10216 10216 I IDM-MiConnectService: onStartCommand START_NOT_STICKY
+12-08 21:58:11.470 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 21:58:11.471 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession ffb9d5e1-c940-4da1-bdf2-e8d6b4b7b43c
+12-08 21:58:11.471 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 21:58:11.471 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 21:58:11.471 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 21:58:11.471 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 21:58:11.471 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 21:58:11.472 10216 12153 I IDM-MiConnectService: setCallBack appmgr appid: 2,roleType: 2
+12-08 21:58:11.472 10216 12153 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 2
+12-08 21:58:11.472 10216 12153 I IDM-WifiGovernor: Common: isAvailable enter
+12-08 21:58:11.472 10216 12153 I IDM-WifiGovernor: Common: isAvailable exit: true
+12-08 21:58:11.474 10216 12153 I IDM-App: setSuppSetting
+12-08 21:58:11.474 10216 12153 I IDM-LocalAppClient: resetServerUpdateState
+12-08 21:58:11.474 10216 12153 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 21:58:11.474 10216 12153 I IDM-DiscoveryManager: update 2
+12-08 21:58:11.475 10216 12153 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 21:58:11.475 10216 12153 I IDM-MiConnectService: isScreenOn: true
+12-08 21:58:11.662 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 21:58:11.662 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 21:58:11.662 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 21:58:11.663 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 21:58:11.663 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 21:58:11.664 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 21:58:11.664 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession 73b1fb81-44d1-41ed-a088-b9f07fbfdfe3
+12-08 21:58:11.664 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 21:58:11.664 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 21:58:11.664 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 21:58:11.664 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 21:58:11.664 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 21:58:11.792 10216 10578 E IDM-IDMConfigCache: updatePkgCache appServicesConfigs == 0
+12-08 21:58:11.807 10216 10578 E IDM-IDMConfigCache: updatePkgCache appServicesConfigs == 0
+12-08 21:58:41.475 10216 7396 I IDM-Performance: discovery:{appid=2, duration=-1, disct=DEFAULT, pver=v1}
+12-08 21:58:41.665 10216 7396 I IDM-Performance: discovery:{appid=5, duration=-1, disct=DEFAULT, pver=v1}
+12-08 21:59:14.047 10216 12153 I IDM-MiConnectService: stopDiscoveryInner appId = 2
+12-08 21:59:14.047 10216 12153 I IDM-DiscoveryManager: update 2
+12-08 21:59:14.047 10216 12153 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 21:59:14.047 10216 12153 I IDM-MiConnectService: isScreenOn: true
+12-08 21:59:14.050 10216 12043 E IDM-c: iAccepter is null.
+12-08 21:59:14.050 10216 12153 I IDM-MiConnectService: destroy: appmgr appId:2 roleType:2
+12-08 21:59:14.050 10216 12153 I IDM-MiConnectService: stopDiscoveryInner appId = 2
+12-08 22:06:58.561 10216 11482 I IDM-MiConnectService: destroy: appmgr appId:5 roleType:2
+12-08 22:06:58.561 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 22:06:58.561 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 22:06:58.561 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 22:17:46.763 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 22:17:46.763 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 22:17:46.763 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 22:17:46.763 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 22:19:19.601 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 22:19:19.601 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 22:19:19.601 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 22:19:19.601 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 22:19:19.601 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 22:30:31.529 10216 11350 I IDM-MiConnectService: [screenOffTask]
+12-08 22:30:31.529 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 22:30:31.529 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 22:30:31.529 10216 11350 I IDM-AdvertisingManager: startScreenOffAdvIfNeed 
+12-08 22:30:46.319 10216 11350 I IDM-MiConnectService: [screenOnTask]
+12-08 22:30:46.319 10216 11350 I IDM-AdvertisingManager: stop: enter 471
+12-08 22:30:46.319 10216 11350 I IDM-AdvertisingManager: stop: exit
+12-08 22:30:46.319 10216 11350 I IDM-AdvertisingManager: start: enter 471
+12-08 22:30:46.319 10216 11350 I IDM-AdvertisingManager: start: exit
+12-08 22:30:50.760 10216 10216 I IDM-MiConnectService: onStartCommand START_NOT_STICKY
+12-08 22:30:50.776 10216 11482 I IDM-MiConnectService: setCallBack appmgr appid: 5,roleType: 2
+12-08 22:30:50.776 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 22:30:50.779 10216 11482 I IDM-App: setSuppSetting
+12-08 22:30:50.779 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession 13a0de6e-34a0-4a58-97c3-e42882ff0ac7
+12-08 22:30:50.779 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 22:30:50.779 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 22:30:50.779 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 22:30:50.779 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 22:30:50.779 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 22:30:50.782 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 22:30:50.782 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 22:30:50.782 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 22:30:50.783 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 22:30:50.783 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession 348b1922-3a6b-441e-a06a-f34d2cd830df
+12-08 22:30:50.783 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 22:30:50.783 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 22:30:50.783 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 22:30:50.783 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 22:30:50.783 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 22:30:50.787 10216 10216 I IDM-MiConnectService: onStartCommand START_NOT_STICKY
+12-08 22:30:50.801 10216 10216 I IDM-MiConnectService: onStartCommand START_NOT_STICKY
+12-08 22:30:50.806 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 22:30:50.806 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 22:30:50.806 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 22:30:50.807 10216 12153 I IDM-MiConnectService: setCallBack appmgr appid: 2,roleType: 2
+12-08 22:30:50.807 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 22:30:50.807 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession b8dde962-b042-4fb9-b091-e5f152aacf1f
+12-08 22:30:50.807 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 22:30:50.807 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 22:30:50.807 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 22:30:50.807 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 22:30:50.807 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 22:30:50.808 10216 12153 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 2
+12-08 22:30:50.808 10216 12153 I IDM-WifiGovernor: Common: isAvailable enter
+12-08 22:30:50.808 10216 12153 I IDM-WifiGovernor: Common: isAvailable exit: true
+12-08 22:30:50.812 10216 12153 I IDM-App: setSuppSetting
+12-08 22:30:50.812 10216 12153 I IDM-LocalAppClient: resetServerUpdateState
+12-08 22:30:50.812 10216 12153 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 22:30:50.812 10216 12153 I IDM-DiscoveryManager: update 2
+12-08 22:30:50.813 10216 12153 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 22:30:50.813 10216 12153 I IDM-MiConnectService: isScreenOn: true
+12-08 22:30:50.962 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 22:30:50.962 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 22:30:50.962 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 22:30:50.963 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 22:30:50.963 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 22:30:50.963 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 22:30:50.964 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession 59b3c6d6-97d7-49d2-a79b-7fa35ed09661
+12-08 22:30:50.964 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 22:30:50.964 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 22:30:50.964 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 22:30:50.964 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 22:30:50.965 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 22:30:51.057 10216 10578 E IDM-IDMConfigCache: updatePkgCache appServicesConfigs == 0
+12-08 22:30:51.071 10216 10578 E IDM-IDMConfigCache: updatePkgCache appServicesConfigs == 0
+12-08 22:30:51.083 10216 10578 E IDM-IDMConfigCache: updatePkgCache appServicesConfigs == 0
+12-08 22:31:20.813 10216 24480 I IDM-Performance: discovery:{appid=2, duration=-1, disct=DEFAULT, pver=v1}
+12-08 22:31:20.965 10216 24480 I IDM-Performance: discovery:{appid=5, duration=-1, disct=DEFAULT, pver=v1}
+12-08 22:32:00.017 10216 12153 I IDM-MiConnectService: stopDiscoveryInner appId = 2
+12-08 22:32:00.018 10216 12153 I IDM-DiscoveryManager: update 2
+12-08 22:32:00.021 10216 12153 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 22:32:00.022 10216 12153 I IDM-MiConnectService: isScreenOn: true
+12-08 22:32:00.027 10216 12043 E IDM-c: iAccepter is null.
+12-08 22:32:00.027 10216 12153 I IDM-MiConnectService: destroy: appmgr appId:2 roleType:2
+12-08 22:32:00.027 10216 12153 I IDM-MiConnectService: stopDiscoveryInner appId = 2
+12-08 22:57:23.764 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 22:57:23.764 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 22:57:23.764 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 22:57:23.765 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 22:57:23.766 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession 07da0193-37fb-45b8-824d-a52bc88a8c86
+12-08 22:57:23.766 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 22:57:23.766 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 22:57:23.766 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 22:57:23.766 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 22:57:23.766 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 22:57:23.792 10216 10216 I IDM-MiConnectService: onStartCommand START_NOT_STICKY
+12-08 22:57:23.797 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 22:57:23.797 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 22:57:23.797 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 22:57:23.798 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 22:57:23.798 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession 785d92d0-c196-425a-b3ce-79d80c4c4990
+12-08 22:57:23.798 10216 10216 I IDM-MiConnectService: onStartCommand START_NOT_STICKY
+12-08 22:57:23.798 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 22:57:23.798 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 22:57:23.798 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 22:57:23.798 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 22:57:23.798 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 22:57:23.802 10216 12153 I IDM-MiConnectService: setCallBack appmgr appid: 2,roleType: 2
+12-08 22:57:23.802 10216 12153 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 2
+12-08 22:57:23.802 10216 12153 I IDM-WifiGovernor: Common: isAvailable enter
+12-08 22:57:23.802 10216 12153 I IDM-WifiGovernor: Common: isAvailable exit: true
+12-08 22:57:23.807 10216 12153 I IDM-App: setSuppSetting
+12-08 22:57:23.807 10216 12153 I IDM-LocalAppClient: resetServerUpdateState
+12-08 22:57:23.807 10216 12153 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 22:57:23.807 10216 12153 I IDM-DiscoveryManager: update 2
+12-08 22:57:23.808 10216 12153 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 22:57:23.808 10216 12153 I IDM-MiConnectService: isScreenOn: true
+12-08 22:57:23.997 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 22:57:23.997 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 22:57:23.997 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 22:57:23.998 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 22:57:23.998 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 22:57:23.999 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 22:57:23.999 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession 6ec3a985-1c1c-4631-89d1-d37f7081eb01
+12-08 22:57:23.999 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 22:57:23.999 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 22:57:23.999 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 22:57:24.000 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 22:57:24.000 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 22:57:24.043 10216 10578 E IDM-IDMConfigCache: updatePkgCache appServicesConfigs == 0
+12-08 22:57:24.074 10216 10578 E IDM-IDMConfigCache: updatePkgCache appServicesConfigs == 0
+12-08 22:57:53.808 10216 7396 I IDM-Performance: discovery:{appid=2, duration=-1, disct=DEFAULT, pver=v1}
+12-08 22:57:54.000 10216 7396 I IDM-Performance: discovery:{appid=5, duration=-1, disct=DEFAULT, pver=v1}
+12-08 22:58:24.557 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 22:58:24.557 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 22:58:24.557 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 22:58:24.558 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 22:58:24.558 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 22:58:24.560 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 22:58:24.561 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession cdafacc8-0fd9-4dee-9e1d-1cc82c49a2b8
+12-08 22:58:24.561 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 22:58:24.561 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 22:58:24.561 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 22:58:24.561 10216 12153 I IDM-MiConnectService: stopDiscoveryInner appId = 2
+12-08 22:58:24.561 10216 12153 I IDM-DiscoveryManager: update 2
+12-08 22:58:24.563 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 22:58:24.563 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 22:58:24.563 10216 12153 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 22:58:24.563 10216 12153 I IDM-MiConnectService: isScreenOn: true
+12-08 22:58:24.569 10216 12043 E IDM-c: iAccepter is null.
+12-08 22:58:24.569 10216 12153 I IDM-MiConnectService: destroy: appmgr appId:2 roleType:2
+12-08 22:58:24.569 10216 12153 I IDM-MiConnectService: stopDiscoveryInner appId = 2
+12-08 22:58:24.595 10216 10216 I IDM-MiConnectService: onStartCommand START_NOT_STICKY
+12-08 22:58:24.603 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 22:58:24.603 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 22:58:24.603 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 22:58:24.604 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 22:58:24.604 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession dde34753-7ac5-4992-92a8-e42132995bf9
+12-08 22:58:24.604 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 22:58:24.604 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 22:58:24.605 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 22:58:24.605 10216 10216 I IDM-MiConnectService: onStartCommand START_NOT_STICKY
+12-08 22:58:24.605 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 22:58:24.605 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 22:58:24.608 10216 12153 I IDM-MiConnectService: setCallBack appmgr appid: 2,roleType: 2
+12-08 22:58:24.608 10216 12153 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 2
+12-08 22:58:24.608 10216 12153 I IDM-WifiGovernor: Common: isAvailable enter
+12-08 22:58:24.608 10216 12153 I IDM-WifiGovernor: Common: isAvailable exit: true
+12-08 22:58:24.609 10216 12153 I IDM-App: setSuppSetting
+12-08 22:58:24.610 10216 12153 I IDM-LocalAppClient: resetServerUpdateState
+12-08 22:58:24.610 10216 12153 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 22:58:24.610 10216 12153 I IDM-DiscoveryManager: update 2
+12-08 22:58:24.610 10216 12153 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 22:58:24.610 10216 12153 I IDM-MiConnectService: isScreenOn: true
+12-08 22:58:24.681 10216 10578 E IDM-IDMConfigCache: updatePkgCache appServicesConfigs == 0
+12-08 22:58:24.686 10216 10578 E IDM-IDMConfigCache: updatePkgCache appServicesConfigs == 0
+12-08 22:58:24.716 10216 11482 I IDM-MiConnectService: stopDiscoveryInner appId = 5
+12-08 22:58:24.716 10216 11482 I IDM-LocalAppClient: Session %s exists, destroy it
+12-08 22:58:24.716 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 22:58:24.718 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 22:58:24.718 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 22:58:24.718 10216 11482 I IDM-MiConnectService: startDiscoveryInner appmgr appId = 5
+12-08 22:58:24.718 10216 11482 I IDM-MiIdentitySessionManager: createDiscoverySession ce9c4dfc-b1d0-4a2f-8a5c-cf6cdf149709
+12-08 22:58:24.718 10216 11482 I IDM-LocalAppClient: resetServerUpdateState
+12-08 22:58:24.718 10216 11482 I IDM-LocalAppClient: clearFoundAppServersDisconnected
+12-08 22:58:24.718 10216 11482 I IDM-DiscoveryManager: update 2
+12-08 22:58:24.719 10216 11482 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 22:58:24.719 10216 11482 I IDM-MiConnectService: isScreenOn: true
+12-08 22:58:54.610 10216 24480 I IDM-Performance: discovery:{appid=2, duration=-1, disct=DEFAULT, pver=v1}
+12-08 22:58:54.719 10216 24480 I IDM-Performance: discovery:{appid=5, duration=-1, disct=DEFAULT, pver=v1}
+12-08 22:59:33.990 10216 12153 I IDM-MiConnectService: stopDiscoveryInner appId = 2
+12-08 22:59:33.990 10216 12153 I IDM-DiscoveryManager: update 2
+12-08 22:59:33.992 10216 12153 I IDM-DiscoveryManager: generateAdvertisingMiConnectAdvData enter
+12-08 22:59:33.992 10216 12153 I IDM-MiConnectService: isScreenOn: true
+12-08 22:59:33.993 10216 12043 E IDM-c: iAccepter is null.
+12-08 22:59:33.994 10216 12153 I IDM-MiConnectService: destroy: appmgr appId:2 roleType:2
+12-08 22:59:33.994 10216 12153 I IDM-MiConnectService: stopDiscoveryInner appId = 2

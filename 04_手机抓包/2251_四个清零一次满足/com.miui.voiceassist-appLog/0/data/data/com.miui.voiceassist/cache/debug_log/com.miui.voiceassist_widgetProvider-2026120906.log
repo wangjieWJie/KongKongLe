@@ -1,0 +1,247 @@
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: none
+
+12-09 05:59:27.387 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 05:59:27.397 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 05:59:27.398 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:00:06.280 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:00:06.281 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:00:06.287 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:00:06.288 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:01:26.045 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:01:26.045 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:01:26.054 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:01:26.055 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:02:25.905 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:02:25.906 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:02:25.912 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:02:25.913 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:03:26.647 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:03:26.648 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:03:26.655 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:03:26.656 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:04:27.599 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:04:27.600 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:04:27.603 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:04:27.603 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:05:28.403 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:05:28.403 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:05:28.408 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:05:28.409 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:06:28.726 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:06:28.727 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:06:28.733 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:06:28.734 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:07:28.769 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:07:28.770 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:07:28.776 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:07:28.776 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:08:28.816 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:08:28.816 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:08:28.822 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:08:28.824 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:09:28.853 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:09:28.853 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:09:28.861 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:09:28.862 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:10:32.321 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:10:32.322 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:10:32.325 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:10:32.326 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:11:30.133 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:11:30.135 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:11:30.145 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:11:30.145 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:12:30.932 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:12:30.932 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:12:30.941 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:12:30.942 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:13:29.779 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:13:29.780 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:13:29.783 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:13:29.783 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:14:01.937 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:14:01.937 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:14:01.940 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:14:01.941 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:15:01.664 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:15:01.664 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:15:01.669 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:15:01.669 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:16:03.850 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:16:03.850 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:16:03.856 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:16:03.857 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:17:02.076 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:17:02.076 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:17:02.078 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:17:02.079 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:18:02.685 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:18:02.689 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:18:02.695 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:18:02.696 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:19:02.804 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:19:02.806 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:19:02.809 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:19:02.809 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:20:03.276 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:20:03.277 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:20:03.281 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:20:03.282 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:21:03.360 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:21:03.360 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:21:03.363 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:21:03.364 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:22:03.382 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:22:03.383 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:22:03.386 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:22:03.386 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:23:04.539 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:23:04.541 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:23:04.545 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:23:04.546 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:24:05.847 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:24:05.849 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:24:05.853 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:24:05.853 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:25:05.717 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:25:05.718 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:25:05.721 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:25:05.722 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:26:05.810 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:26:05.810 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:26:05.813 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:26:05.814 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:27:05.847 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:27:05.848 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:27:05.853 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:27:05.853 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:28:05.901 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:28:05.902 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:28:05.904 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:28:05.905 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:29:05.942 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:29:05.943 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:29:05.946 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:29:05.946 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:30:06.052 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:30:06.062 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:30:06.065 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:30:06.084 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:31:06.151 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:31:06.161 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:31:06.163 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:31:06.187 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:32:06.159 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:32:06.160 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:32:06.162 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:32:06.163 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:33:06.653 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:33:06.653 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:33:06.656 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:33:06.656 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:34:06.691 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:34:06.691 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:34:06.694 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:34:06.695 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:35:07.716 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:35:07.716 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:35:07.720 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:35:07.721 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:36:07.843 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:36:07.844 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:36:07.847 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:36:07.848 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:37:12.852 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:37:12.852 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:37:12.856 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:37:12.856 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:38:09.905 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:38:09.908 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:38:09.913 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:38:09.913 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:39:08.495 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:39:08.496 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:39:08.504 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:39:08.504 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:40:08.599 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:40:08.600 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:40:08.604 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:40:08.605 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:41:08.618 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:41:08.619 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:41:08.621 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:41:08.621 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:42:08.660 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:42:08.661 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:42:08.668 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:42:08.669 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:43:08.696 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:43:08.697 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:43:08.699 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:43:08.700 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:44:08.729 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:44:08.729 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:44:08.732 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:44:08.733 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:45:08.819 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:45:08.819 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:45:08.821 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:45:08.822 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:46:08.901 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:46:08.901 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:46:08.905 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:46:08.906 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:47:08.941 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:47:08.941 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:47:08.947 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:47:08.947 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:48:09.023 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:48:09.024 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:48:09.033 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:48:09.033 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:49:09.010 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:49:09.011 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:49:09.014 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:49:09.015 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:50:09.037 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:50:09.037 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:50:09.039 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:50:09.040 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:51:09.727 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:51:09.728 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:51:09.735 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:51:09.735 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:52:09.748 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:52:09.749 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:52:09.752 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:52:09.753 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:53:09.807 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:53:09.807 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:53:09.813 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:53:09.814 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:54:13.016 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:54:13.016 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:54:13.019 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:54:13.020 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:55:10.918 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:55:10.918 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:55:10.921 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:55:10.922 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:56:12.477 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:56:12.477 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:56:12.481 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:56:12.481 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:57:13.085 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:57:13.085 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:57:13.088 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:57:13.089 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:58:13.160 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 06:58:13.161 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 06:58:13.164 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 06:58:13.164 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 06:59:13.679 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===

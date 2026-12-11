@@ -1,0 +1,113 @@
+----- dumping pid: 7718 at 2022261057
+libdebuggerd_client: failed to read status response from tombstoned: timeout reached?
+
+----- Waiting Channels: pid 7718 at 2026-12-10 18:08:40.868962560+0800 -----
+Cmd line: com.jingdong.app.mall:widgetProcess
+
+sysTid=7718      state=R    0
+sysTid=7732      state=S    do_sigtimedwait
+sysTid=7733      state=S    pipe_read
+sysTid=7734      state=S    futex_wait_queue_me
+sysTid=7735      state=S    futex_wait_queue_me
+sysTid=7736      state=R    0
+sysTid=7737      state=S    futex_wait_queue_me
+sysTid=7738      state=S    futex_wait_queue_me
+sysTid=7739      state=S    futex_wait_queue_me
+sysTid=7740      state=S    futex_wait_queue_me
+sysTid=7741      state=S    binder_wait_for_work
+sysTid=7742      state=S    binder_wait_for_work
+sysTid=7743      state=S    do_epoll_wait
+sysTid=7795      state=S    futex_wait_queue_me
+sysTid=7811      state=S    do_epoll_wait
+sysTid=7813      state=S    do_epoll_wait
+sysTid=7815      state=S    binder_wait_for_work
+sysTid=7824      state=S    futex_wait_queue_me
+sysTid=7834      state=S    do_epoll_wait
+sysTid=7835      state=S    eventfd_read
+sysTid=7836      state=S    eventfd_read
+sysTid=7873      state=S    do_epoll_wait
+sysTid=7896      state=S    do_epoll_wait
+sysTid=7899      state=S    futex_wait_queue_me
+sysTid=7900      state=S    futex_wait_queue_me
+sysTid=7901      state=S    futex_wait_queue_me
+sysTid=7902      state=S    futex_wait_queue_me
+sysTid=7912      state=S    futex_wait_queue_me
+sysTid=7918      state=S    futex_wait_queue_me
+sysTid=7940      state=S    futex_wait_queue_me
+sysTid=7941      state=S    do_epoll_wait
+sysTid=7942      state=S    futex_wait_queue_me
+sysTid=7943      state=S    futex_wait_queue_me
+sysTid=7944      state=S    futex_wait_queue_me
+sysTid=7945      state=S    futex_wait_queue_me
+sysTid=7946      state=S    futex_wait_queue_me
+sysTid=7948      state=S    futex_wait_queue_me
+sysTid=7949      state=S    futex_wait_queue_me
+sysTid=7951      state=S    futex_wait_queue_me
+sysTid=7952      state=S    futex_wait_queue_me
+sysTid=7963      state=S    futex_wait_queue_me
+sysTid=7993      state=S    futex_wait_queue_me
+sysTid=7999      state=S    futex_wait_queue_me
+sysTid=8000      state=S    futex_wait_queue_me
+sysTid=8002      state=S    futex_wait_queue_me
+sysTid=8078      state=S    binder_wait_for_work
+sysTid=8081      state=S    binder_wait_for_work
+
+----- end 7718 -----
+
+libdebuggerd_client: failed to read status response from tombstoned: Try again
+
+----- Waiting Channels: pid 7718 at 2026-12-10 18:08:50.893397946+0800 -----
+Cmd line: com.jingdong.app.mall:widgetProcess
+
+sysTid=7718      state=S    do_freezer_trap
+sysTid=7732      state=S    do_freezer_trap
+sysTid=7733      state=S    do_freezer_trap
+sysTid=7734      state=S    do_freezer_trap
+sysTid=7735      state=S    do_freezer_trap
+sysTid=7736      state=S    do_freezer_trap
+sysTid=7737      state=S    do_freezer_trap
+sysTid=7738      state=S    do_freezer_trap
+sysTid=7739      state=S    do_freezer_trap
+sysTid=7740      state=S    do_freezer_trap
+sysTid=7741      state=S    do_freezer_trap
+sysTid=7742      state=S    do_freezer_trap
+sysTid=7743      state=S    do_freezer_trap
+sysTid=7795      state=S    do_freezer_trap
+sysTid=7811      state=S    do_freezer_trap
+sysTid=7813      state=S    do_freezer_trap
+sysTid=7815      state=S    do_freezer_trap
+sysTid=7824      state=S    do_freezer_trap
+sysTid=7834      state=S    do_freezer_trap
+sysTid=7835      state=S    do_freezer_trap
+sysTid=7836      state=S    do_freezer_trap
+sysTid=7873      state=S    do_freezer_trap
+sysTid=7896      state=S    do_freezer_trap
+sysTid=7899      state=S    do_freezer_trap
+sysTid=7900      state=S    do_freezer_trap
+sysTid=7901      state=S    do_freezer_trap
+sysTid=7902      state=S    do_freezer_trap
+sysTid=7912      state=S    do_freezer_trap
+sysTid=7918      state=S    do_freezer_trap
+sysTid=7940      state=S    do_freezer_trap
+sysTid=7941      state=S    do_freezer_trap
+sysTid=7942      state=S    do_freezer_trap
+sysTid=7943      state=S    do_freezer_trap
+sysTid=7944      state=S    do_freezer_trap
+sysTid=7945      state=S    do_freezer_trap
+sysTid=7946      state=S    do_freezer_trap
+sysTid=7948      state=S    do_freezer_trap
+sysTid=7949      state=S    do_freezer_trap
+sysTid=7951      state=S    do_freezer_trap
+sysTid=7952      state=S    do_freezer_trap
+sysTid=7963      state=S    do_freezer_trap
+sysTid=7993      state=S    do_freezer_trap
+sysTid=7999      state=S    do_freezer_trap
+sysTid=8000      state=S    do_freezer_trap
+sysTid=8002      state=S    do_freezer_trap
+sysTid=8078      state=S    do_freezer_trap
+sysTid=8081      state=S    do_freezer_trap
+sysTid=8083      state=S    do_freezer_trap
+sysTid=8085      state=S    do_freezer_trap
+
+----- end 7718 -----
+

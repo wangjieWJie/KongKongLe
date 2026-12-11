@@ -1,0 +1,93 @@
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: 4c1282393df748f7b08658835a65e9cc
+
+12-09 12:59:27.852 29680 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-09 12:59:27.853 29680 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_OFF:android.intent.action.SCREEN_OFF
+12-09 12:59:27.901 29680 main I VA_UiManagerReceiver: mScreenEventReceiver onReceive action = android.intent.action.SCREEN_OFF
+12-09 12:59:27.901 29680 main I VA_UiManagerReceiver: mScreenEventReceiver onReceive ACTION_SCREEN
+12-09 12:59:27.906 29680 IO_task_157 I VA_AiLocationManager: stopLocation
+12-09 12:59:27.906 29680 IO_task_157 I VA_SystemLocation: stopLocation
+12-09 12:59:27.906 29680 IO_task_157 I VA_AppDisappearObserver: onScreenStateChange
+12-09 12:59:27.906 29680 IO_task_157 I VA_MemoryInitHelper: onScreenStateChange off
+12-09 12:59:27.912 29680 IO_task_157 I VA_MemoryAuthHelper: updateHasCheckAuthOnce false
+12-09 12:59:27.916 29680 IO_task_157 E VA_CardTaskManager: AlarmManager canScheduleExactAlarms : true
+12-09 12:59:27.922 29680 IO_task_157 I VA_UiController:  dispatchAction for default:IsFloatScreenInForeground, currentScreenManager:com.xiaomi.voiceassistant.widget.d@4d438b1
+12-09 12:59:27.922 29680 IO_task_157 W VA_UiManager_EVENT: onScreenStateChanged not in foreground
+12-09 12:59:27.923 29680 Work-thread W VA_FG_UiSettingsHelper: isDesktopSupportBack is false;source=SCREEN_OFF
+12-09 12:59:27.929 29680 main I VA_UiController:  dispatchAction for default:GetScreenState, currentScreenManager:com.xiaomi.voiceassistant.widget.d@4d438b1
+12-09 12:59:27.929 29680 main I VA_FloatManager: getState isStandByMode = false, mState = GONE
+12-09 12:59:28.024 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 12:59:28.055 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 13:01:31.011 29680 binder:29680_E I VA_WG_WakeGuideManager: handlePageChanged prevPageName:/, currPageName:com.dragon.read/com.dragon.read.reader.ui.ReaderActivity
+12-09 13:01:31.011 29680 binder:29680_E I VA_WG_WakeGuideManager: handlePageChanged onPageChanged / -> com.dragon.read/com.dragon.read.reader.ui.ReaderActivity
+12-09 13:01:31.011 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 13:01:31.011 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 13:01:31.012 29680 DefaultDispatcher-worker-6 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 13:01:31.014 29680 IO_task_158 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-09 13:01:31.015 29680 IO_task_158 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 13:01:31.074 29680 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_ON
+12-09 13:01:31.074 29680 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-09 13:01:31.074 29680 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_ON:android.intent.action.SCREEN_ON
+12-09 13:01:31.083 29680 main I VA_UiManagerReceiver: mScreenEventReceiver onReceive action = android.intent.action.SCREEN_ON
+12-09 13:01:31.083 29680 main I VA_UiManagerReceiver: mScreenEventReceiver onReceive ACTION_SCREEN
+12-09 13:01:31.083 29680 IO_task_158 I VA_AppDisappearObserver: onScreenStateChange
+12-09 13:01:31.084 29680 IO_task_158 I VA_UiManager_EVENT: onScreenStateChanged not exit
+12-09 13:01:31.085 29680 main I VA_UiController:  dispatchAction for default:GetScreenState, currentScreenManager:com.xiaomi.voiceassistant.widget.d@4d438b1
+12-09 13:01:31.085 29680 main I VA_FloatManager: getState isStandByMode = false, mState = GONE
+12-09 13:01:31.913 29680 main I VA_UiManagerReceiver: mScreenEventReceiver onReceive action = android.intent.action.USER_PRESENT
+12-09 13:01:32.079 29680 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: SecurityCenterHelper.getUserId:0
+12-09 13:02:10.399 29680 binder:29680_E I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.dragon.read/com.dragon.read.reader.ui.ReaderActivity, currPageName:com.dragon.read/com.dragon.read.pages.preview.normal.NormalPreviewImageActivity
+12-09 13:02:10.399 29680 binder:29680_E I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.dragon.read/com.dragon.read.reader.ui.ReaderActivity -> com.dragon.read/com.dragon.read.pages.preview.normal.NormalPreviewImageActivity
+12-09 13:02:10.399 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 13:02:10.399 29680 IO_task_159 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.pages.preview.normal.NormalPreviewImageActivity}
+12-09 13:02:10.400 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 13:02:10.400 29680 IO_task_159 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 13:02:10.400 29680 DefaultDispatcher-worker-2 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 13:02:12.090 29680 binder:29680_E I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.dragon.read/com.dragon.read.pages.preview.normal.NormalPreviewImageActivity, currPageName:com.dragon.read/com.dragon.read.reader.ui.ReaderActivity
+12-09 13:02:12.091 29680 binder:29680_E I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.dragon.read/com.dragon.read.pages.preview.normal.NormalPreviewImageActivity -> com.dragon.read/com.dragon.read.reader.ui.ReaderActivity
+12-09 13:02:12.091 29680 IO_task_159 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-09 13:02:12.091 29680 IO_task_159 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 13:02:12.091 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 13:02:12.091 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 13:02:12.091 29680 DefaultDispatcher-worker-2 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 13:12:52.239 29680 binder:29680_E I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.dragon.read/com.dragon.read.reader.ui.ReaderActivity, currPageName:com.dragon.read/com.dragon.read.pages.preview.normal.NormalPreviewImageActivity
+12-09 13:12:52.239 29680 binder:29680_E I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.dragon.read/com.dragon.read.reader.ui.ReaderActivity -> com.dragon.read/com.dragon.read.pages.preview.normal.NormalPreviewImageActivity
+12-09 13:12:52.239 29680 IO_task_160 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.pages.preview.normal.NormalPreviewImageActivity}
+12-09 13:12:52.239 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 13:12:52.239 29680 IO_task_160 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 13:12:52.239 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 13:12:52.240 29680 DefaultDispatcher-worker-2 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 13:12:54.233 29680 binder:29680_E I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.dragon.read/com.dragon.read.pages.preview.normal.NormalPreviewImageActivity, currPageName:com.dragon.read/com.dragon.read.reader.ui.ReaderActivity
+12-09 13:12:54.233 29680 binder:29680_E I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.dragon.read/com.dragon.read.pages.preview.normal.NormalPreviewImageActivity -> com.dragon.read/com.dragon.read.reader.ui.ReaderActivity
+12-09 13:12:54.233 29680 IO_task_160 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-09 13:12:54.233 29680 IO_task_160 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 13:12:54.233 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 13:12:54.234 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 13:12:54.234 29680 DefaultDispatcher-worker-2 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 13:22:22.171 29680 androidx.work-2 I VA_ResourceWorker: current upload time = 1796793742171
+12-09 13:54:26.700 29680 binder:29680_D I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.dragon.read/com.dragon.read.reader.ui.ReaderActivity, currPageName:com.dragon.read/com.dragon.read.pages.preview.PreviewImageActivity
+12-09 13:54:26.700 29680 binder:29680_D I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.dragon.read/com.dragon.read.reader.ui.ReaderActivity -> com.dragon.read/com.dragon.read.pages.preview.PreviewImageActivity
+12-09 13:54:26.701 29680 IO_task_164 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.pages.preview.PreviewImageActivity}
+12-09 13:54:26.701 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 13:54:26.701 29680 IO_task_164 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 13:54:26.701 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 13:54:26.701 29680 DefaultDispatcher-worker-6 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 13:54:35.345 29680 binder:29680_D I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.dragon.read/com.dragon.read.pages.preview.PreviewImageActivity, currPageName:com.dragon.read/com.dragon.read.reader.ui.ReaderActivity
+12-09 13:54:35.345 29680 IO_task_164 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-09 13:54:35.345 29680 IO_task_164 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 13:54:35.346 29680 binder:29680_D I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.dragon.read/com.dragon.read.pages.preview.PreviewImageActivity -> com.dragon.read/com.dragon.read.reader.ui.ReaderActivity
+12-09 13:54:35.346 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 13:54:35.346 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 13:54:35.346 29680 DefaultDispatcher-worker-6 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 13:56:49.622 29680 binder:29680_D I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.dragon.read/com.dragon.read.reader.ui.ReaderActivity, currPageName:com.dragon.read/com.dragon.read.pages.preview.normal.NormalPreviewImageActivity
+12-09 13:56:49.622 29680 binder:29680_D I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.dragon.read/com.dragon.read.reader.ui.ReaderActivity -> com.dragon.read/com.dragon.read.pages.preview.normal.NormalPreviewImageActivity
+12-09 13:56:49.623 29680 IO_task_165 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.pages.preview.normal.NormalPreviewImageActivity}
+12-09 13:56:49.623 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 13:56:49.623 29680 IO_task_165 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 13:56:49.623 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 13:56:49.623 29680 DefaultDispatcher-worker-2 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 13:56:52.905 29680 binder:29680_D I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.dragon.read/com.dragon.read.pages.preview.normal.NormalPreviewImageActivity, currPageName:com.dragon.read/com.dragon.read.reader.ui.ReaderActivity

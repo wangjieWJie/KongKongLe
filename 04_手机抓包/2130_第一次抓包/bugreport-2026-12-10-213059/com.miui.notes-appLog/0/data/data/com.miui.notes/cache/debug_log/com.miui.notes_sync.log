@@ -1,0 +1,356 @@
+2026-12-10 16:17:51,358 - [INFO::com.miui.notes:sync] - NotesSyncAdapter: start onPerformMiCloudSync
+2026-12-10 16:17:51,366 - [WARNING::com.miui.notes:sync] - NotesSyncAdapter: isCTAAccepted true
+2026-12-10 16:17:51,389 - [INFO::com.miui.notes:sync] - NotesSyncAdapter: pushType:2
+2026-12-10 16:17:51,407 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager downloadSort 
+2026-12-10 16:17:52,115 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager downloadSort localEtag 14213638901923904 serverEtag 14213638901923904 [14213638880231616,14121935344173344,5910518393733504,5883432691696000,13568927137071168,13568929798094848,5883432091451392,5883428511154304,12593786989772864,12582627526443072,5816703358992896,5816676810555840,5816660566278144,5816640727351328,12156703692292224,12150062143701184,11844271924510816,11804786236588224,11748355763011712,11693133518209120,5816639836651968,11540997319164032,11477143205642304,5816638569382304,5599720711782432,5598497823457312,11432015971483904,11712738854437056,11325668843389152,11226618350993600,5912206879818112,11138948404871296,11068407136977152,11028760169480448,11025710144946304,10977956284530944,10872052390887520,10696892340764960,10459526403260672,10431996062794144,10428786730008800,10175031768187200,10077983956861440,10026488448942336,10012217264374368,10009581111214336,9998300037251168,9966694992380128,9896396879953952,9547778791768512,9529074998706528,9513092242341888,9505481668165824,9474895893692416,9417481153347840,9387367485735136,9371934907498976,9347607143579872,9275373726728288,9265442440020032,9171524665802944,9168192959676960,9165822875599200,9092408139055296,9087574326903200,8947345919836160,8718678766387552,8130056380285344,8271117720486016,8159178161651840,8136444205137952,8059584458063904,7955628327436672,7934725758648672,7932604138389664,7747240646934688,7706003043647872,7699526363709952,7489772271567008,7453666023702624,7407076698554496,7394476690243616,7072495291924513,7270309388550176,7268663383884160,7208279901405440,5855159975739776]
+2026-12-10 16:17:52,531 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager downloadtrue 2 {"obj":"CwABAAAAETE0NjgxODA2Mjk3NzU5OTM3CwACAAAARkZnQVd3SU9BMHVhZmxoTVdBQllBRmdBV0FDSW0zcUt6X2hNQ3lBRWNFaFlBSEJVQUZnQVNGZ0FBRmdBVkFCWUFGUUFBQUECAAMAAA=="} false
+2026-12-10 16:17:52,536 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6238825466232832 syncTag:14682047669075968 content size:10
+2026-12-10 16:17:52,543 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 16:17:52,543 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 16:17:52,564 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6258918309363712 syncTag:14682047682969600 content size:122
+2026-12-10 16:17:52,568 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 16:17:52,569 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 16:17:52,605 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update size:23
+2026-12-10 16:17:52,606 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:13
+2026-12-10 16:17:52,609 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 13 syncId 5598497823457312 eTag 14681567626596352
+2026-12-10 16:17:53,209 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:2
+2026-12-10 16:17:53,212 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 2 syncId 5599720711782432 eTag 14681567645929600
+2026-12-10 16:17:53,494 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:10
+2026-12-10 16:17:53,496 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 10 syncId 5816639836651968 eTag 14681567669391488
+2026-12-10 16:17:54,762 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:6
+2026-12-10 16:17:54,763 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 6 syncId 5816640727351328 eTag 14681567692197920
+2026-12-10 16:17:55,035 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:8
+2026-12-10 16:17:55,037 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 8 syncId 5816660566278144 eTag 14681567711527296
+2026-12-10 16:17:55,294 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:173
+2026-12-10 16:17:55,296 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 173 syncId 5855159975739776 eTag 14681567730597888
+2026-12-10 16:17:55,572 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:3
+2026-12-10 16:17:55,574 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 3 syncId 5883428511154304 eTag 14681567750258752
+2026-12-10 16:17:55,853 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:3
+2026-12-10 16:17:55,855 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 3 syncId 5883432091451392 eTag 14681567770640448
+2026-12-10 16:17:56,117 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:2
+2026-12-10 16:17:56,119 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 2 syncId 5883432691696000 eTag 14681567785976192
+2026-12-10 16:17:56,412 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:158
+2026-12-10 16:17:56,415 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 158 syncId 5912206879818112 eTag 14681567800852832
+2026-12-10 16:17:56,720 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:799
+2026-12-10 16:17:56,723 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 799 syncId 5935742554145216 eTag 14681567820251136
+2026-12-10 16:17:57,036 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:6
+2026-12-10 16:17:57,038 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 6 syncId 5935796014088672 eTag 14681567837618528
+2026-12-10 16:17:57,389 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:2
+2026-12-10 16:17:57,391 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 2 syncId 5935852965790048 eTag 14681567859638464
+2026-12-10 16:17:57,691 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:38
+2026-12-10 16:17:57,693 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 38 syncId 5961396527169952 eTag 14681567881199616
+2026-12-10 16:17:57,994 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:125
+2026-12-10 16:17:57,996 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 125 syncId 5961395824754784 eTag 14681567895945408
+2026-12-10 16:17:58,267 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:8
+2026-12-10 16:17:58,268 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 8 syncId 6030915742663104 eTag 14681567913246784
+2026-12-10 16:17:58,531 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:5
+2026-12-10 16:17:58,532 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 5 syncId 6042528832160192 eTag 14681567934546208
+2026-12-10 16:17:58,799 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:7
+2026-12-10 16:17:58,801 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 7 syncId 6088784662692192 eTag 14681567955583168
+2026-12-10 16:17:59,042 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:201
+2026-12-10 16:17:59,044 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 201 syncId 6109498352926720 eTag 14681567971442688
+2026-12-10 16:17:59,406 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:4
+2026-12-10 16:17:59,409 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 4 syncId 6115019762630784 eTag 14681568056246272
+2026-12-10 16:17:59,652 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:226
+2026-12-10 16:17:59,653 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 226 syncId 6159796539163104 eTag 14681568079052800
+2026-12-10 16:18:00,032 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:19
+2026-12-10 16:18:00,035 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 19 syncId 6190264017551649 eTag 14681568096092160
+2026-12-10 16:18:00,445 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:9
+2026-12-10 16:18:00,447 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 9 syncId 6193619414679840 eTag 14681568113394048
+2026-12-10 16:18:00,701 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager uploadSort 
+2026-12-10 16:18:04,299 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager  uploadSort SuccessserverEtag 14213638901923904 isConflict false [14213638880231616,14121935344173344,5910518393733504,5883432691696000,13568927137071168,13568929798094848,5883432091451392,5883428511154304,12593786989772864,12582627526443072,5816703358992896,5816676810555840,5816660566278144,5816640727351328,12156703692292224,12150062143701184,11844271924510816,11804786236588224,11748355763011712,11693133518209120,5816639836651968,11540997319164032,11477143205642304,5816638569382304,5599720711782432,5598497823457312,11432015971483904,11712738854437056,11325668843389152,11226618350993600,5912206879818112,11138948404871296,11068407136977152,11028760169480448,11025710144946304,10977956284530944,10872052390887520,10696892340764960,10459526403260672,10431996062794144,10428786730008800,10175031768187200,10077983956861440,10026488448942336,10012217264374368,10009581111214336,9998300037251168,9966694992380128,9896396879953952,9547778791768512,9529074998706528,9513092242341888,9505481668165824,9474895893692416,9417481153347840,9387367485735136,9371934907498976,9347607143579872,9275373726728288,9265442440020032,9171524665802944,9168192959676960,9165822875599200,9092408139055296,9087574326903200,8947345919836160,8718678766387552,8130056380285344,8271117720486016,8159178161651840,8136444205137952,8059584458063904,7955628327436672,7934725758648672,7932604138389664,7747240646934688,7706003043647872,7699526363709952,7489772271567008,7453666023702624,7407076698554496,7394476690243616,7072495291924513,7270309388550176,7268663383884160,7208279901405440,5855159975739776]
+2026-12-10 16:18:04,301 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: updateMaxSort
+2026-12-10 16:18:04,309 - [INFO::com.miui.notes:sync] - AlarmReceiver: setupTodoAlarms: currentDate=1796890684309
+2026-12-10 17:17:53,802 - [INFO::com.miui.notes:sync] - NotesSyncAdapter: start onPerformMiCloudSync
+2026-12-10 17:17:53,816 - [WARNING::com.miui.notes:sync] - NotesSyncAdapter: isCTAAccepted true
+2026-12-10 17:17:53,825 - [INFO::com.miui.notes:sync] - NotesSyncAdapter: pushType:2
+2026-12-10 17:17:53,835 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager downloadSort 
+2026-12-10 17:17:54,539 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager downloadSort localEtag 14213638901923904 serverEtag 14213638901923904 [14213638880231616,14121935344173344,5910518393733504,5883432691696000,13568927137071168,13568929798094848,5883432091451392,5883428511154304,12593786989772864,12582627526443072,5816703358992896,5816676810555840,5816660566278144,5816640727351328,12156703692292224,12150062143701184,11844271924510816,11804786236588224,11748355763011712,11693133518209120,5816639836651968,11540997319164032,11477143205642304,5816638569382304,5599720711782432,5598497823457312,11432015971483904,11712738854437056,11325668843389152,11226618350993600,5912206879818112,11138948404871296,11068407136977152,11028760169480448,11025710144946304,10977956284530944,10872052390887520,10696892340764960,10459526403260672,10431996062794144,10428786730008800,10175031768187200,10077983956861440,10026488448942336,10012217264374368,10009581111214336,9998300037251168,9966694992380128,9896396879953952,9547778791768512,9529074998706528,9513092242341888,9505481668165824,9474895893692416,9417481153347840,9387367485735136,9371934907498976,9347607143579872,9275373726728288,9265442440020032,9171524665802944,9168192959676960,9165822875599200,9092408139055296,9087574326903200,8947345919836160,8718678766387552,8130056380285344,8271117720486016,8159178161651840,8136444205137952,8059584458063904,7955628327436672,7934725758648672,7932604138389664,7747240646934688,7706003043647872,7699526363709952,7489772271567008,7453666023702624,7407076698554496,7394476690243616,7072495291924513,7270309388550176,7268663383884160,7208279901405440,5855159975739776]
+2026-12-10 17:17:55,154 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager downloadtrue 23 {"obj":"CwABAAAAETE0NjgyMDQ3NjgyOTY5NjAxCwACAAAARkZnQVd3SU9BMHVhZmxoTVdBQllBRmdBV0FDSW0zcUt6X2hNQ3lBRWNFaFlBSEJVQUZnQVNGZ0FBRmdBVkFCWUFGUUFBQUECAAMAAA=="} false
+2026-12-10 17:17:55,163 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5598497823457312 syncTag:14682286464897088 content size:13
+2026-12-10 17:17:55,168 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 17:17:55,168 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 17:17:55,177 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5599720711782432 syncTag:14682286484033664 content size:2
+2026-12-10 17:17:55,182 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 17:17:55,182 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 17:17:55,193 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5816639836651968 syncTag:14682286566215680 content size:10
+2026-12-10 17:17:55,198 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 17:17:55,198 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 17:17:55,208 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5816640727351328 syncTag:14682286584565760 content size:6
+2026-12-10 17:17:55,212 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 17:17:55,212 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 17:17:55,220 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5816660566278144 syncTag:14682286601801760 content size:8
+2026-12-10 17:17:55,224 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 17:17:55,225 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 17:17:55,232 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5855159975739776 syncTag:14682286619758592 content size:173
+2026-12-10 17:17:55,236 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 17:17:55,237 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 17:17:55,244 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5883428511154304 syncTag:14682286637977664 content size:3
+2026-12-10 17:17:55,249 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 17:17:55,250 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 17:17:55,259 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5883432091451392 syncTag:14682286655475776 content size:3
+2026-12-10 17:17:55,264 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 17:17:55,264 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 17:17:55,276 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5883432691696000 syncTag:14682286674481216 content size:2
+2026-12-10 17:17:55,281 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 17:17:55,281 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 17:17:55,290 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5912206879818112 syncTag:14682286695256096 content size:158
+2026-12-10 17:17:55,296 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 17:17:55,297 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 17:17:55,306 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5935742554145216 syncTag:14682286713802880 content size:799
+2026-12-10 17:17:55,310 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 17:17:55,311 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 17:17:55,319 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5935796014088672 syncTag:14682286738903072 content size:6
+2026-12-10 17:17:55,323 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 17:17:55,323 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 17:17:55,331 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5935852965790048 syncTag:14682286756597792 content size:2
+2026-12-10 17:17:55,335 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 17:17:55,335 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 17:17:55,344 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5961396527169952 syncTag:14682286778552384 content size:38
+2026-12-10 17:17:55,348 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 17:17:55,349 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 17:17:55,358 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5961395824754784 syncTag:14682286796968000 content size:125
+2026-12-10 17:17:55,363 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 17:17:55,363 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 17:17:55,372 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6030915742663104 syncTag:14682286814269473 content size:8
+2026-12-10 17:17:55,377 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 17:17:55,377 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 17:17:55,387 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6042528832160192 syncTag:14682286831439872 content size:5
+2026-12-10 17:17:55,391 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 17:17:55,392 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 17:17:55,402 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6088784662692192 syncTag:14682286847561728 content size:7
+2026-12-10 17:17:55,407 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 17:17:55,407 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 17:17:55,415 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6109498352926720 syncTag:14682286870564864 content size:201
+2026-12-10 17:17:55,420 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 17:17:55,420 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 17:17:55,428 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6115019762630784 syncTag:14682286887211008 content size:4
+2026-12-10 17:17:55,432 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 17:17:55,433 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 17:17:55,441 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6159796539163104 syncTag:14682286909231232 content size:226
+2026-12-10 17:17:55,446 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 17:17:55,446 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 17:17:55,454 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6190264017551649 syncTag:14682286935445536 content size:19
+2026-12-10 17:17:55,459 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 17:17:55,460 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 17:17:55,468 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6193619414679840 syncTag:14682286956154880 content size:9
+2026-12-10 17:17:55,473 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 17:17:55,473 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 17:17:55,508 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update size:4
+2026-12-10 17:17:55,509 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:7
+2026-12-10 17:17:55,511 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 7 syncId 5816703358992896 eTag 14681806245986656
+2026-12-10 17:17:55,741 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:3
+2026-12-10 17:17:55,743 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 3 syncId 6190260748485216 eTag 14681806260928704
+2026-12-10 17:17:55,959 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:164
+2026-12-10 17:17:55,960 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 164 syncId 6223969103250048 eTag 14681806277116256
+2026-12-10 17:17:56,159 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:332
+2026-12-10 17:17:56,161 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 332 syncId 6232985285099552 eTag 14681806297759936
+2026-12-10 17:17:56,400 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager uploadSort 
+2026-12-10 17:17:56,658 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager  uploadSort SuccessserverEtag 14213638901923904 isConflict false [14213638880231616,14121935344173344,5910518393733504,5883432691696000,13568927137071168,13568929798094848,5883432091451392,5883428511154304,12593786989772864,12582627526443072,5816703358992896,5816676810555840,5816660566278144,5816640727351328,12156703692292224,12150062143701184,11844271924510816,11804786236588224,11748355763011712,11693133518209120,5816639836651968,11540997319164032,11477143205642304,5816638569382304,5599720711782432,5598497823457312,11432015971483904,11712738854437056,11325668843389152,11226618350993600,5912206879818112,11138948404871296,11068407136977152,11028760169480448,11025710144946304,10977956284530944,10872052390887520,10696892340764960,10459526403260672,10431996062794144,10428786730008800,10175031768187200,10077983956861440,10026488448942336,10012217264374368,10009581111214336,9998300037251168,9966694992380128,9896396879953952,9547778791768512,9529074998706528,9513092242341888,9505481668165824,9474895893692416,9417481153347840,9387367485735136,9371934907498976,9347607143579872,9275373726728288,9265442440020032,9171524665802944,9168192959676960,9165822875599200,9092408139055296,9087574326903200,8947345919836160,8718678766387552,8130056380285344,8271117720486016,8159178161651840,8136444205137952,8059584458063904,7955628327436672,7934725758648672,7932604138389664,7747240646934688,7706003043647872,7699526363709952,7489772271567008,7453666023702624,7407076698554496,7394476690243616,7072495291924513,7270309388550176,7268663383884160,7208279901405440,5855159975739776]
+2026-12-10 17:17:56,658 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: updateMaxSort
+2026-12-10 17:17:56,672 - [INFO::com.miui.notes:sync] - AlarmReceiver: setupTodoAlarms: currentDate=1796894276672
+2026-12-10 18:19:36,721 - [INFO::com.miui.notes:sync] - NotesSyncAdapter: start onPerformMiCloudSync
+2026-12-10 18:19:36,734 - [WARNING::com.miui.notes:sync] - NotesSyncAdapter: isCTAAccepted true
+2026-12-10 18:19:36,744 - [INFO::com.miui.notes:sync] - NotesSyncAdapter: pushType:2
+2026-12-10 18:19:36,750 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager downloadSort 
+2026-12-10 18:19:37,739 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager downloadSort localEtag 14213638901923904 serverEtag 14213638901923904 [14213638880231616,14121935344173344,5910518393733504,5883432691696000,13568927137071168,13568929798094848,5883432091451392,5883428511154304,12593786989772864,12582627526443072,5816703358992896,5816676810555840,5816660566278144,5816640727351328,12156703692292224,12150062143701184,11844271924510816,11804786236588224,11748355763011712,11693133518209120,5816639836651968,11540997319164032,11477143205642304,5816638569382304,5599720711782432,5598497823457312,11432015971483904,11712738854437056,11325668843389152,11226618350993600,5912206879818112,11138948404871296,11068407136977152,11028760169480448,11025710144946304,10977956284530944,10872052390887520,10696892340764960,10459526403260672,10431996062794144,10428786730008800,10175031768187200,10077983956861440,10026488448942336,10012217264374368,10009581111214336,9998300037251168,9966694992380128,9896396879953952,9547778791768512,9529074998706528,9513092242341888,9505481668165824,9474895893692416,9417481153347840,9387367485735136,9371934907498976,9347607143579872,9275373726728288,9265442440020032,9171524665802944,9168192959676960,9165822875599200,9092408139055296,9087574326903200,8947345919836160,8718678766387552,8130056380285344,8271117720486016,8159178161651840,8136444205137952,8059584458063904,7955628327436672,7934725758648672,7932604138389664,7747240646934688,7706003043647872,7699526363709952,7489772271567008,7453666023702624,7407076698554496,7394476690243616,7072495291924513,7270309388550176,7268663383884160,7208279901405440,5855159975739776]
+2026-12-10 18:19:38,345 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager downloadtrue 4 {"obj":"CwABAAAAETE0NjgyMjg2OTU2MTU0ODgxCwACAAAARkZnQVd3SU9BMHVhZmxoTVdBQllBRmdBV0FDSW0zcUt6X2hNQ3lBRWNFaFlBSEJVQUZnQVNGZ0FBRmdBVkFCWUFGUUFBQUECAAMAAA=="} false
+2026-12-10 18:19:38,356 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5816703358992896 syncTag:14682522560758144 content size:7
+2026-12-10 18:19:38,364 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 18:19:38,365 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 18:19:38,374 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6190260748485216 syncTag:14682522575634784 content size:3
+2026-12-10 18:19:38,381 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 18:19:38,381 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 18:19:38,390 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6223969103250048 syncTag:14682522588742016 content size:164
+2026-12-10 18:19:38,395 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 18:19:38,395 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 18:19:38,403 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6232985285099552 syncTag:14682522601259360 content size:332
+2026-12-10 18:19:38,409 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 18:19:38,409 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 18:19:38,443 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update size:2
+2026-12-10 18:19:38,443 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:10
+2026-12-10 18:19:38,445 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 10 syncId 6238825466232832 eTag 14682047669075968
+2026-12-10 18:19:38,695 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:122
+2026-12-10 18:19:38,696 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 122 syncId 6258918309363712 eTag 14682047682969600
+2026-12-10 18:19:38,924 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager uploadSort 
+2026-12-10 18:19:39,244 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager  uploadSort SuccessserverEtag 14213638901923904 isConflict false [14213638880231616,14121935344173344,5910518393733504,5883432691696000,13568927137071168,13568929798094848,5883432091451392,5883428511154304,12593786989772864,12582627526443072,5816703358992896,5816676810555840,5816660566278144,5816640727351328,12156703692292224,12150062143701184,11844271924510816,11804786236588224,11748355763011712,11693133518209120,5816639836651968,11540997319164032,11477143205642304,5816638569382304,5599720711782432,5598497823457312,11432015971483904,11712738854437056,11325668843389152,11226618350993600,5912206879818112,11138948404871296,11068407136977152,11028760169480448,11025710144946304,10977956284530944,10872052390887520,10696892340764960,10459526403260672,10431996062794144,10428786730008800,10175031768187200,10077983956861440,10026488448942336,10012217264374368,10009581111214336,9998300037251168,9966694992380128,9896396879953952,9547778791768512,9529074998706528,9513092242341888,9505481668165824,9474895893692416,9417481153347840,9387367485735136,9371934907498976,9347607143579872,9275373726728288,9265442440020032,9171524665802944,9168192959676960,9165822875599200,9092408139055296,9087574326903200,8947345919836160,8718678766387552,8130056380285344,8271117720486016,8159178161651840,8136444205137952,8059584458063904,7955628327436672,7934725758648672,7932604138389664,7747240646934688,7706003043647872,7699526363709952,7489772271567008,7453666023702624,7407076698554496,7394476690243616,7072495291924513,7270309388550176,7268663383884160,7208279901405440,5855159975739776]
+2026-12-10 18:19:39,245 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: updateMaxSort
+2026-12-10 18:19:39,255 - [INFO::com.miui.notes:sync] - AlarmReceiver: setupTodoAlarms: currentDate=1796897979254
+2026-12-10 19:20:49,952 - [INFO::com.miui.notes:sync] - NotesSyncAdapter: start onPerformMiCloudSync
+2026-12-10 19:20:49,958 - [WARNING::com.miui.notes:sync] - NotesSyncAdapter: isCTAAccepted true
+2026-12-10 19:20:49,966 - [INFO::com.miui.notes:sync] - NotesSyncAdapter: pushType:2
+2026-12-10 19:20:49,983 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager downloadSort 
+2026-12-10 19:20:50,642 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager downloadSort localEtag 14213638901923904 serverEtag 14213638901923904 [14213638880231616,14121935344173344,5910518393733504,5883432691696000,13568927137071168,13568929798094848,5883432091451392,5883428511154304,12593786989772864,12582627526443072,5816703358992896,5816676810555840,5816660566278144,5816640727351328,12156703692292224,12150062143701184,11844271924510816,11804786236588224,11748355763011712,11693133518209120,5816639836651968,11540997319164032,11477143205642304,5816638569382304,5599720711782432,5598497823457312,11432015971483904,11712738854437056,11325668843389152,11226618350993600,5912206879818112,11138948404871296,11068407136977152,11028760169480448,11025710144946304,10977956284530944,10872052390887520,10696892340764960,10459526403260672,10431996062794144,10428786730008800,10175031768187200,10077983956861440,10026488448942336,10012217264374368,10009581111214336,9998300037251168,9966694992380128,9896396879953952,9547778791768512,9529074998706528,9513092242341888,9505481668165824,9474895893692416,9417481153347840,9387367485735136,9371934907498976,9347607143579872,9275373726728288,9265442440020032,9171524665802944,9168192959676960,9165822875599200,9092408139055296,9087574326903200,8947345919836160,8718678766387552,8130056380285344,8271117720486016,8159178161651840,8136444205137952,8059584458063904,7955628327436672,7934725758648672,7932604138389664,7747240646934688,7706003043647872,7699526363709952,7489772271567008,7453666023702624,7407076698554496,7394476690243616,7072495291924513,7270309388550176,7268663383884160,7208279901405440,5855159975739776]
+2026-12-10 19:20:51,561 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager downloadtrue 2 {"obj":"CwABAAAAETE0NjgyNTIyNjAxMjU5MzYxCwACAAAARkZnQVd3SU9BMHVhZmxoTVdBQllBRmdBV0FDSW0zcUt6X2hNQ3lBRWNFaFlBSEJVQUZnQVNGZ0FBRmdBVkFCWUFGUUFBQUECAAMAAA=="} false
+2026-12-10 19:20:51,563 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6238825466232832 syncTag:14682765236699328 content size:10
+2026-12-10 19:20:51,567 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 19:20:51,568 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 19:20:51,578 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6258918309363712 syncTag:14682765252493376 content size:122
+2026-12-10 19:20:51,583 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 19:20:51,583 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 19:20:51,613 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update size:23
+2026-12-10 19:20:51,613 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:13
+2026-12-10 19:20:51,615 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 13 syncId 5598497823457312 eTag 14682286464897088
+2026-12-10 19:20:52,190 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:2
+2026-12-10 19:20:52,192 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 2 syncId 5599720711782432 eTag 14682286484033664
+2026-12-10 19:20:52,464 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:10
+2026-12-10 19:20:52,465 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 10 syncId 5816639836651968 eTag 14682286566215680
+2026-12-10 19:20:52,719 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:6
+2026-12-10 19:20:52,721 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 6 syncId 5816640727351328 eTag 14682286584565760
+2026-12-10 19:20:52,936 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:8
+2026-12-10 19:20:52,937 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 8 syncId 5816660566278144 eTag 14682286601801760
+2026-12-10 19:20:53,157 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:173
+2026-12-10 19:20:53,159 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 173 syncId 5855159975739776 eTag 14682286619758592
+2026-12-10 19:20:53,415 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:3
+2026-12-10 19:20:53,416 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 3 syncId 5883428511154304 eTag 14682286637977664
+2026-12-10 19:20:53,756 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:3
+2026-12-10 19:20:53,758 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 3 syncId 5883432091451392 eTag 14682286655475776
+2026-12-10 19:20:54,059 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:2
+2026-12-10 19:20:54,061 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 2 syncId 5883432691696000 eTag 14682286674481216
+2026-12-10 19:20:54,364 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:158
+2026-12-10 19:20:54,366 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 158 syncId 5912206879818112 eTag 14682286695256096
+2026-12-10 19:20:54,640 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:799
+2026-12-10 19:20:54,641 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 799 syncId 5935742554145216 eTag 14682286713802880
+2026-12-10 19:20:54,951 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:6
+2026-12-10 19:20:54,953 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 6 syncId 5935796014088672 eTag 14682286738903072
+2026-12-10 19:20:55,419 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:2
+2026-12-10 19:20:55,421 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 2 syncId 5935852965790048 eTag 14682286756597792
+2026-12-10 19:20:55,668 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:38
+2026-12-10 19:20:55,669 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 38 syncId 5961396527169952 eTag 14682286778552384
+2026-12-10 19:20:55,866 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:125
+2026-12-10 19:20:55,869 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 125 syncId 5961395824754784 eTag 14682286796968000
+2026-12-10 19:20:56,138 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:8
+2026-12-10 19:20:56,139 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 8 syncId 6030915742663104 eTag 14682286814269473
+2026-12-10 19:20:56,372 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:5
+2026-12-10 19:20:56,373 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 5 syncId 6042528832160192 eTag 14682286831439872
+2026-12-10 19:20:56,638 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:7
+2026-12-10 19:20:56,640 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 7 syncId 6088784662692192 eTag 14682286847561728
+2026-12-10 19:20:56,924 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:201
+2026-12-10 19:20:56,926 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 201 syncId 6109498352926720 eTag 14682286870564864
+2026-12-10 19:20:57,260 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:4
+2026-12-10 19:20:57,261 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 4 syncId 6115019762630784 eTag 14682286887211008
+2026-12-10 19:20:57,560 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:226
+2026-12-10 19:20:57,561 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 226 syncId 6159796539163104 eTag 14682286909231232
+2026-12-10 19:20:57,812 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:19
+2026-12-10 19:20:57,813 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 19 syncId 6190264017551649 eTag 14682286935445536
+2026-12-10 19:20:58,105 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:9
+2026-12-10 19:20:58,107 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 9 syncId 6193619414679840 eTag 14682286956154880
+2026-12-10 19:20:58,285 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager uploadSort 
+2026-12-10 19:20:58,525 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager  uploadSort SuccessserverEtag 14213638901923904 isConflict false [14213638880231616,14121935344173344,5910518393733504,5883432691696000,13568927137071168,13568929798094848,5883432091451392,5883428511154304,12593786989772864,12582627526443072,5816703358992896,5816676810555840,5816660566278144,5816640727351328,12156703692292224,12150062143701184,11844271924510816,11804786236588224,11748355763011712,11693133518209120,5816639836651968,11540997319164032,11477143205642304,5816638569382304,5599720711782432,5598497823457312,11432015971483904,11712738854437056,11325668843389152,11226618350993600,5912206879818112,11138948404871296,11068407136977152,11028760169480448,11025710144946304,10977956284530944,10872052390887520,10696892340764960,10459526403260672,10431996062794144,10428786730008800,10175031768187200,10077983956861440,10026488448942336,10012217264374368,10009581111214336,9998300037251168,9966694992380128,9896396879953952,9547778791768512,9529074998706528,9513092242341888,9505481668165824,9474895893692416,9417481153347840,9387367485735136,9371934907498976,9347607143579872,9275373726728288,9265442440020032,9171524665802944,9168192959676960,9165822875599200,9092408139055296,9087574326903200,8947345919836160,8718678766387552,8130056380285344,8271117720486016,8159178161651840,8136444205137952,8059584458063904,7955628327436672,7934725758648672,7932604138389664,7747240646934688,7706003043647872,7699526363709952,7489772271567008,7453666023702624,7407076698554496,7394476690243616,7072495291924513,7270309388550176,7268663383884160,7208279901405440,5855159975739776]
+2026-12-10 19:20:58,526 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: updateMaxSort
+2026-12-10 19:20:58,536 - [INFO::com.miui.notes:sync] - AlarmReceiver: setupTodoAlarms: currentDate=1796901658536
+2026-12-10 20:20:41,266 - [INFO::com.miui.notes:sync] - NotesSyncAdapter: start onPerformMiCloudSync
+2026-12-10 20:20:41,283 - [WARNING::com.miui.notes:sync] - NotesSyncAdapter: isCTAAccepted true
+2026-12-10 20:20:41,335 - [INFO::com.miui.notes:sync] - NotesSyncAdapter: pushType:2
+2026-12-10 20:20:41,363 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager downloadSort 
+2026-12-10 20:20:41,725 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager downloadSort localEtag 14213638901923904 serverEtag 14213638901923904 [14213638880231616,14121935344173344,5910518393733504,5883432691696000,13568927137071168,13568929798094848,5883432091451392,5883428511154304,12593786989772864,12582627526443072,5816703358992896,5816676810555840,5816660566278144,5816640727351328,12156703692292224,12150062143701184,11844271924510816,11804786236588224,11748355763011712,11693133518209120,5816639836651968,11540997319164032,11477143205642304,5816638569382304,5599720711782432,5598497823457312,11432015971483904,11712738854437056,11325668843389152,11226618350993600,5912206879818112,11138948404871296,11068407136977152,11028760169480448,11025710144946304,10977956284530944,10872052390887520,10696892340764960,10459526403260672,10431996062794144,10428786730008800,10175031768187200,10077983956861440,10026488448942336,10012217264374368,10009581111214336,9998300037251168,9966694992380128,9896396879953952,9547778791768512,9529074998706528,9513092242341888,9505481668165824,9474895893692416,9417481153347840,9387367485735136,9371934907498976,9347607143579872,9275373726728288,9265442440020032,9171524665802944,9168192959676960,9165822875599200,9092408139055296,9087574326903200,8947345919836160,8718678766387552,8130056380285344,8271117720486016,8159178161651840,8136444205137952,8059584458063904,7955628327436672,7934725758648672,7932604138389664,7747240646934688,7706003043647872,7699526363709952,7489772271567008,7453666023702624,7407076698554496,7394476690243616,7072495291924513,7270309388550176,7268663383884160,7208279901405440,5855159975739776]
+2026-12-10 20:20:42,425 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager downloadtrue 23 {"obj":"CwABAAAAETE0NjgyNzY1MjUyNDkzMzc3CwACAAAARkZnQVd3SU9BMHVhZmxoTVdBQllBRmdBV0FDSW0zcUt6X2hNQ3lBRWNFaFlBSEJVQUZnQVNGZ0FBRmdBVkFCWUFGUUFBQUECAAMAAA=="} false
+2026-12-10 20:20:42,428 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5598497823457312 syncTag:14683005983523008 content size:13
+2026-12-10 20:20:42,431 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 20:20:42,431 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 20:20:42,437 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5599720711782432 syncTag:14683006002266496 content size:2
+2026-12-10 20:20:42,439 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 20:20:42,439 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 20:20:42,443 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5816639836651968 syncTag:14683006018912448 content size:10
+2026-12-10 20:20:42,444 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 20:20:42,444 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 20:20:42,448 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5816640727351328 syncTag:14683006032085184 content size:6
+2026-12-10 20:20:42,450 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 20:20:42,450 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 20:20:42,455 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5816660566278144 syncTag:14683006047355168 content size:8
+2026-12-10 20:20:42,458 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 20:20:42,458 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 20:20:42,464 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5855159975739776 syncTag:14683006064460128 content size:173
+2026-12-10 20:20:42,466 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 20:20:42,466 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 20:20:42,473 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5883428511154304 syncTag:14683006086545792 content size:3
+2026-12-10 20:20:42,475 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 20:20:42,475 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 20:20:42,481 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5883432091451392 syncTag:14683006103257088 content size:3
+2026-12-10 20:20:42,484 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 20:20:42,484 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 20:20:42,490 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5883432691696000 syncTag:14683006123966464 content size:2
+2026-12-10 20:20:42,494 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 20:20:42,494 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 20:20:42,499 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5912206879818112 syncTag:14683006143954945 content size:158
+2026-12-10 20:20:42,502 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 20:20:42,502 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 20:20:42,509 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5935742554145216 syncTag:14683006165123264 content size:799
+2026-12-10 20:20:42,512 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 20:20:42,512 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 20:20:42,520 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5935796014088672 syncTag:14683006194221440 content size:6
+2026-12-10 20:20:42,524 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 20:20:42,524 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 20:20:42,532 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5935852965790048 syncTag:14683006210933088 content size:2
+2026-12-10 20:20:42,535 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 20:20:42,536 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 20:20:42,544 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5961396527169952 syncTag:14683006224957440 content size:38
+2026-12-10 20:20:42,548 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 20:20:42,548 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 20:20:42,557 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5961395824754784 syncTag:14683006242193600 content size:125
+2026-12-10 20:20:42,563 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 20:20:42,563 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 20:20:42,575 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6030915742663104 syncTag:14683006257987648 content size:8
+2026-12-10 20:20:42,581 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 20:20:42,581 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 20:20:42,591 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6042528832160192 syncTag:14683006275158208 content size:5
+2026-12-10 20:20:42,594 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 20:20:42,594 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 20:20:42,606 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6088784662692192 syncTag:14683006294229280 content size:7
+2026-12-10 20:20:42,610 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 20:20:42,610 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 20:20:42,621 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6109498352926720 syncTag:14683006314348608 content size:201
+2026-12-10 20:20:42,627 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 20:20:42,627 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 20:20:42,640 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6115019762630784 syncTag:14683006334271872 content size:4
+2026-12-10 20:20:42,647 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 20:20:42,647 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 20:20:42,659 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6159796539163104 syncTag:14683006349803904 content size:226
+2026-12-10 20:20:42,664 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 20:20:42,664 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 20:20:42,675 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6190264017551649 syncTag:14683006366384128 content size:19
+2026-12-10 20:20:42,683 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 20:20:42,683 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 20:20:42,691 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6193619414679840 syncTag:14683006383882528 content size:9
+2026-12-10 20:20:42,694 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 20:20:42,694 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 20:20:42,733 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update size:4
+2026-12-10 20:20:42,733 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:7
+2026-12-10 20:20:42,736 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 7 syncId 5816703358992896 eTag 14682522560758144
+2026-12-10 20:20:43,080 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:3
+2026-12-10 20:20:43,081 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 3 syncId 6190260748485216 eTag 14682522575634784
+2026-12-10 20:20:43,316 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:164
+2026-12-10 20:20:43,318 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 164 syncId 6223969103250048 eTag 14682522588742016
+2026-12-10 20:20:43,630 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:332
+2026-12-10 20:20:43,631 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 332 syncId 6232985285099552 eTag 14682522601259360
+2026-12-10 20:20:44,061 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager uploadSort 
+2026-12-10 20:20:44,365 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager  uploadSort SuccessserverEtag 14213638901923904 isConflict false [14213638880231616,14121935344173344,5910518393733504,5883432691696000,13568927137071168,13568929798094848,5883432091451392,5883428511154304,12593786989772864,12582627526443072,5816703358992896,5816676810555840,5816660566278144,5816640727351328,12156703692292224,12150062143701184,11844271924510816,11804786236588224,11748355763011712,11693133518209120,5816639836651968,11540997319164032,11477143205642304,5816638569382304,5599720711782432,5598497823457312,11432015971483904,11712738854437056,11325668843389152,11226618350993600,5912206879818112,11138948404871296,11068407136977152,11028760169480448,11025710144946304,10977956284530944,10872052390887520,10696892340764960,10459526403260672,10431996062794144,10428786730008800,10175031768187200,10077983956861440,10026488448942336,10012217264374368,10009581111214336,9998300037251168,9966694992380128,9896396879953952,9547778791768512,9529074998706528,9513092242341888,9505481668165824,9474895893692416,9417481153347840,9387367485735136,9371934907498976,9347607143579872,9275373726728288,9265442440020032,9171524665802944,9168192959676960,9165822875599200,9092408139055296,9087574326903200,8947345919836160,8718678766387552,8130056380285344,8271117720486016,8159178161651840,8136444205137952,8059584458063904,7955628327436672,7934725758648672,7932604138389664,7747240646934688,7706003043647872,7699526363709952,7489772271567008,7453666023702624,7407076698554496,7394476690243616,7072495291924513,7270309388550176,7268663383884160,7208279901405440,5855159975739776]
+2026-12-10 20:20:44,366 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: updateMaxSort
+2026-12-10 20:20:44,390 - [INFO::com.miui.notes:sync] - AlarmReceiver: setupTodoAlarms: currentDate=1796905244389
+2026-12-10 21:21:10,611 - [INFO::com.miui.notes:sync] - NotesSyncAdapter: start onPerformMiCloudSync
+2026-12-10 21:21:10,617 - [WARNING::com.miui.notes:sync] - NotesSyncAdapter: isCTAAccepted true
+2026-12-10 21:21:10,636 - [INFO::com.miui.notes:sync] - NotesSyncAdapter: pushType:2
+2026-12-10 21:21:10,645 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager downloadSort 
+2026-12-10 21:21:11,139 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager downloadSort localEtag 14213638901923904 serverEtag 14213638901923904 [14213638880231616,14121935344173344,5910518393733504,5883432691696000,13568927137071168,13568929798094848,5883432091451392,5883428511154304,12593786989772864,12582627526443072,5816703358992896,5816676810555840,5816660566278144,5816640727351328,12156703692292224,12150062143701184,11844271924510816,11804786236588224,11748355763011712,11693133518209120,5816639836651968,11540997319164032,11477143205642304,5816638569382304,5599720711782432,5598497823457312,11432015971483904,11712738854437056,11325668843389152,11226618350993600,5912206879818112,11138948404871296,11068407136977152,11028760169480448,11025710144946304,10977956284530944,10872052390887520,10696892340764960,10459526403260672,10431996062794144,10428786730008800,10175031768187200,10077983956861440,10026488448942336,10012217264374368,10009581111214336,9998300037251168,9966694992380128,9896396879953952,9547778791768512,9529074998706528,9513092242341888,9505481668165824,9474895893692416,9417481153347840,9387367485735136,9371934907498976,9347607143579872,9275373726728288,9265442440020032,9171524665802944,9168192959676960,9165822875599200,9092408139055296,9087574326903200,8947345919836160,8718678766387552,8130056380285344,8271117720486016,8159178161651840,8136444205137952,8059584458063904,7955628327436672,7934725758648672,7932604138389664,7747240646934688,7706003043647872,7699526363709952,7489772271567008,7453666023702624,7407076698554496,7394476690243616,7072495291924513,7270309388550176,7268663383884160,7208279901405440,5855159975739776]
+2026-12-10 21:21:11,466 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager downloadtrue 4 {"obj":"CwABAAAAETE0NjgzMDA2MzgzODgyNTI5CwACAAAARkZnQVd3SU9BMHVhZmxoTVdBQllBRmdBV0FDSW0zcUt6X2hNQ3lBRWNFaFlBSEJVQUZnQVNGZ0FBRmdBVkFCWUFGUUFBQUECAAMAAA=="} false
+2026-12-10 21:21:11,470 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:5816703358992896 syncTag:14683241316159488 content size:7
+2026-12-10 21:21:11,474 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 21:21:11,474 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 21:21:11,484 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6190260748485216 syncTag:14683241332084768 content size:3
+2026-12-10 21:21:11,488 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 21:21:11,488 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 21:21:11,495 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6223969103250048 syncTag:14683241352531968 content size:164
+2026-12-10 21:21:11,498 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 21:21:11,498 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 21:21:11,504 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager download SyncId:6232985285099552 syncTag:14683241374617664 content size:332
+2026-12-10 21:21:11,506 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager saveServerToLocal  has syncId and LocalStatus is not JUST_SORT
+2026-12-10 21:21:11,506 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager No use local 
+2026-12-10 21:21:11,531 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update size:2
+2026-12-10 21:21:11,532 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:10
+2026-12-10 21:21:11,535 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 10 syncId 6238825466232832 eTag 14682765236699328
+2026-12-10 21:21:11,852 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: update getLocalStatus 2 content:122
+2026-12-10 21:21:11,854 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager newUpdateOp 122 syncId 6258918309363712 eTag 14682765252493376
+2026-12-10 21:21:12,153 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager uploadSort 
+2026-12-10 21:21:12,397 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: TodoSyncManager  uploadSort SuccessserverEtag 14213638901923904 isConflict false [14213638880231616,14121935344173344,5910518393733504,5883432691696000,13568927137071168,13568929798094848,5883432091451392,5883428511154304,12593786989772864,12582627526443072,5816703358992896,5816676810555840,5816660566278144,5816640727351328,12156703692292224,12150062143701184,11844271924510816,11804786236588224,11748355763011712,11693133518209120,5816639836651968,11540997319164032,11477143205642304,5816638569382304,5599720711782432,5598497823457312,11432015971483904,11712738854437056,11325668843389152,11226618350993600,5912206879818112,11138948404871296,11068407136977152,11028760169480448,11025710144946304,10977956284530944,10872052390887520,10696892340764960,10459526403260672,10431996062794144,10428786730008800,10175031768187200,10077983956861440,10026488448942336,10012217264374368,10009581111214336,9998300037251168,9966694992380128,9896396879953952,9547778791768512,9529074998706528,9513092242341888,9505481668165824,9474895893692416,9417481153347840,9387367485735136,9371934907498976,9347607143579872,9275373726728288,9265442440020032,9171524665802944,9168192959676960,9165822875599200,9092408139055296,9087574326903200,8947345919836160,8718678766387552,8130056380285344,8271117720486016,8159178161651840,8136444205137952,8059584458063904,7955628327436672,7934725758648672,7932604138389664,7747240646934688,7706003043647872,7699526363709952,7489772271567008,7453666023702624,7407076698554496,7394476690243616,7072495291924513,7270309388550176,7268663383884160,7208279901405440,5855159975739776]
+2026-12-10 21:21:12,397 - [INFO::com.miui.notes:sync] - CloudDebug：TodoSyncManager: updateMaxSort
+2026-12-10 21:21:12,404 - [INFO::com.miui.notes:sync] - AlarmReceiver: setupTodoAlarms: currentDate=1796908872404

@@ -1,0 +1,139 @@
+----- dumping pid: 15224 at 2020472391
+libdebuggerd_client: failed to read "/proc/15224/task/582/wchan": No such file or directory
+libdebuggerd_client: failed to read "/proc/15224/task/772/wchan": No such file or directory
+libdebuggerd_client: failed to read "/proc/15224/task/773/wchan": No such file or directory
+libdebuggerd_client: failed to read "/proc/15224/task/780/wchan": No such file or directory
+libdebuggerd_client: failed to read status response from tombstoned: timeout reached?
+
+----- Waiting Channels: pid 15224 at 2026-12-10 17:17:40.360517273+0800 -----
+Cmd line: com.jingdong.app.mall:widgetProcess
+
+sysTid=15224     state=R    0
+sysTid=15231     state=S    do_sigtimedwait
+sysTid=15232     state=S    pipe_read
+sysTid=15234     state=S    futex_wait_queue_me
+sysTid=15236     state=S    futex_wait_queue_me
+sysTid=15239     state=S    futex_wait_queue_me
+sysTid=15240     state=S    futex_wait_queue_me
+sysTid=15241     state=S    futex_wait_queue_me
+sysTid=15242     state=S    futex_wait_queue_me
+sysTid=15243     state=S    futex_wait_queue_me
+sysTid=15244     state=S    binder_wait_for_work
+sysTid=15247     state=S    binder_wait_for_work
+sysTid=15248     state=R    0
+sysTid=15268     state=S    futex_wait_queue_me
+sysTid=15276     state=S    do_epoll_wait
+sysTid=15279     state=R    0
+sysTid=15280     state=R    0
+sysTid=15301     state=R    0
+sysTid=15320     state=S    do_epoll_wait
+sysTid=15321     state=S    eventfd_read
+sysTid=15329     state=S    futex_wait_queue_me
+sysTid=15355     state=S    do_epoll_wait
+sysTid=15376     state=S    do_epoll_wait
+sysTid=15380     state=S    futex_wait_queue_me
+sysTid=15381     state=R    0
+sysTid=15382     state=S    futex_wait_queue_me
+sysTid=15383     state=S    futex_wait_queue_me
+sysTid=15388     state=S    futex_wait_queue_me
+sysTid=15446     state=S    futex_wait_queue_me
+sysTid=15447     state=S    do_epoll_wait
+sysTid=15448     state=S    futex_wait_queue_me
+sysTid=15449     state=S    futex_wait_queue_me
+sysTid=15450     state=S    futex_wait_queue_me
+sysTid=15451     state=S    futex_wait_queue_me
+sysTid=15453     state=S    futex_wait_queue_me
+sysTid=15455     state=S    futex_wait_queue_me
+sysTid=15456     state=S    futex_wait_queue_me
+sysTid=15457     state=S    futex_wait_queue_me
+sysTid=15458     state=S    futex_wait_queue_me
+sysTid=15877     state=S    futex_wait_queue_me
+sysTid=15884     state=S    futex_wait_queue_me
+sysTid=15889     state=S    futex_wait_queue_me
+sysTid=22657     state=S    binder_wait_for_work
+sysTid=31534     state=S    binder_wait_for_work
+sysTid=32098     state=S    binder_wait_for_work
+sysTid=32564     state=S    binder_wait_for_work
+sysTid=32567     state=R    0
+sysTid=32568     state=R    0
+sysTid=32744     state=R    0
+sysTid=32747     state=R    0
+sysTid=32748     state=R    0
+sysTid=32749     state=R    0
+sysTid=598       state=R    0
+sysTid=600       state=S    futex_wait_queue_me
+sysTid=769       state=R    0
+sysTid=770       state=R    0
+sysTid=771       state=R    0
+sysTid=774       state=D    pagecache_get_page
+sysTid=776       state=R    0
+sysTid=781       state=R    0
+sysTid=861       state=R    0
+sysTid=5034      state=R    0
+
+----- end 15224 -----
+
+libdebuggerd_client: failed to read status response from tombstoned: Try again
+
+----- Waiting Channels: pid 15224 at 2026-12-10 17:17:50.375069812+0800 -----
+Cmd line: com.jingdong.app.mall:widgetProcess
+
+sysTid=15224     state=S    do_epoll_wait
+sysTid=15231     state=S    do_sigtimedwait
+sysTid=15232     state=S    pipe_read
+sysTid=15234     state=S    futex_wait_queue_me
+sysTid=15236     state=S    futex_wait_queue_me
+sysTid=15239     state=S    futex_wait_queue_me
+sysTid=15240     state=S    futex_wait_queue_me
+sysTid=15241     state=S    futex_wait_queue_me
+sysTid=15242     state=S    futex_wait_queue_me
+sysTid=15243     state=S    futex_wait_queue_me
+sysTid=15244     state=S    binder_wait_for_work
+sysTid=15247     state=S    binder_wait_for_work
+sysTid=15248     state=S    do_epoll_wait
+sysTid=15268     state=S    futex_wait_queue_me
+sysTid=15276     state=S    do_epoll_wait
+sysTid=15279     state=S    do_epoll_wait
+sysTid=15280     state=S    binder_wait_for_work
+sysTid=15301     state=S    futex_wait_queue_me
+sysTid=15320     state=S    do_epoll_wait
+sysTid=15321     state=S    eventfd_read
+sysTid=15329     state=S    futex_wait_queue_me
+sysTid=15355     state=S    do_epoll_wait
+sysTid=15376     state=S    do_epoll_wait
+sysTid=15380     state=S    futex_wait_queue_me
+sysTid=15381     state=S    futex_wait_queue_me
+sysTid=15382     state=S    futex_wait_queue_me
+sysTid=15383     state=S    futex_wait_queue_me
+sysTid=15388     state=S    futex_wait_queue_me
+sysTid=15446     state=S    futex_wait_queue_me
+sysTid=15447     state=S    do_epoll_wait
+sysTid=15448     state=S    futex_wait_queue_me
+sysTid=15449     state=S    futex_wait_queue_me
+sysTid=15450     state=S    futex_wait_queue_me
+sysTid=15451     state=S    futex_wait_queue_me
+sysTid=15453     state=S    futex_wait_queue_me
+sysTid=15455     state=S    futex_wait_queue_me
+sysTid=15456     state=S    futex_wait_queue_me
+sysTid=15457     state=S    futex_wait_queue_me
+sysTid=15458     state=S    futex_wait_queue_me
+sysTid=15877     state=S    futex_wait_queue_me
+sysTid=15884     state=S    futex_wait_queue_me
+sysTid=15889     state=S    futex_wait_queue_me
+sysTid=22657     state=S    binder_wait_for_work
+sysTid=31534     state=S    binder_wait_for_work
+sysTid=32098     state=S    binder_wait_for_work
+sysTid=32564     state=S    binder_wait_for_work
+sysTid=32744     state=S    futex_wait_queue_me
+sysTid=600       state=S    futex_wait_queue_me
+sysTid=771       state=S    futex_wait_queue_me
+sysTid=774       state=S    do_epoll_wait
+sysTid=861       state=S    futex_wait_queue_me
+sysTid=5034      state=S    binder_wait_for_work
+sysTid=5039      state=S    futex_wait_queue_me
+sysTid=5066      state=S    futex_wait_queue_me
+sysTid=5070      state=S    futex_wait_queue_me
+sysTid=5143      state=S    futex_wait_queue_me
+
+----- end 15224 -----
+

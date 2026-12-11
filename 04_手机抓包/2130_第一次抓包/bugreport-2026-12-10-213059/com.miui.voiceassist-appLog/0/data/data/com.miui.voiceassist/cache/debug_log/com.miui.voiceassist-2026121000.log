@@ -1,0 +1,190 @@
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: none
+
+12-09 23:59:32.803 3398 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.miui.weather2
+12-09 23:59:32.803 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 23:59:32.803 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-09 23:59:32.853 3398 IO_task_29 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.weather2/com.miui.weather2.ActivityWeatherMain}
+12-09 23:59:32.853 3398 IO_task_29 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 23:59:33.818 3398 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 00:00:18.253 3398 IO_task_30 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.weather2/com.miui.weather2.ActivitySearchCity}
+12-10 00:00:18.254 3398 IO_task_30 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:00:27.412 3398 IO_task_30 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.weather2/com.miui.weather2.ActivityWeatherMain}
+12-10 00:00:27.412 3398 IO_task_30 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:00:28.764 3398 IO_task_30 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-10 00:00:28.765 3398 IO_task_30 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:00:28.781 3398 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.home from=com.miui.weather2 fromPkg=com.miui.home
+12-10 00:00:28.782 3398 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.miui.home
+12-10 00:00:28.782 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-10 00:00:28.782 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-10 00:00:29.497 3398 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 00:00:35.690 3398 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.ss.android.ugc.aweme from=com.miui.home fromPkg=com.ss.android.ugc.aweme
+12-10 00:00:35.690 3398 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.ss.android.ugc.aweme
+12-10 00:00:35.690 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-10 00:00:35.690 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-10 00:00:36.048 3398 IO_task_30 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.bytedance.android.xr.refactor.sonata.business.SonataActivity}
+12-10 00:00:36.048 3398 IO_task_30 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:00:36.867 3398 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 00:00:49.158 3398 IO_task_30 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity}
+12-10 00:00:49.158 3398 IO_task_30 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:01:53.149 3398 IO_task_31 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-10 00:01:53.149 3398 IO_task_31 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:01:53.150 3398 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 00:01:53.995 3398 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.home from=com.ss.android.ugc.aweme fromPkg=com.miui.home
+12-10 00:01:53.999 3398 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.miui.home
+12-10 00:01:53.999 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-10 00:01:54.000 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-10 00:01:58.736 3398 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 00:01:58.756 3398 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 00:01:59.082 3398 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_OFF
+12-10 00:01:59.083 3398 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-10 00:01:59.083 3398 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_OFF:android.intent.action.SCREEN_OFF
+12-10 00:20:35.624 3398 IO_task_32 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-10 00:20:35.625 3398 IO_task_32 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:20:36.033 3398 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_ON
+12-10 00:20:36.033 3398 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-10 00:20:36.033 3398 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_ON:android.intent.action.SCREEN_ON
+12-10 00:20:37.052 3398 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: SecurityCenterHelper.getUserId:0
+12-10 00:22:35.396 3398 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.xunmeng.pinduoduo from=com.miui.home fromPkg=com.xunmeng.pinduoduo
+12-10 00:22:35.396 3398 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.xunmeng.pinduoduo
+12-10 00:22:35.397 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-10 00:22:35.398 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-10 00:22:35.676 3398 IO_task_33 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.ui.activity.MainFrameActivity}
+12-10 00:22:35.676 3398 IO_task_33 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:22:36.314 3398 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 00:22:40.027 3398 IO_task_33 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:22:40.027 3398 IO_task_33 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:23:49.319 3398 IO_task_34 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.ui.activity.MainFrameActivity}
+12-10 00:23:49.319 3398 IO_task_34 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:26:01.649 3398 IO_task_35 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:26:01.649 3398 IO_task_35 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:26:29.243 3398 IO_task_36 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:26:29.243 3398 IO_task_36 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:26:50.879 3398 IO_task_37 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.sku_browse.activity.SkuPhotoBrowseActivity}
+12-10 00:26:50.880 3398 IO_task_37 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:26:53.336 3398 IO_task_37 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:26:53.336 3398 IO_task_37 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:26:54.471 3398 IO_task_37 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:26:54.471 3398 IO_task_37 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:27:08.493 3398 IO_task_37 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:27:08.494 3398 IO_task_37 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:27:26.970 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.app_pay.core.PayActivity}
+12-10 00:27:26.971 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:27:27.025 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.wallet.pay.internal.entry.PayEntryActivity}
+12-10 00:27:27.025 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:27:27.309 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.wallet.pay.internal.confirm.PayConfirmActivity}
+12-10 00:27:27.309 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:27:33.498 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.wallet.pay.internal.entry.PayEntryActivity}
+12-10 00:27:33.498 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:27:33.534 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.auth_pay.ddpay.DDWalletCallbackActivity}
+12-10 00:27:33.534 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:27:33.613 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:27:33.613 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:27:33.840 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageMaskActivity}
+12-10 00:27:33.841 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:27:33.914 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageMaskActivity}
+12-10 00:27:33.914 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:27:36.380 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:27:36.380 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:27:37.818 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.ui.activity.MainFrameActivity}
+12-10 00:27:37.818 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:27:49.657 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:27:49.657 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:27:51.763 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.ui.activity.MainFrameActivity}
+12-10 00:27:51.763 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:28:06.537 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:28:06.537 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:28:17.061 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.ui.activity.MainFrameActivity}
+12-10 00:28:17.061 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:28:29.922 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:28:29.922 3398 IO_task_38 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:29:49.114 3398 IO_task_39 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:29:49.114 3398 IO_task_39 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:30:01.540 3398 IO_task_39 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:30:01.541 3398 IO_task_39 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:31:10.421 3398 IO_task_40 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:31:10.422 3398 IO_task_40 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:31:11.415 3398 IO_task_40 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:31:11.416 3398 IO_task_40 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:31:13.701 3398 IO_task_40 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:31:13.702 3398 IO_task_40 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:32:23.853 3398 IO_task_41 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:32:23.853 3398 IO_task_41 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:33:33.408 3398 IO_task_42 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:33:33.409 3398 IO_task_42 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:33:34.682 3398 IO_task_42 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:33:34.682 3398 IO_task_42 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:33:56.860 3398 IO_task_43 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.ui.activity.MainFrameActivity}
+12-10 00:33:56.861 3398 IO_task_43 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:34:01.252 3398 IO_task_43 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:34:01.253 3398 IO_task_43 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:34:07.946 3398 IO_task_43 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.ui.activity.MainFrameActivity}
+12-10 00:34:07.946 3398 IO_task_43 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:34:09.048 3398 IO_task_43 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:34:09.048 3398 IO_task_43 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:34:25.606 3398 IO_task_44 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:34:25.606 3398 IO_task_44 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:34:30.674 3398 IO_task_44 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:34:30.674 3398 IO_task_44 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:34:46.461 3398 IO_task_45 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.ui.activity.MainFrameActivity}
+12-10 00:34:46.461 3398 IO_task_45 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:35:11.400 3398 IO_task_46 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:35:11.401 3398 IO_task_46 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:35:14.302 3398 IO_task_46 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.ui.activity.MainFrameActivity}
+12-10 00:35:14.302 3398 IO_task_46 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:35:18.887 3398 IO_task_46 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.activity.NewPageActivity}
+12-10 00:35:18.887 3398 IO_task_46 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:35:22.692 3398 IO_task_46 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.ui.activity.MainFrameActivity}
+12-10 00:35:22.692 3398 IO_task_46 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:35:30.275 3398 IO_task_46 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-10 00:35:30.275 3398 IO_task_46 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:35:30.280 3398 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 00:35:31.642 3398 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.home from=com.xunmeng.pinduoduo fromPkg=com.miui.home
+12-10 00:35:31.642 3398 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.miui.home
+12-10 00:35:31.643 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-10 00:35:31.644 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-10 00:35:32.290 3398 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.dragon.read from=com.miui.home fromPkg=com.dragon.read
+12-10 00:35:32.290 3398 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.dragon.read
+12-10 00:35:32.290 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-10 00:35:32.291 3398 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-10 00:35:33.782 3398 IO_task_46 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 00:35:33.782 3398 IO_task_46 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 00:35:34.009 3398 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 00:40:54.625 3398 main I VA_TimingJobService: onStartJob: 101
+12-10 00:40:54.672 3398 Work-thread E VA_VoiceTrigger:WakeupModelInfo: Request Model File: model_matisse_v1.1.3.cloud.bin
+12-10 00:40:54.672 3398 Work-thread I VA_SimpleTask: Start: UpdateHelper 1796834454672
+12-10 00:40:54.673 3398 Work-thread I VA_SimpleTask: Start: UpdateHelper 1796834454673
+12-10 00:40:54.695 3398 androidx.work-1 I VA_ResourceWorker: current upload time = 1796834454695
+12-10 00:40:54.725 3398 IO_task_47 I VA_AivsSDK-[AIVS 14695-IO_task_47] OAuthProvider: getAuthHeader: forceRefresh : false isTrack : false
+12-10 00:40:54.988 3398 main I VA_SimpleTask: Finish: UpdateHelper 1796834454672 used time:316
+12-10 00:40:54.991 3398 IO_task_47 I VA_AivsSDK-[AIVS 14695-IO_task_47] OAuthProvider: getAuthHeader: forceRefresh : false isTrack : false
+12-10 00:40:55.121 3398 main I VA_SimpleTask: Finish: UpdateHelper 1796834454673 used time:448
+12-10 00:40:55.496 3398 IO_task_47 I VA_XAUpdate:UpdateHelper: notifyDataReceive: downloadinfo=fileName = model_matisse_v1.1.3.cloud.bin
+downloadResultSucc = false
+downloadFailReason = null
+process = 0
+version = -1
+12-10 00:40:55.499 3398 IO_task_48 I VA_XAUpdate:UpdateHelper: notifyDataReceive: downloadinfo=fileName = device_wakeup_model_cloud_config.json
+downloadResultSucc = false
+downloadFailReason = null
+process = 0
+version = -1
+12-10 00:40:55.518 3398 pool-18-thread-3 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 00:40:55.518 3398 pool-18-thread-3 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 00:40:55.518 3398 pool-18-thread-3 I VA_FullDuplexHelper: supportInternal = false complete
+12-10 00:40:55.519 3398 IO_task_48 E VA_VoiceTrigger:ForceDoze: SecurityCenterHelper.getUserId:0
+12-10 00:40:55.519 3398 pool-18-thread-3 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 00:40:55.519 3398 pool-18-thread-3 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 00:40:55.519 3398 IO_task_48 E VA_FileUtils: clearCache device_wakeup_model_cloud_config.json
+12-10 00:40:55.519 3398 IO_task_47 E VA_VoiceTrigger:ForceDoze: SecurityCenterHelper.getUserId:0
+12-10 00:40:55.519 3398 IO_task_47 E VA_FileUtils: clearCache model_matisse_v1.1.3.cloud.bin
+12-10 00:40:55.533 3398 pool-18-thread-3 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 00:40:55.533 3398 pool-18-thread-3 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 00:40:55.533 3398 pool-18-thread-3 I VA_FullDuplexHelper: supportInternal = false complete
+12-10 00:40:55.533 3398 pool-18-thread-3 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 00:40:55.533 3398 pool-18-thread-3 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 00:55:15.841 3398 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.screenshot from=com.dragon.read fromPkg=com.miui.screenshot

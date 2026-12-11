@@ -1,0 +1,301 @@
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: none
+
+12-09 09:59:25.338 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 09:59:25.345 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 09:59:25.346 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 10:00:25.122 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:00:25.123 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:00:25.126 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:00:25.126 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 10:01:27.285 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:01:27.287 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:01:27.290 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:01:27.290 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 10:02:25.207 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:02:25.208 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:02:25.216 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:02:25.217 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 10:03:25.269 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:03:25.270 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:03:25.277 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:03:25.279 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 10:04:25.311 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:04:25.312 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:04:25.316 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:04:25.316 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 10:05:25.644 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:05:25.648 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:05:25.653 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:05:25.655 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 10:06:25.788 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:06:25.791 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:06:25.798 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:06:25.798 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 10:07:25.827 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:07:25.831 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:07:25.839 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:07:25.840 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 10:08:25.867 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:08:25.868 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:08:25.876 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:08:25.877 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 10:09:25.910 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:09:25.911 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:09:25.917 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:09:25.918 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 10:10:25.991 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:10:25.993 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:10:25.996 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:10:25.997 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 10:11:26.033 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:11:26.035 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:11:26.039 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:11:26.040 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 10:12:27.024 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:12:27.025 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:12:27.030 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:12:27.032 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 10:13:26.125 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:13:26.126 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:13:26.133 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:13:26.134 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 10:14:26.180 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:14:26.182 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:14:26.191 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:14:26.192 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 10:15:26.280 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:15:26.283 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:15:26.287 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:15:26.288 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 10:16:26.368 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:16:26.371 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:16:26.379 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:16:26.380 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 10:17:26.642 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:17:26.642 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:17:26.645 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:17:26.646 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 10:18:26.729 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:18:26.732 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:18:26.739 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:18:26.740 27953 main I VA_V5Widget:WidgetUIUpdate: =====isScreenOff=====
+12-09 10:19:15.476 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.SCREEN_ON===
+12-09 10:19:15.477 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:19:15.481 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:19:15.481 27953 main I VA_V5Widget:TimeTableHelper: calcDayViewCourseInfo=INIT
+12-09 10:19:15.540 27953 main I VA_V5Widget:WidgetUIUpdate: =====sendOnlyRefreshWidget=====
+12-09 10:19:15.541 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:19:15.541 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:19:15.544 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:19:15.544 27953 main I VA_V5Widget:WidgetUIUpdate: =====isCurrentMinuteOrSet=====
+12-09 10:19:15.546 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:19:15.548 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:19:15.549 27953 main I VA_V5Widget:AbsTimeTableWidget: onReceive:action:com.miui.data.action.UPDATE_COURSE_DATA===class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget
+12-09 10:19:15.552 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView====class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget===networkOnline=true
+12-09 10:19:15.552 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========isLoading=false
+12-09 10:19:15.582 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget==[50]
+12-09 10:19:15.610 27953 main I VA_V5Widget:RenderDayWidget: resetDayViewCourseWidget isSupportCleanAppWidget: true
+12-09 10:19:15.615 27953 main I VA_V5Widget:TimeTableHelper: refreshDayViewCourseData=
+12-09 10:19:15.615 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:19:15.615 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:19:15.615 27953 main I VA_V5Widget:RenderDayWidget: dayViewIsInvalidData: true
+12-09 10:19:15.615 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:19:15.619 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppCourseWidget success
+12-09 10:19:15.619 27953 main I VA_V5Widget:TimeTableRender: notifyUpdateAppWidget isSupportCleanAppWidget: true
+12-09 10:19:15.627 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:19:15.627 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:20:00.720 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:20:00.725 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:20:00.733 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:20:00.751 27953 main I VA_V5Widget:TimeTableHelper: calcDayViewCourseInfo=INIT
+12-09 10:20:00.760 27953 main I VA_V5Widget:WidgetUIUpdate: =====sendOnlyRefreshWidget=====
+12-09 10:20:00.769 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:20:00.770 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:20:00.771 27953 main I VA_V5Widget:AbsTimeTableWidget: onReceive:action:com.miui.data.action.UPDATE_COURSE_DATA===class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget
+12-09 10:20:00.771 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView====class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget===networkOnline=true
+12-09 10:20:00.771 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========isLoading=false
+12-09 10:20:00.788 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget==[50]
+12-09 10:20:00.806 27953 main I VA_V5Widget:RenderDayWidget: resetDayViewCourseWidget isSupportCleanAppWidget: true
+12-09 10:20:00.830 27953 main I VA_V5Widget:TimeTableHelper: refreshDayViewCourseData=
+12-09 10:20:00.830 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:20:00.830 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:20:00.830 27953 main I VA_V5Widget:RenderDayWidget: dayViewIsInvalidData: true
+12-09 10:20:00.831 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:20:00.834 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppCourseWidget success
+12-09 10:20:00.834 27953 main I VA_V5Widget:TimeTableRender: notifyUpdateAppWidget isSupportCleanAppWidget: true
+12-09 10:20:00.839 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:20:00.840 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:21:00.504 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:21:00.504 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:21:00.506 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:21:00.506 27953 main I VA_V5Widget:TimeTableHelper: calcDayViewCourseInfo=INIT
+12-09 10:21:00.513 27953 main I VA_V5Widget:WidgetUIUpdate: =====sendOnlyRefreshWidget=====
+12-09 10:21:00.514 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:21:00.515 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:21:00.516 27953 main I VA_V5Widget:AbsTimeTableWidget: onReceive:action:com.miui.data.action.UPDATE_COURSE_DATA===class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget
+12-09 10:21:00.516 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView====class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget===networkOnline=true
+12-09 10:21:00.516 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========isLoading=false
+12-09 10:21:00.516 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget==[50]
+12-09 10:21:00.520 27953 main I VA_V5Widget:RenderDayWidget: resetDayViewCourseWidget isSupportCleanAppWidget: true
+12-09 10:21:00.532 27953 main I VA_V5Widget:TimeTableHelper: refreshDayViewCourseData=
+12-09 10:21:00.532 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:21:00.532 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:21:00.532 27953 main I VA_V5Widget:RenderDayWidget: dayViewIsInvalidData: true
+12-09 10:21:00.532 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:21:00.532 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppCourseWidget success
+12-09 10:21:00.532 27953 main I VA_V5Widget:TimeTableRender: notifyUpdateAppWidget isSupportCleanAppWidget: true
+12-09 10:21:00.534 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:21:00.536 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:22:00.507 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:22:00.510 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:22:00.513 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:22:00.514 27953 main I VA_V5Widget:TimeTableHelper: calcDayViewCourseInfo=INIT
+12-09 10:22:00.529 27953 main I VA_V5Widget:WidgetUIUpdate: =====sendOnlyRefreshWidget=====
+12-09 10:22:00.531 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:22:00.539 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:22:00.540 27953 main I VA_V5Widget:AbsTimeTableWidget: onReceive:action:com.miui.data.action.UPDATE_COURSE_DATA===class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget
+12-09 10:22:00.542 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView====class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget===networkOnline=true
+12-09 10:22:00.542 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========isLoading=false
+12-09 10:22:00.544 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget==[50]
+12-09 10:22:00.561 27953 main I VA_V5Widget:RenderDayWidget: resetDayViewCourseWidget isSupportCleanAppWidget: true
+12-09 10:22:00.593 27953 main I VA_V5Widget:TimeTableHelper: refreshDayViewCourseData=
+12-09 10:22:00.593 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:22:00.594 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:22:00.594 27953 main I VA_V5Widget:RenderDayWidget: dayViewIsInvalidData: true
+12-09 10:22:00.594 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:22:00.594 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppCourseWidget success
+12-09 10:22:00.594 27953 main I VA_V5Widget:TimeTableRender: notifyUpdateAppWidget isSupportCleanAppWidget: true
+12-09 10:22:00.601 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:22:00.604 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:23:00.507 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:23:00.507 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:23:00.512 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:23:00.513 27953 main I VA_V5Widget:TimeTableHelper: calcDayViewCourseInfo=INIT
+12-09 10:23:00.520 27953 main I VA_V5Widget:WidgetUIUpdate: =====sendOnlyRefreshWidget=====
+12-09 10:23:00.521 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:23:00.527 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:23:00.528 27953 main I VA_V5Widget:AbsTimeTableWidget: onReceive:action:com.miui.data.action.UPDATE_COURSE_DATA===class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget
+12-09 10:23:00.528 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView====class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget===networkOnline=true
+12-09 10:23:00.528 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========isLoading=false
+12-09 10:23:00.529 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget==[50]
+12-09 10:23:00.533 27953 main I VA_V5Widget:RenderDayWidget: resetDayViewCourseWidget isSupportCleanAppWidget: true
+12-09 10:23:00.552 27953 main I VA_V5Widget:TimeTableHelper: refreshDayViewCourseData=
+12-09 10:23:00.552 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:23:00.552 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:23:00.552 27953 main I VA_V5Widget:RenderDayWidget: dayViewIsInvalidData: true
+12-09 10:23:00.553 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:23:00.553 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppCourseWidget success
+12-09 10:23:00.553 27953 main I VA_V5Widget:TimeTableRender: notifyUpdateAppWidget isSupportCleanAppWidget: true
+12-09 10:23:00.560 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:23:00.563 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:24:00.504 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:24:00.505 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:24:00.507 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:24:00.508 27953 main I VA_V5Widget:TimeTableHelper: calcDayViewCourseInfo=INIT
+12-09 10:24:00.511 27953 main I VA_V5Widget:WidgetUIUpdate: =====sendOnlyRefreshWidget=====
+12-09 10:24:00.514 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:24:00.523 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:24:00.525 27953 main I VA_V5Widget:AbsTimeTableWidget: onReceive:action:com.miui.data.action.UPDATE_COURSE_DATA===class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget
+12-09 10:24:00.526 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView====class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget===networkOnline=true
+12-09 10:24:00.526 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========isLoading=false
+12-09 10:24:00.527 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget==[50]
+12-09 10:24:00.532 27953 main I VA_V5Widget:RenderDayWidget: resetDayViewCourseWidget isSupportCleanAppWidget: true
+12-09 10:24:00.551 27953 main I VA_V5Widget:TimeTableHelper: refreshDayViewCourseData=
+12-09 10:24:00.551 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:24:00.551 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:24:00.551 27953 main I VA_V5Widget:RenderDayWidget: dayViewIsInvalidData: true
+12-09 10:24:00.551 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:24:00.552 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppCourseWidget success
+12-09 10:24:00.552 27953 main I VA_V5Widget:TimeTableRender: notifyUpdateAppWidget isSupportCleanAppWidget: true
+12-09 10:24:00.558 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:24:00.563 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:25:00.504 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:25:00.505 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:25:00.507 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:25:00.507 27953 main I VA_V5Widget:TimeTableHelper: calcDayViewCourseInfo=INIT
+12-09 10:25:00.509 27953 main I VA_V5Widget:WidgetUIUpdate: =====sendOnlyRefreshWidget=====
+12-09 10:25:00.510 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:25:00.513 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:25:00.514 27953 main I VA_V5Widget:AbsTimeTableWidget: onReceive:action:com.miui.data.action.UPDATE_COURSE_DATA===class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget
+12-09 10:25:00.514 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView====class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget===networkOnline=true
+12-09 10:25:00.514 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========isLoading=false
+12-09 10:25:00.515 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget==[50]
+12-09 10:25:00.519 27953 main I VA_V5Widget:RenderDayWidget: resetDayViewCourseWidget isSupportCleanAppWidget: true
+12-09 10:25:00.537 27953 main I VA_V5Widget:TimeTableHelper: refreshDayViewCourseData=
+12-09 10:25:00.537 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:25:00.537 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:25:00.538 27953 main I VA_V5Widget:RenderDayWidget: dayViewIsInvalidData: true
+12-09 10:25:00.538 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:25:00.538 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppCourseWidget success
+12-09 10:25:00.538 27953 main I VA_V5Widget:TimeTableRender: notifyUpdateAppWidget isSupportCleanAppWidget: true
+12-09 10:25:00.541 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:25:00.542 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:26:00.506 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:26:00.507 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:26:00.510 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:26:00.510 27953 main I VA_V5Widget:TimeTableHelper: calcDayViewCourseInfo=INIT
+12-09 10:26:00.513 27953 main I VA_V5Widget:WidgetUIUpdate: =====sendOnlyRefreshWidget=====
+12-09 10:26:00.514 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:26:00.519 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:26:00.520 27953 main I VA_V5Widget:AbsTimeTableWidget: onReceive:action:com.miui.data.action.UPDATE_COURSE_DATA===class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget
+12-09 10:26:00.520 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView====class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget===networkOnline=true
+12-09 10:26:00.520 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========isLoading=false
+12-09 10:26:00.521 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget==[50]
+12-09 10:26:00.527 27953 main I VA_V5Widget:RenderDayWidget: resetDayViewCourseWidget isSupportCleanAppWidget: true
+12-09 10:26:00.547 27953 main I VA_V5Widget:TimeTableHelper: refreshDayViewCourseData=
+12-09 10:26:00.547 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:26:00.547 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:26:00.547 27953 main I VA_V5Widget:RenderDayWidget: dayViewIsInvalidData: true
+12-09 10:26:00.547 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:26:00.547 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppCourseWidget success
+12-09 10:26:00.547 27953 main I VA_V5Widget:TimeTableRender: notifyUpdateAppWidget isSupportCleanAppWidget: true
+12-09 10:26:00.554 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:26:00.556 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:27:00.504 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:27:00.505 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:27:00.513 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:27:00.513 27953 main I VA_V5Widget:TimeTableHelper: calcDayViewCourseInfo=INIT
+12-09 10:27:00.516 27953 main I VA_V5Widget:WidgetUIUpdate: =====sendOnlyRefreshWidget=====
+12-09 10:27:00.517 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:27:00.520 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:27:00.521 27953 main I VA_V5Widget:AbsTimeTableWidget: onReceive:action:com.miui.data.action.UPDATE_COURSE_DATA===class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget
+12-09 10:27:00.521 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView====class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget===networkOnline=true
+12-09 10:27:00.521 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========isLoading=false
+12-09 10:27:00.522 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget==[50]
+12-09 10:27:00.527 27953 main I VA_V5Widget:RenderDayWidget: resetDayViewCourseWidget isSupportCleanAppWidget: true
+12-09 10:27:00.549 27953 main I VA_V5Widget:TimeTableHelper: refreshDayViewCourseData=
+12-09 10:27:00.550 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:27:00.550 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:27:00.550 27953 main I VA_V5Widget:RenderDayWidget: dayViewIsInvalidData: true
+12-09 10:27:00.550 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:27:00.550 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppCourseWidget success
+12-09 10:27:00.550 27953 main I VA_V5Widget:TimeTableRender: notifyUpdateAppWidget isSupportCleanAppWidget: true
+12-09 10:27:00.554 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:27:00.557 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:28:00.504 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===
+12-09 10:28:00.506 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:28:00.508 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget existWidget=true
+12-09 10:28:00.508 27953 main I VA_V5Widget:TimeTableHelper: calcDayViewCourseInfo=INIT
+12-09 10:28:00.510 27953 main I VA_V5Widget:WidgetUIUpdate: =====sendOnlyRefreshWidget=====
+12-09 10:28:00.514 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:28:00.519 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:28:00.520 27953 main I VA_V5Widget:AbsTimeTableWidget: onReceive:action:com.miui.data.action.UPDATE_COURSE_DATA===class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget
+12-09 10:28:00.521 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView====class com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget===networkOnline=true
+12-09 10:28:00.521 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========isLoading=false
+12-09 10:28:00.522 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppWidgetView========com.xiaomi.voiceassistant.AppWidget.V5TimeTable42Widget==[50]
+12-09 10:28:00.530 27953 main I VA_V5Widget:RenderDayWidget: resetDayViewCourseWidget isSupportCleanAppWidget: true
+12-09 10:28:00.563 27953 main I VA_V5Widget:TimeTableHelper: refreshDayViewCourseData=
+12-09 10:28:00.563 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:28:00.563 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:28:00.563 27953 main I VA_V5Widget:RenderDayWidget: dayViewIsInvalidData: true
+12-09 10:28:00.564 27953 main I VA_V5Widget:TimeTableHelper: dayViewIsInvalidData====INIT
+12-09 10:28:00.564 27953 main I VA_V5Widget:AbsTimeTableWidget: updateAppCourseWidget success
+12-09 10:28:00.564 27953 main I VA_V5Widget:TimeTableRender: notifyUpdateAppWidget isSupportCleanAppWidget: true
+12-09 10:28:00.568 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:28:00.571 27953 main I VA_V5Widget:TimeTableRender: canRefreshWidget elderlyManMode=false
+12-09 10:29:00.506 27953 main I VA_V5Widget:WidgetUIUpdate: onReceive:android.intent.action.TIME_TICK===

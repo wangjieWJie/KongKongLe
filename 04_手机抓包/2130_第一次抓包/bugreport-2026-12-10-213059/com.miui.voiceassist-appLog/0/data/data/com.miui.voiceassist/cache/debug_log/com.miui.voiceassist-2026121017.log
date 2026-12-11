@@ -1,0 +1,135 @@
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: none
+
+12-10 16:57:47.344 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:02:04.990 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:02:05.000 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:02:05.007 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:02:05.014 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:02:05.492 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:02:05.546 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:02:05.737 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:02:05.752 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:02:07.852 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:02:07.864 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:02:08.117 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:02:08.123 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:02:17.113 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:02:17.118 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:02:49.004 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:02:49.012 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:03:05.508 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:03:05.512 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:03:17.993 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:03:18.006 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:03:18.081 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:03:18.084 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:03:18.639 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:03:18.644 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:03:20.036 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:03:20.041 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:03:20.046 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:03:20.053 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:04:46.583 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:04:46.597 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:07:31.263 30916 main I VA_VAJobService: start job: 110002
+12-10 17:07:31.328 30916 IO_task_7 I VA_SimpleTask: Start: DownloadAllAppInfoAsyncTask 1796893651327
+12-10 17:07:31.340 30916 IO_task_7 I VA_XAUpdate:UpdateHelper: parseConfigFromLocal: resource_dynamic_list- reload from local file
+12-10 17:07:31.396 30916 pool-13-thread-3 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 17:07:31.396 30916 pool-13-thread-3 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 17:07:31.396 30916 pool-13-thread-3 I VA_FullDuplexHelper: supportInternal = false complete
+12-10 17:07:31.398 30916 IO_task_7 W VA_XAUpdate:UpdateHelper: initResources ,but response = null || response.getResources() is empty
+12-10 17:07:31.398 30916 IO_task_7 I VA_SimpleTask: Start: UpdateHelper 1796893651398
+12-10 17:07:31.399 30916 IO_task_7 I VA_XAUpdate:DownloadTask: tobeUpdateList size = 1
+12-10 17:07:31.407 30916 pool-13-thread-3 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 17:07:31.407 30916 pool-13-thread-3 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 17:07:31.456 30916 IO_task_7 I VA_AivsSDK-[AIVS 14774-IO_task_7] OAuthProvider: getAuthHeader: forceRefresh : false isTrack : false
+12-10 17:07:32.182 30916 main I VA_SimpleTask: Finish: DownloadAllAppInfoAsyncTask 1796893651327 used time:855
+12-10 17:07:32.270 30916 pool-13-thread-3 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 17:07:32.270 30916 pool-13-thread-3 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 17:07:32.270 30916 pool-13-thread-3 I VA_FullDuplexHelper: supportInternal = false complete
+12-10 17:07:32.270 30916 pool-13-thread-3 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 17:07:32.270 30916 pool-13-thread-3 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 17:07:32.279 30916 main I VA_SimpleTask: Finish: UpdateHelper 1796893651398 used time:881
+12-10 17:07:32.778 30916 IO_task_7 I VA_XAUpdate:UpdateHelper: notifyDataReceive: downloadinfo=fileName = resource_dynamic_list
+downloadResultSucc = false
+downloadFailReason = serverVersion <= clientVersion : serverVersion = 254 clientVersion = 254
+process = 0
+version = -1
+12-10 17:07:32.780 30916 pool-13-thread-3 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 17:07:32.798 30916 pool-13-thread-3 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 17:07:32.798 30916 pool-13-thread-3 I VA_FullDuplexHelper: supportInternal = false complete
+12-10 17:07:32.799 30916 IO_task_7 E VA_XAUpdate:UpdateHelper: notifyDataReceive callback size == 0
+12-10 17:07:32.799 30916 IO_task_7 E VA_FileUtils: clearCache resource_dynamic_list
+12-10 17:07:32.803 30916 pool-13-thread-3 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 17:07:32.803 30916 pool-13-thread-3 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 17:07:47.339 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:07:47.354 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:14:46.541 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:14:46.568 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:17:47.345 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:17:47.349 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:18:52.406 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:18:52.411 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:20:49.809 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:20:49.831 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:20:49.910 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:20:49.917 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:21:02.152 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:21:02.156 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:24:46.565 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:27:47.346 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:27:47.357 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:34:46.525 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:34:46.569 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:37:47.351 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:37:47.383 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:38:00.446 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:38:00.454 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:38:32.022 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:38:32.030 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:38:48.315 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:38:48.317 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:41:25.454 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:41:25.480 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:42:01.227 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_ON
+12-10 17:42:01.227 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-10 17:42:01.228 30916 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_ON:android.intent.action.SCREEN_ON
+12-10 17:42:01.639 30916 IO_task_9 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.ui.chatting.ChattingUI}
+12-10 17:42:01.672 30916 IO_task_9 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 17:42:02.089 30916 IO_task_9 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.ui.LauncherUI}
+12-10 17:42:02.089 30916 IO_task_9 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 17:42:02.252 30916 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: SecurityCenterHelper.getUserId:0
+12-10 17:42:21.650 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:42:21.843 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_OFF
+12-10 17:42:21.843 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-10 17:42:21.843 30916 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_OFF:android.intent.action.SCREEN_OFF
+12-10 17:42:21.845 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:44:48.213 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:44:48.235 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:44:48.370 30916 androidx.work-2 I VA_AppHiddenManager: serialNumber 0
+12-10 17:47:22.171 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:47:22.178 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:48:34.758 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:48:34.834 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:48:38.338 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:48:38.359 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:48:38.866 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:48:38.870 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:49:48.223 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:49:48.232 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:51:29.880 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:51:29.883 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:53:32.726 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:53:32.731 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:54:28.465 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:54:28.469 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:54:47.214 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:54:47.224 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:54:47.240 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:54:47.247 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:55:01.214 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!

@@ -1,0 +1,44 @@
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: none
+
+12-10 07:15:00.515 19721 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-10 07:15:00.520 19721 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 07:15:00.572 19721 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-10 07:15:00.573 19721 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.android.deskclock from=com.miui.home fromPkg=com.android.deskclock
+12-10 07:15:00.592 19721 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.android.deskclock
+12-10 07:15:01.063 19721 IO_task_9 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.android.deskclock/com.android.deskclock.alarm.alert.AlarmAlertFullScreenActivity}
+12-10 07:15:01.095 19721 IO_task_9 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 07:15:01.313 19721 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 07:15:01.315 19721 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 07:15:01.553 19721 IO_task_9 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.android.deskclock/com.android.deskclock.alarm.alert.AlarmAlertFullScreenActivity}
+12-10 07:15:01.554 19721 IO_task_9 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 07:15:02.044 19721 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_ON
+12-10 07:15:02.046 19721 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-10 07:15:02.047 19721 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_ON:android.intent.action.SCREEN_ON
+12-10 07:15:03.078 19721 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: SecurityCenterHelper.getUserId:0
+12-10 07:15:17.466 19721 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-10 07:15:17.466 19721 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 07:15:17.466 19721 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-10 07:15:17.467 19721 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.home from=com.android.deskclock fromPkg=com.miui.home
+12-10 07:15:17.467 19721 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.miui.home
+12-10 07:15:17.498 19721 IO_task_10 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-10 07:15:17.498 19721 IO_task_10 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 07:15:28.435 19721 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 07:15:28.456 19721 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 07:15:28.730 19721 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_OFF
+12-10 07:15:28.730 19721 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-10 07:15:28.731 19721 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_OFF:android.intent.action.SCREEN_OFF
+12-10 07:35:14.496 19721 main I VA_VAJobService: start job: 110007
+12-10 07:35:14.516 19721 main I VA_VAJobService: start job: 110011
+12-10 07:35:14.521 19721 main I VA_VAJobService: start job: 110012
+12-10 07:35:14.523 19721 IO_task_12 I VA_SimpleTask: Start: UpdateHelper 1796859314523
+12-10 07:35:14.556 19721 IO_task_12 I VA_SimpleTask: Start: UpdateHelper 1796859314555
+12-10 07:35:14.565 19721 IO_task_11 I VA_CTAUtils: isUseOldVersion isOldFileExit false isNewFileExit true
+12-10 07:35:14.565 19721 IO_task_11 I VA_CTAUtils: isUseOldVersion new file is exists
+12-10 07:35:14.566 19721 IO_task_11 I VA_VAJobService: copyOldVersion new file is exists
+12-10 07:35:14.580 19721 IO_task_13 I VA_AivsSDK-[AIVS 14731-IO_task_13] OAuthProvider: getAuthHeader: forceRefresh : false isTrack : false
+12-10 07:35:17.625 19721 IO_task_11 I VA_VAJobService: requestPrivacyUpdate privacyUpdate: -2

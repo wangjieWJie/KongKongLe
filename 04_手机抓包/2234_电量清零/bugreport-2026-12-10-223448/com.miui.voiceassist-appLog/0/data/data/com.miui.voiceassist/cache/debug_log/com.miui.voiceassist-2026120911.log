@@ -1,0 +1,147 @@
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: 4c1282393df748f7b08658835a65e9cc
+
+12-09 10:47:08.494 29680 IO_task_120 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.profile.ui.UserProfileActivity}
+12-09 10:47:08.494 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity -> com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.profile.ui.UserProfileActivity
+12-09 10:47:08.494 29680 IO_task_120 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 10:47:08.495 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 10:47:08.495 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 10:47:08.495 29680 DefaultDispatcher-worker-3 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 10:47:09.291 29680 IO_task_120 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity}
+12-09 10:47:09.291 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.profile.ui.UserProfileActivity, currPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity
+12-09 10:47:09.291 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.profile.ui.UserProfileActivity -> com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity
+12-09 10:47:09.292 29680 IO_task_120 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 10:47:09.292 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 10:47:09.292 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 10:47:09.292 29680 DefaultDispatcher-worker-3 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 11:06:06.554 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity, currPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity
+12-09 11:06:06.554 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity -> com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity
+12-09 11:06:06.554 29680 IO_task_121 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity}
+12-09 11:06:06.554 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 11:06:06.554 29680 IO_task_121 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 11:06:06.554 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 11:06:06.554 29680 DefaultDispatcher-worker-2 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 11:06:15.927 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity, currPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ultra.ui.UltraDetailActivity
+12-09 11:06:15.927 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity -> com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ultra.ui.UltraDetailActivity
+12-09 11:06:15.927 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 11:06:15.927 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 11:06:15.927 29680 IO_task_121 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ultra.ui.UltraDetailActivity}
+12-09 11:06:15.927 29680 DefaultDispatcher-worker-2 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 11:06:15.928 29680 IO_task_121 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 11:06:27.338 29680 IO_task_121 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity}
+12-09 11:06:27.338 29680 IO_task_121 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 11:06:27.338 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ultra.ui.UltraDetailActivity, currPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity
+12-09 11:06:27.338 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ultra.ui.UltraDetailActivity -> com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity
+12-09 11:06:27.339 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 11:06:27.339 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 11:06:27.339 29680 DefaultDispatcher-worker-3 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 11:06:28.354 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity, currPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity
+12-09 11:06:28.354 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity -> com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity
+12-09 11:06:28.354 29680 IO_task_121 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity}
+12-09 11:06:28.354 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 11:06:28.355 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 11:06:28.355 29680 IO_task_121 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 11:06:28.355 29680 DefaultDispatcher-worker-3 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 11:20:12.940 29680 IO_task_122 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity}
+12-09 11:20:12.944 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity, currPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity
+12-09 11:20:12.944 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity -> com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity
+12-09 11:20:12.945 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 11:20:12.960 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 11:20:12.967 29680 DefaultDispatcher-worker-2 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 11:20:12.973 29680 IO_task_122 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 11:20:15.506 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity, currPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ultra.ui.UltraDetailActivity
+12-09 11:20:15.506 29680 IO_task_122 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ultra.ui.UltraDetailActivity}
+12-09 11:20:15.506 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity -> com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ultra.ui.UltraDetailActivity
+12-09 11:20:15.506 29680 IO_task_122 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 11:20:15.506 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 11:20:15.506 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 11:20:15.507 29680 DefaultDispatcher-worker-2 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 11:20:27.071 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ultra.ui.UltraDetailActivity, currPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity
+12-09 11:20:27.071 29680 IO_task_122 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity}
+12-09 11:20:27.072 29680 IO_task_122 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 11:20:27.073 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ultra.ui.UltraDetailActivity -> com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity
+12-09 11:20:27.073 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 11:20:27.073 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 11:20:27.074 29680 DefaultDispatcher-worker-2 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 11:20:34.737 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity, currPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity
+12-09 11:20:34.737 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity -> com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity
+12-09 11:20:34.738 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 11:20:34.738 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 11:20:34.740 29680 IO_task_122 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity}
+12-09 11:20:34.740 29680 IO_task_122 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 11:20:34.741 29680 DefaultDispatcher-worker-2 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 11:20:44.788 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity, currPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity
+12-09 11:20:44.788 29680 IO_task_122 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity}
+12-09 11:20:44.788 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity -> com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity
+12-09 11:20:44.788 29680 IO_task_122 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 11:20:44.788 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 11:20:44.788 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 11:20:44.790 29680 DefaultDispatcher-worker-2 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 11:21:53.762 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity, currPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity
+12-09 11:21:53.762 29680 IO_task_123 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity}
+12-09 11:21:53.763 29680 IO_task_123 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 11:21:53.763 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity -> com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity
+12-09 11:21:53.763 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 11:21:53.765 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 11:21:53.765 29680 DefaultDispatcher-worker-3 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 11:24:08.737 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity, currPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.music.ui.MusicDetailActivity
+12-09 11:24:08.737 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity -> com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.music.ui.MusicDetailActivity
+12-09 11:24:08.737 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 11:24:08.737 29680 IO_task_124 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.music.ui.MusicDetailActivity}
+12-09 11:24:08.737 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 11:24:08.737 29680 DefaultDispatcher-worker-3 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 11:24:08.738 29680 IO_task_124 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 11:24:11.727 29680 binder:29680_4 I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.music.ui.MusicDetailActivity, currPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity
+12-09 11:24:11.727 29680 binder:29680_4 I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.music.ui.MusicDetailActivity -> com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity
+12-09 11:24:11.727 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 11:24:11.727 29680 IO_task_125 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity}
+12-09 11:24:11.727 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 11:24:11.728 29680 DefaultDispatcher-worker-2 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 11:24:11.728 29680 IO_task_125 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 11:32:02.933 29680 IO_task_127 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity}
+12-09 11:32:02.935 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity, currPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity
+12-09 11:32:02.935 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity -> com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity
+12-09 11:32:02.935 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 11:32:02.950 29680 IO_task_127 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 11:32:02.950 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 11:32:02.952 29680 DefaultDispatcher-worker-2 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 11:32:05.576 29680 IO_task_127 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ultra.ui.UltraDetailActivity}
+12-09 11:32:05.577 29680 IO_task_127 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 11:32:05.577 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity, currPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ultra.ui.UltraDetailActivity
+12-09 11:32:05.577 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity -> com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ultra.ui.UltraDetailActivity
+12-09 11:32:05.577 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 11:32:05.577 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 11:32:05.578 29680 DefaultDispatcher-worker-2 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 11:32:42.044 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ultra.ui.UltraDetailActivity, currPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity
+12-09 11:32:42.044 29680 IO_task_130 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity}
+12-09 11:32:42.044 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ultra.ui.UltraDetailActivity -> com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity
+12-09 11:32:42.044 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 11:32:42.044 29680 IO_task_130 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 11:32:42.044 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 11:32:42.045 29680 DefaultDispatcher-worker-2 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 11:32:46.384 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity, currPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity
+12-09 11:32:46.384 29680 binder:29680_2 I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity -> com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity
+12-09 11:32:46.384 29680 IO_task_130 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity}
+12-09 11:32:46.384 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 11:32:46.384 29680 IO_task_130 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 11:32:46.384 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 11:32:46.385 29680 DefaultDispatcher-worker-3 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 11:49:34.840 29680 IO_task_131 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity}
+12-09 11:49:34.850 29680 binder:29680_B I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity, currPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity
+12-09 11:49:34.850 29680 binder:29680_B I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.main.MainActivity -> com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity
+12-09 11:49:34.851 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 11:49:34.867 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 11:49:34.871 29680 DefaultDispatcher-worker-2 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 11:49:34.872 29680 IO_task_131 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 11:49:36.999 29680 binder:29680_B I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity, currPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ultra.ui.UltraDetailActivity
+12-09 11:49:36.999 29680 IO_task_131 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ultra.ui.UltraDetailActivity}
+12-09 11:49:36.999 29680 binder:29680_B I VA_WG_WakeGuideManager: handlePageChanged onPageChanged com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity -> com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ultra.ui.UltraDetailActivity
+12-09 11:49:36.999 29680 IO_task_131 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 11:49:36.999 29680 main I VA_WG_WakeGuideManager: clearPendingWakeGuideCache
+12-09 11:49:37.000 29680 main I VA_WG_WakeGuideManager: updateWakeGuideVisible isFetching:true
+12-09 11:49:37.000 29680 DefaultDispatcher-worker-2 I VA_WG_WakeupGuideRepo: clearWakeGuideLocalData
+12-09 11:50:35.254 29680 binder:29680_B I VA_WG_WakeGuideManager: handlePageChanged prevPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.detail.ultra.ui.UltraDetailActivity, currPageName:com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.search.activity.SearchResultActivity

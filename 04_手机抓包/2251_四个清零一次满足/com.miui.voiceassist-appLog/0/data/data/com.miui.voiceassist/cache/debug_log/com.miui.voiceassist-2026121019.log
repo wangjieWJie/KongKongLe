@@ -1,0 +1,365 @@
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: none
+
+12-10 18:57:51.129 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:04:46.623 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:04:46.639 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:07:51.123 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:07:51.127 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:14:48.210 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:14:48.245 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:17:52.455 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:17:58.155 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:17:58.211 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:17:58.223 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:19:34.008 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:19:34.011 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:22:20.152 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:22:20.160 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:24:46.978 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:24:46.998 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:26:20.426 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:26:20.429 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:28:05.306 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:28:05.315 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:29:34.037 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:29:34.044 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:30:54.443 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:30:54.446 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:34:04.222 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:34:04.234 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:34:04.289 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:34:04.296 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:34:47.208 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:34:47.215 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:34:57.644 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:34:57.649 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:34:58.414 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:34:58.418 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:35:14.865 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:35:14.883 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:36:04.291 30916 main I VA_VAJobService: start job: 110008
+12-10 19:36:04.309 30916 IO_task_12 I VA_VAJobService: onStartOperationTutorialRankSyncJob mAiSkillPush is false
+12-10 19:36:04.328 30916 Work-thread I VA_AliveCore:ContentObserver: onChange uri = [content://com.xiaomi.assist.report/aliveStatus]
+12-10 19:36:04.330 30916 IO_task_12 I VA_AliveCore:AliveStatusUploader: queryAliveItem start ,debug false
+12-10 19:36:04.338 30916 IO_task_12 I VA_AliveCore:AliveStatusUploader: queryAliveItem end ,time interval too short
+12-10 19:36:04.341 30916 main I VA_VAJobService: start job: 110013
+12-10 19:36:04.357 30916 main I VA_VAJobService: start job: 110004
+12-10 19:36:04.396 30916 Work-thread I VA_SimpleTask: Start: UpdateHelper 1796902564396
+12-10 19:36:04.507 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:36:04.514 30916 main I VA_VAJobService: start job: 110006
+12-10 19:36:04.607 30916 main I VA_VAJobService: start job: 110011
+12-10 19:36:04.609 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_ON
+12-10 19:36:04.609 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-10 19:36:04.610 30916 IO_task_12 I VA_SimpleTask: Start: UpdateHelper 1796902564609
+12-10 19:36:04.611 30916 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_ON:android.intent.action.SCREEN_ON
+12-10 19:36:04.628 30916 main I VA_VAJobService: start job: 110012
+12-10 19:36:04.630 30916 IO_task_12 I VA_SimpleTask: Start: UpdateHelper 1796902564630
+12-10 19:36:04.681 30916 main I VA_VAJobService: start job: 110007
+12-10 19:36:04.687 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:36:04.703 30916 IO_task_12 I VA_CTAUtils: isUseOldVersion isOldFileExit false isNewFileExit true
+12-10 19:36:04.703 30916 IO_task_12 I VA_CTAUtils: isUseOldVersion new file is exists
+12-10 19:36:04.703 30916 IO_task_12 I VA_VAJobService: copyOldVersion new file is exists
+12-10 19:36:04.707 30916 IO_task_13 I VA_AivsSDK-[AIVS 14789-IO_task_13] OAuthProvider: getAuthHeader: forceRefresh : false isTrack : false
+12-10 19:36:04.750 30916 IO_task_12 I VA_VAJobService: requestPrivacyUpdate privacyUpdate: -5
+12-10 19:36:04.830 30916 IO_task_12 E VA_VAJobService: requestPrivacyUpdate exception: com.alibaba.fastjson.JSONException: syntax error,except start with { or [,but actually start with int
+12-10 19:36:05.145 30916 main I VA_SimpleTask: Finish: UpdateHelper 1796902564396 used time:749
+12-10 19:36:05.146 30916 pool-13-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 19:36:05.146 30916 pool-13-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 19:36:05.146 30916 pool-13-thread-4 I VA_FullDuplexHelper: supportInternal = false complete
+12-10 19:36:05.148 30916 IO_task_12 I VA_AivsSDK-[AIVS 14788-IO_task_12] OAuthProvider: getAuthHeader: forceRefresh : false isTrack : false
+12-10 19:36:05.150 30916 pool-13-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 19:36:05.150 30916 pool-13-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 19:36:05.247 30916 pool-13-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 19:36:05.248 30916 pool-13-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 19:36:05.248 30916 pool-13-thread-4 I VA_FullDuplexHelper: supportInternal = false complete
+12-10 19:36:05.248 30916 pool-13-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 19:36:05.248 30916 pool-13-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 19:36:05.250 30916 main I VA_SimpleTask: Finish: UpdateHelper 1796902564609 used time:641
+12-10 19:36:05.252 30916 IO_task_13 I VA_AivsSDK-[AIVS 14789-IO_task_13] OAuthProvider: getAuthHeader: forceRefresh : false isTrack : false
+12-10 19:36:05.339 30916 pool-13-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 19:36:05.339 30916 pool-13-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 19:36:05.339 30916 pool-13-thread-4 I VA_FullDuplexHelper: supportInternal = false complete
+12-10 19:36:05.340 30916 pool-13-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 19:36:05.340 30916 pool-13-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 19:36:05.345 30916 main I VA_SimpleTask: Finish: UpdateHelper 1796902564630 used time:715
+12-10 19:36:05.619 30916 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: SecurityCenterHelper.getUserId:0
+12-10 19:36:05.647 30916 IO_task_12 I VA_XAUpdate:UpdateHelper: notifyDataReceive: downloadinfo=fileName = commercial_package_white_list.json
+downloadResultSucc = false
+downloadFailReason = serverVersion <= clientVersion : serverVersion = 3 clientVersion = 3
+process = 0
+version = -1
+12-10 19:36:05.647 30916 pool-13-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 19:36:05.648 30916 pool-13-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 19:36:05.648 30916 IO_task_12 I VA_VAJobService: download white package config = fileName = commercial_package_white_list.json
+downloadResultSucc = false
+downloadFailReason = serverVersion <= clientVersion : serverVersion = 3 clientVersion = 3
+process = 0
+version = -1
+12-10 19:36:05.648 30916 IO_task_12 E VA_FileUtils: clearCache commercial_package_white_list.json
+12-10 19:36:05.648 30916 pool-13-thread-4 I VA_FullDuplexHelper: supportInternal = false complete
+12-10 19:36:05.648 30916 pool-13-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 19:36:05.648 30916 pool-13-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 19:36:05.649 30916 IO_task_13 I VA_XAUpdate:UpdateHelper: notifyDataReceive: downloadinfo=fileName = xiaoai_csj_ad_config.json
+downloadResultSucc = false
+downloadFailReason = serverVersion <= clientVersion : serverVersion = 1 clientVersion = 1
+process = 0
+version = -1
+12-10 19:36:05.650 30916 IO_task_13 E VA_FileUtils: clearCache xiaoai_csj_ad_config.json
+12-10 19:36:05.652 30916 IO_task_14 I VA_XAUpdate:UpdateHelper: notifyDataReceive: downloadinfo=fileName = screen_recognition_package_black_list_config.json
+downloadResultSucc = false
+downloadFailReason = serverVersion <= clientVersion : serverVersion = 58 clientVersion = 58
+process = 0
+version = -1
+12-10 19:36:05.652 30916 pool-13-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 19:36:05.652 30916 pool-13-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 19:36:05.652 30916 pool-13-thread-4 I VA_FullDuplexHelper: supportInternal = false complete
+12-10 19:36:05.652 30916 pool-13-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 19:36:05.652 30916 pool-13-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 19:36:05.654 30916 IO_task_14 I VA_VAJobService: download white package config = fileName = screen_recognition_package_black_list_config.json
+downloadResultSucc = false
+downloadFailReason = serverVersion <= clientVersion : serverVersion = 58 clientVersion = 58
+process = 0
+version = -1
+12-10 19:36:05.655 30916 IO_task_14 E VA_FileUtils: clearCache screen_recognition_package_black_list_config.json
+12-10 19:36:05.656 30916 pool-13-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 19:36:05.656 30916 pool-13-thread-4 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-10 19:36:05.656 30916 pool-13-thread-4 I VA_FullDuplexHelper: supportInternal = false complete
+12-10 19:36:05.656 30916 pool-13-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 19:36:05.656 30916 pool-13-thread-4 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-10 19:36:05.661 30916 IO_task_12 I VA_CSJAdCloudConfig: xiaoai_csj_ad_config.json is_ad_show_enable=true
+12-10 19:36:28.930 30916 IO_task_15 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.ui.LauncherUI}
+12-10 19:36:28.931 30916 IO_task_15 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:36:33.032 30916 IO_task_15 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.plugin.brandservice.ui.flutter.BizFlutterTLFlutterViewActivity}
+12-10 19:36:33.032 30916 IO_task_15 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:36:37.002 30916 IO_task_15 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.plugin.brandservice.ui.timeline.preload.ui.TmplWebViewMMUI}
+12-10 19:36:37.003 30916 IO_task_15 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:36:38.269 30916 IO_task_15 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.plugin.webview.stub.WebViewStubProxyUI}
+12-10 19:36:38.270 30916 IO_task_15 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:36:38.406 30916 IO_task_15 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.plugin.brandservice.ui.timeline.preload.ui.TmplWebViewMMUI}
+12-10 19:36:38.407 30916 IO_task_15 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:37:34.475 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:37:34.610 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_OFF
+12-10 19:37:34.610 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-10 19:37:34.611 30916 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_OFF:android.intent.action.SCREEN_OFF
+12-10 19:37:34.612 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:37:47.186 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:37:47.192 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:38:00.033 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:38:00.041 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:40:18.923 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:40:18.925 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:40:28.695 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:40:28.701 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:40:28.719 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:40:28.740 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:40:37.558 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:40:37.561 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:41:16.665 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.plugin.brandservice.ui.timeline.preload.ui.TmplWebViewMMUI}
+12-10 19:41:16.760 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:41:16.825 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_ON
+12-10 19:41:16.825 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-10 19:41:16.825 30916 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_ON:android.intent.action.SCREEN_ON
+12-10 19:41:17.850 30916 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: SecurityCenterHelper.getUserId:0
+12-10 19:41:18.360 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.plugin.brandservice.ui.flutter.BizFlutterTLFlutterViewActivity}
+12-10 19:41:18.360 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:41:25.810 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.ui.LauncherUI}
+12-10 19:41:25.810 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:41:27.270 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:41:27.400 30916 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.miui.gallery
+12-10 19:41:27.511 30916 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.gallery from=com.tencent.mm fromPkg=com.miui.gallery
+12-10 19:41:27.536 30916 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-10 19:41:27.578 30916 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-10 19:41:27.827 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.gallery/com.miui.gallery.activity.PhotoPreviewSelectActivity}
+12-10 19:41:27.828 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:41:28.842 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:41:29.000 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:41:29.260 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.gallery/com.miui.gallery.activity.HomePageActivity}
+12-10 19:41:29.260 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:41:33.308 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.gallery/com.miui.gallery.activity.InternalPhotoPageActivity}
+12-10 19:41:33.309 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:41:37.573 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.gallery/com.miui.gallery.activity.HomePageActivity}
+12-10 19:41:37.573 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:41:40.917 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.gallery/com.miui.gallery.activity.InternalPhotoPageActivity}
+12-10 19:41:40.917 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:41:42.165 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.gallery/com.miui.gallery.activity.HomePageActivity}
+12-10 19:41:42.165 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:41:43.577 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.gallery/com.miui.gallery.activity.InternalPhotoPageActivity}
+12-10 19:41:43.577 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:41:44.788 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.gallery/com.miui.gallery.activity.HomePageActivity}
+12-10 19:41:44.789 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:41:45.029 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.gallery/com.miui.gallery.activity.InternalPhotoPageActivity}
+12-10 19:41:45.029 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:41:50.901 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.gallery/com.miui.gallery.activity.HomePageActivity}
+12-10 19:41:50.901 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:41:52.966 30916 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.miui.home
+12-10 19:41:52.966 30916 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.home from=com.miui.gallery fromPkg=com.miui.home
+12-10 19:41:52.966 30916 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-10 19:41:52.966 30916 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-10 19:41:53.044 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-10 19:41:53.044 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:41:54.038 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:41:56.239 30916 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.dragon.read
+12-10 19:41:56.239 30916 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.dragon.read from=com.miui.home fromPkg=com.dragon.read
+12-10 19:41:56.239 30916 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-10 19:41:56.239 30916 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-10 19:41:57.435 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.pages.main.MainFragmentActivity}
+12-10 19:41:57.435 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:41:57.637 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.pages.main.MainFragmentActivity}
+12-10 19:41:57.637 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:41:57.814 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:42:09.742 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.component.biz.impl.bookshelf.bookgroup.BookGroupActivity}
+12-10 19:42:09.742 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:42:10.935 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 19:42:10.935 30916 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:42:52.235 30916 IO_task_18 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.social.ideapost.view.IdeaPostActivity}
+12-10 19:42:52.235 30916 IO_task_18 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:42:55.047 30916 IO_task_18 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 19:42:55.047 30916 IO_task_18 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:42:56.892 30916 IO_task_18 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.component.biz.impl.bookshelf.bookgroup.BookGroupActivity}
+12-10 19:42:56.892 30916 IO_task_18 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:43:08.939 30916 IO_task_18 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 19:43:08.939 30916 IO_task_18 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:43:19.578 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_OFF
+12-10 19:43:19.578 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-10 19:43:19.578 30916 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_OFF:android.intent.action.SCREEN_OFF
+12-10 19:43:19.660 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:43:19.667 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:43:20.617 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:43:20.621 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:43:20.995 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:43:20.999 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:43:23.562 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:43:23.565 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:43:23.626 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:43:23.646 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:44:26.393 30916 IO_task_18 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 19:44:26.397 30916 IO_task_18 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:44:26.478 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_ON
+12-10 19:44:26.478 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-10 19:44:26.478 30916 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_ON:android.intent.action.SCREEN_ON
+12-10 19:44:27.562 30916 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: SecurityCenterHelper.getUserId:0
+12-10 19:45:44.290 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_OFF
+12-10 19:45:44.292 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-10 19:45:44.293 30916 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_OFF:android.intent.action.SCREEN_OFF
+12-10 19:45:44.357 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:45:44.395 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:46:52.255 30916 IO_task_19 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 19:46:52.256 30916 IO_task_19 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:46:52.433 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_ON
+12-10 19:46:52.433 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-10 19:46:52.434 30916 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_ON:android.intent.action.SCREEN_ON
+12-10 19:46:53.436 30916 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: SecurityCenterHelper.getUserId:0
+12-10 19:47:05.292 30916 Work-thread I VA_NetworkStateReceiver: network state changed: true
+12-10 19:47:05.493 30916 Work-thread I VA_MemorySyncHelper: 网络已连接,doSyncIfNeed
+12-10 19:47:05.497 30916 main I VA_AivsSDK-[AIVS 2-main] NetworkUtils: onReceive: CONNECTIVITY_ACTION, type=1
+12-10 19:47:05.499 30916 main I VA_AivsSDK-[AIVS 2-main] NetworkUtils: onReceive: CONNECTIVITY_ACTION, type=1
+12-10 19:47:05.499 30916 main I VA_AivsSDK-[AIVS 2-main] NetworkUtils: onReceive: CONNECTIVITY_ACTION, type=1
+12-10 19:47:05.521 30916 main I VA_AivsSDK-[AIVS 2-main] NetworkUtils: onReceive: CONNECTIVITY_ACTION, type=0
+12-10 19:47:05.521 30916 main I VA_AivsSDK-[AIVS 2-main] NetworkUtils: onReceive: CONNECTIVITY_ACTION, type=0
+12-10 19:47:05.523 30916 main I VA_AivsSDK-[AIVS 2-main] NetworkUtils: onReceive: CONNECTIVITY_ACTION, type=0
+12-10 19:47:05.530 30916 Work-thread I VA_MemorySyncHelper: doSyncIfNeed scheduled with delay: 12.984766666666667 minutes
+12-10 19:47:05.742 30916 Work-thread I VA_NetworkStateReceiver: network state changed: true
+12-10 19:47:05.742 30916 Work-thread I VA_MemorySyncHelper: 网络已连接,doSyncIfNeed
+12-10 19:47:05.742 30916 Work-thread I VA_MemorySyncHelper: doSyncIfNeed scheduled with delay: 9.463316666666666 minutes
+12-10 19:47:14.104 30916 main I VA_AivsSDK-[AIVS 2-main] NetworkUtils: onReceive: CONNECTIVITY_ACTION, type=0
+12-10 19:47:14.104 30916 main I VA_AivsSDK-[AIVS 2-main] NetworkUtils: onReceive: CONNECTIVITY_ACTION, type=0
+12-10 19:47:14.104 30916 main I VA_AivsSDK-[AIVS 2-main] NetworkUtils: onReceive: CONNECTIVITY_ACTION, type=0
+12-10 19:47:14.105 30916 main I VA_AivsSDK-[AIVS 2-main] NetworkUtils: onReceive: CONNECTIVITY_ACTION, type=1
+12-10 19:47:14.106 30916 main I VA_AivsSDK-[AIVS 2-main] NetworkUtils: onReceive: CONNECTIVITY_ACTION, type=1
+12-10 19:47:14.106 30916 main I VA_AivsSDK-[AIVS 2-main] NetworkUtils: onReceive: CONNECTIVITY_ACTION, type=1
+12-10 19:47:14.111 30916 Work-thread I VA_NetworkStateReceiver: network state changed: true
+12-10 19:47:14.111 30916 Work-thread I VA_MemorySyncHelper: 网络已连接,doSyncIfNeed
+12-10 19:47:14.111 30916 Work-thread I VA_MemorySyncHelper: doSyncIfNeed scheduled with delay: 3.18355 minutes
+12-10 19:47:14.116 30916 Work-thread I VA_NetworkStateReceiver: network state changed: true
+12-10 19:47:14.116 30916 Work-thread I VA_MemorySyncHelper: 网络已连接,doSyncIfNeed
+12-10 19:47:14.116 30916 Work-thread I VA_MemorySyncHelper: doSyncIfNeed scheduled with delay: 25.046333333333333 minutes
+12-10 19:47:50.428 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:47:50.430 30916 IO_task_20 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-10 19:47:50.430 30916 IO_task_20 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:47:51.641 30916 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.miui.home
+12-10 19:47:51.641 30916 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.home from=com.dragon.read fromPkg=com.miui.home
+12-10 19:47:51.641 30916 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-10 19:47:51.641 30916 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-10 19:47:52.478 30916 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.tencent.mm
+12-10 19:47:52.478 30916 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.tencent.mm from=com.miui.home fromPkg=com.tencent.mm
+12-10 19:47:52.479 30916 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-10 19:47:52.480 30916 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-10 19:47:52.678 30916 IO_task_20 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.ui.LauncherUI}
+12-10 19:47:52.678 30916 IO_task_20 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:47:53.464 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:47:56.636 30916 IO_task_20 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.ui.container.MMCommonActivity}
+12-10 19:47:56.636 30916 IO_task_20 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:47:56.685 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:47:57.321 30916 IO_task_20 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.pluginsdk.ui.tools.MiniQBReaderUI}
+12-10 19:47:57.321 30916 IO_task_20 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:48:23.988 30916 IO_task_21 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.ui.LauncherUI}
+12-10 19:48:23.988 30916 IO_task_21 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:48:24.094 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:48:24.956 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:48:24.957 30916 IO_task_21 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-10 19:48:24.957 30916 IO_task_21 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:48:25.727 30916 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.dragon.read
+12-10 19:48:25.734 30916 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.dragon.read from=com.tencent.mm fromPkg=com.dragon.read
+12-10 19:48:25.734 30916 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-10 19:48:25.734 30916 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-10 19:48:25.843 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:48:25.917 30916 IO_task_21 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 19:48:25.917 30916 IO_task_21 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:48:26.677 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:48:29.239 30916 IO_task_21 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-10 19:48:29.239 30916 IO_task_21 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:48:29.248 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:48:30.077 30916 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.miui.home
+12-10 19:48:30.078 30916 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.home from=com.dragon.read fromPkg=com.miui.home
+12-10 19:48:30.078 30916 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-10 19:48:30.079 30916 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-10 19:48:33.021 30916 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.autonavi.minimap
+12-10 19:48:33.021 30916 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.autonavi.minimap from=com.miui.home fromPkg=com.autonavi.minimap
+12-10 19:48:33.021 30916 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-10 19:48:33.021 30916 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-10 19:48:33.697 30916 IO_task_21 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.autonavi.minimap/com.autonavi.map.activity.NewMapActivity}
+12-10 19:48:33.698 30916 IO_task_21 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:48:33.914 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:50:25.271 30916 Single_task_1 I VA_MemorySyncHelper: doSyncIfNeed , needSyncMemory = false , needSyncFavorite = false, needSyncPrivate = 1
+12-10 19:50:25.323 30916 Single_task_1 I VA_MemoryDbAccess: getTotalCount = 0
+12-10 19:50:25.324 30916 Single_task_1 I VA_MemorySyncHelper: needDeleteAll = true, hasSyncClear = true
+12-10 19:50:25.324 30916 Single_task_1 I VA_MemorySyncHelper: NO Need SyncMemory
+12-10 19:55:08.519 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_OFF
+12-10 19:55:08.520 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-10 19:55:08.520 30916 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_OFF:android.intent.action.SCREEN_OFF
+12-10 19:55:08.865 30916 TopAppChangedObserver-thread I VA_ElapsedTimeUtils: ActivityUtils getTopActivity overtime cost = 53
+12-10 19:55:08.865 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:55:08.924 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:56:49.995 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_ON
+12-10 19:56:49.995 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-10 19:56:49.995 30916 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_ON:android.intent.action.SCREEN_ON
+12-10 19:56:50.200 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:56:50.366 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:56:51.120 30916 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: SecurityCenterHelper.getUserId:0
+12-10 19:56:51.284 30916 IO_task_23 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.autonavi.minimap/com.autonavi.map.activity.NewMapActivity}
+12-10 19:56:51.409 30916 IO_task_23 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:56:56.175 30916 IO_task_23 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-10 19:56:56.176 30916 IO_task_23 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:56:56.212 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:56:57.921 30916 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.miui.home
+12-10 19:56:57.968 30916 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.home from=com.autonavi.minimap fromPkg=com.miui.home
+12-10 19:56:57.982 30916 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-10 19:56:58.008 30916 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-10 19:56:58.656 30916 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.tencent.mm
+12-10 19:56:58.662 30916 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.tencent.mm from=com.miui.home fromPkg=com.tencent.mm
+12-10 19:56:58.662 30916 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-10 19:56:58.662 30916 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-10 19:56:59.074 30916 IO_task_23 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.ui.LauncherUI}
+12-10 19:56:59.074 30916 IO_task_23 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:56:59.720 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:56:59.998 30916 IO_task_23 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.ui.container.MMCommonActivity}
+12-10 19:56:59.999 30916 IO_task_23 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:57:00.073 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 19:57:01.527 30916 IO_task_23 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.pluginsdk.ui.tools.MiniQBReaderUI}
+12-10 19:57:01.528 30916 IO_task_23 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 19:57:38.333 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!

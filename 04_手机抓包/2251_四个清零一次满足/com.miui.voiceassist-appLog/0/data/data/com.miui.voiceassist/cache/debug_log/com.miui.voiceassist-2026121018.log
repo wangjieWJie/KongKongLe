@@ -1,0 +1,70 @@
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: none
+
+12-10 17:59:47.208 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 17:59:47.239 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:01:44.631 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:01:44.638 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:02:20.248 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:02:20.251 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:03:27.400 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:03:27.417 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:09:46.551 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:09:46.584 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:13:27.405 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:13:27.412 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:19:46.521 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:19:46.565 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:23:27.418 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:23:27.421 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:25:31.859 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:25:31.894 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:25:31.932 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_ON
+12-10 18:25:31.933 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-10 18:25:31.933 30916 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_ON:android.intent.action.SCREEN_ON
+12-10 18:25:32.942 30916 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: SecurityCenterHelper.getUserId:0
+12-10 18:25:33.847 30916 IO_task_10 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.ui.LauncherUI}
+12-10 18:25:33.867 30916 IO_task_10 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 18:25:39.959 30916 IO_task_10 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.plugin.voip.ui.VideoActivity}
+12-10 18:25:39.959 30916 IO_task_10 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 18:26:34.092 30916 IO_task_11 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.ui.LauncherUI}
+12-10 18:26:34.092 30916 IO_task_11 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 18:26:36.627 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:26:36.743 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_OFF
+12-10 18:26:36.743 30916 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-10 18:26:36.745 30916 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_OFF:android.intent.action.SCREEN_OFF
+12-10 18:26:37.033 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:27:10.867 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:27:10.871 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:27:12.803 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:27:12.807 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:27:35.327 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:27:35.333 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:29:35.206 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:29:35.218 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:29:35.267 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:29:35.282 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:33:54.218 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:33:54.233 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:34:46.560 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:34:46.573 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:39:46.546 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:44:46.555 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:47:51.104 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:47:51.112 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:47:54.532 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:47:54.534 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:49:07.999 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:49:08.009 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:49:09.482 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:49:09.496 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:50:18.114 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:50:18.118 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:50:34.206 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:50:34.209 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:54:46.557 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 18:57:51.115 30916 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!

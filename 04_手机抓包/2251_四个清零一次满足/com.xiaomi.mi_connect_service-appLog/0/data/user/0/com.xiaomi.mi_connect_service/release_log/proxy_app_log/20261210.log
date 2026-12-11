@@ -1,0 +1,722 @@
+BasicInfo: {VersionName=4.1.276.10, InstanceId=}
+12-10 00:01:58.807 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 00:01:58.811 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 00:01:58.818 6710 31412 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-10 00:01:58.826 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 00:20:35.910 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 00:20:35.912 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 00:20:35.913 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 00:20:35.913 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 00:20:35.915 6710 5189 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 00:20:37.615 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-10 00:31:33.999 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-10 02:02:42.081 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.google.android.ext.services
+12-10 02:02:42.696 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 02:02:42.697 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 02:02:42.699 6710 10102 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-10 02:02:42.711 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 02:03:00.144 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 02:03:00.166 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 02:03:00.166 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 02:03:00.166 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 02:03:00.169 6710 10102 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 02:03:10.239 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 02:03:10.239 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 02:03:10.239 6710 10102 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-10 02:03:10.242 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 03:35:05.519 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-10 04:43:39.301 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-10 05:45:11.783 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-10 07:15:01.849 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 07:15:01.857 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 07:15:01.857 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 07:15:01.857 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 07:15:01.859 6710 19183 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 07:15:02.636 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-10 07:15:28.389 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 07:15:28.389 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 07:15:28.389 6710 19183 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-10 07:15:28.392 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 08:21:48.302 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-10 09:00:01.350 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 09:00:01.359 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 09:00:01.360 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 09:00:01.360 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 09:00:01.362 6710 9525 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 09:00:02.150 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-10 09:00:17.741 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 09:00:17.742 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 09:00:17.742 6710 9525 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-10 09:00:17.745 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 10:01:53.957 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-10 11:07:26.531 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-10 12:09:53.956 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 12:09:53.963 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 12:09:53.963 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 12:09:53.963 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 12:09:53.968 6710 2200 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 12:16:27.582 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-10 13:16:20.632 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.google.android.ext.services
+12-10 13:16:23.720 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 13:16:23.721 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 13:16:23.722 6710 24885 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-10 13:16:23.735 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 13:16:25.761 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.google.android.ext.services
+12-10 13:36:57.500 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 13:36:57.509 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 13:36:57.513 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 13:36:57.513 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 13:36:57.515 6710 29648 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 13:37:00.571 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-10 14:26:33.544 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 14:26:33.547 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 14:26:33.593 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 14:26:33.612 6710 20252 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-10 14:26:35.182 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 14:26:35.186 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 14:26:35.187 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 14:26:35.187 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 14:26:35.188 6710 20252 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 14:26:36.292 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-10 15:29:43.857 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-10 15:38:26.091 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 15:38:26.093 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 15:38:26.118 6710 15003 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-10 15:38:26.121 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 15:38:28.326 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.google.android.ext.services
+12-10 15:39:58.591 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 15:39:58.592 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 15:39:58.592 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 15:39:58.592 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 15:39:58.593 6710 15003 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 15:39:59.696 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-10 15:40:04.733 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 15:40:04.733 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 15:40:04.734 6710 15003 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-10 15:40:04.735 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 15:45:20.397 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 15:45:20.397 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 15:45:20.398 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 15:45:20.398 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 15:45:20.399 6710 18282 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 15:57:47.034 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 15:57:47.035 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 15:57:47.044 6710 29946 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-10 15:57:47.044 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 16:31:28.210 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 16:31:28.218 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 16:31:28.219 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 16:31:28.220 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 16:31:28.232 6710 8724 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 16:31:31.144 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 16:31:31.146 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 16:31:31.146 6710 8724 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-10 16:31:31.148 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 16:44:51.354 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-10 17:41:24.774 6710 7307 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 0address is 54:**:**:**:**:22
+12-10 17:41:51.004 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.mi.health
+12-10 17:42:00.960 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 17:42:00.966 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 17:42:00.969 6710 31831 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 17:42:00.979 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 17:42:00.979 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 17:42:01.293 6710 7307 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 2address is 54:**:**:**:**:22
+12-10 17:42:21.518 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 17:42:21.519 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 17:42:21.519 6710 31831 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-10 17:42:21.552 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 17:49:50.166 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-10 18:25:31.804 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 18:25:31.804 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 18:25:31.805 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 18:25:31.805 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 18:25:31.812 6710 8936 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 18:25:32.596 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-10 18:26:36.492 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 18:26:36.492 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 18:26:36.504 6710 10557 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-10 18:26:36.542 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 19:30:36.005 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-10 19:36:04.443 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 19:36:04.453 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 19:36:04.473 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 19:36:04.477 6710 20335 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 19:36:04.478 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 19:36:05.336 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-10 19:37:34.347 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 19:37:34.349 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 19:37:34.351 6710 22068 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-10 19:37:34.366 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 19:41:16.618 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 19:41:16.666 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 19:41:16.666 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 19:41:16.666 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 19:41:16.666 6710 22068 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 19:43:19.223 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 19:43:19.224 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 19:43:19.227 6710 28616 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-10 19:43:19.267 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 19:44:26.163 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 19:44:26.186 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 19:44:26.186 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 19:44:26.186 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 19:44:26.189 6710 28616 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 19:45:44.013 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 19:45:44.015 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 19:45:44.033 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 19:45:44.034 6710 29942 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-10 19:46:52.276 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 19:46:52.276 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 19:46:52.276 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 19:46:52.276 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 19:46:52.276 6710 29942 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 19:55:08.111 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 19:55:08.111 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 19:55:08.116 6710 12181 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-10 19:55:08.124 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 19:56:49.552 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 19:56:49.558 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 19:56:49.558 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 19:56:49.558 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 19:56:49.564 6710 12181 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 19:57:38.546 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 19:57:38.546 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 19:57:38.549 6710 12181 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-10 19:57:38.565 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 20:06:23.315 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 20:06:23.327 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 20:06:23.328 6710 17322 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 20:06:23.343 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 20:06:23.343 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 20:07:35.048 6710 2390 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 2address is 26:**:**:**:**:32
+12-10 20:09:40.001 6710 2390 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 0address is 26:**:**:**:**:32
+12-10 20:10:54.761 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 20:10:54.761 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 20:10:54.763 6710 23493 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled true
+12-10 20:10:54.766 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 20:13:07.282 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 20:13:07.287 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 20:13:07.287 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 20:13:07.287 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 20:13:07.288 6710 23493 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 20:13:29.473 6710 7524 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 2address is 26:**:**:**:**:32
+12-10 20:21:41.306 6710 7524 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 2address is 80:**:**:**:**:91
+12-10 20:21:56.144 6710 7979 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 0address is 80:**:**:**:**:91
+12-10 20:22:00.618 6710 7524 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 2address is 80:**:**:**:**:91
+12-10 20:22:20.244 6710 7979 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 0address is 80:**:**:**:**:91
+12-10 20:22:28.279 6710 2390 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 2address is 80:**:**:**:**:91
+12-10 20:22:32.743 6710 7524 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 0address is 80:**:**:**:**:91
+12-10 20:28:08.356 6710 2390 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 2address is 80:**:**:**:**:91
+12-10 20:28:23.026 6710 7979 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 0address is 80:**:**:**:**:91
+12-10 20:30:37.392 6710 7524 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 2address is 80:**:**:**:**:91
+12-10 20:30:52.355 6710 25302 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 0address is 80:**:**:**:**:91
+12-10 20:31:08.162 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 12 New state: 13
+12-10 20:31:08.169 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 20:31:08.170 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 20:31:08.173 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 13
+12-10 20:31:08.173 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 20:31:08.173 6710 8653 E IDM-BluetoothRfcommServerImpl: Socket Type accept() failed
+java.io.IOException: read failed, socket might closed or timeout, read ret: -1
+	at android.bluetooth.BluetoothSocket.readAll(BluetoothSocket.java:987)
+	at android.bluetooth.BluetoothSocket.waitSocketSignal(BluetoothSocket.java:940)
+	at android.bluetooth.BluetoothSocket.accept(BluetoothSocket.java:651)
+	at android.bluetooth.BluetoothServerSocket.accept(BluetoothServerSocket.java:195)
+	at android.bluetooth.BluetoothServerSocket.accept(BluetoothServerSocket.java:178)
+	at com.xiaomi.continuity.proxy.BluetoothRfcommServerStubImpl$AcceptThread.lambda$run$0(Unknown Source:147)
+	at com.xiaomi.continuity.proxy.BluetoothRfcommServerStubImpl$AcceptThread.a(Unknown Source:0)
+	at com.xiaomi.continuity.proxy.f0.run(Unknown Source:2)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1251)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:668)
+	at java.lang.Thread.run(Thread.java:1012)
+12-10 20:31:08.173 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 20:31:08.173 6710 8653 I IDM-BluetoothRfcommServerImpl: END mAcceptThread, socket Type: 
+12-10 20:31:08.173 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 20:31:08.173 6710 6710 E IDM-BleGattServer: Remove Primary Service
+12-10 20:31:08.668 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 13 New state: 10
+12-10 20:31:08.668 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 20:31:08.668 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 20:31:08.668 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 10
+12-10 20:31:08.668 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 20:31:08.668 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 20:31:08.669 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 20:31:09.480 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.android.bluetooth
+12-10 20:31:10.740 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 10 New state: 11
+12-10 20:31:10.740 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 20:31:10.740 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 20:31:10.740 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 11
+12-10 20:31:10.740 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 20:31:10.740 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 20:31:10.740 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 20:31:11.185 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 11 New state: 12
+12-10 20:31:11.185 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 20:31:11.185 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: ON
+12-10 20:31:11.185 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 12
+12-10 20:31:11.185 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 20:31:11.185 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to ON, start bleGatt service
+12-10 20:31:11.185 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: ON
+12-10 20:31:11.185 6710 10105 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 20:31:11.191 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 20:31:11.191 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 20:31:11.198 6710 8653 I IDM-BluetoothRfcommServerImpl: enable page scan
+12-10 20:31:11.212 6710 8653 W IDM-BluetoothRfcommServerImpl: enable page scan fail, page scan is already enable
+12-10 20:31:11.951 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.android.bluetooth
+12-10 20:31:13.369 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.mi.health
+12-10 20:31:34.858 6710 2389 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 2address is 26:**:**:**:**:32
+12-10 20:32:04.488 6710 7307 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 0address is 26:**:**:**:**:32
+12-10 20:32:14.113 6710 7524 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 2address is 26:**:**:**:**:32
+12-10 20:32:47.260 6710 2386 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 0address is 26:**:**:**:**:32
+12-10 20:33:03.628 6710 2386 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 2address is 26:**:**:**:**:32
+12-10 20:33:25.341 6710 2389 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 0address is 26:**:**:**:**:32
+12-10 20:33:26.008 6710 2389 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 2address is 26:**:**:**:**:32
+12-10 20:33:44.332 6710 7524 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 0address is 26:**:**:**:**:32
+12-10 20:33:45.310 6710 2389 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 2address is 26:**:**:**:**:32
+12-10 20:34:18.425 6710 7524 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 0address is 26:**:**:**:**:32
+12-10 20:34:39.072 6710 2389 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 2address is 26:**:**:**:**:32
+12-10 20:34:46.338 6710 2389 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 0address is 26:**:**:**:**:32
+12-10 20:35:05.212 6710 7524 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 2address is 26:**:**:**:**:32
+12-10 20:43:25.967 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-10 20:49:18.603 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.screenshot
+12-10 20:58:04.297 6710 2386 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 2address is 48:**:**:**:**:D1
+12-10 20:58:10.355 6710 7524 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 0address is 48:**:**:**:**:D1
+12-10 20:58:18.099 6710 7524 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 0address is 26:**:**:**:**:32
+12-10 20:59:51.428 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 12 New state: 13
+12-10 20:59:51.429 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 20:59:51.430 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 20:59:51.430 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 13
+12-10 20:59:51.430 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 20:59:51.430 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 20:59:51.430 6710 6710 E IDM-BleGattServer: Remove Primary Service
+12-10 20:59:51.430 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 20:59:51.444 6710 8653 E IDM-BluetoothRfcommServerImpl: Socket Type accept() failed
+java.io.IOException: read failed, socket might closed or timeout, read ret: -1
+	at android.bluetooth.BluetoothSocket.readAll(BluetoothSocket.java:987)
+	at android.bluetooth.BluetoothSocket.waitSocketSignal(BluetoothSocket.java:940)
+	at android.bluetooth.BluetoothSocket.accept(BluetoothSocket.java:651)
+	at android.bluetooth.BluetoothServerSocket.accept(BluetoothServerSocket.java:195)
+	at android.bluetooth.BluetoothServerSocket.accept(BluetoothServerSocket.java:178)
+	at com.xiaomi.continuity.proxy.BluetoothRfcommServerStubImpl$AcceptThread.lambda$run$0(Unknown Source:147)
+	at com.xiaomi.continuity.proxy.BluetoothRfcommServerStubImpl$AcceptThread.a(Unknown Source:0)
+	at com.xiaomi.continuity.proxy.f0.run(Unknown Source:2)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1251)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:668)
+	at java.lang.Thread.run(Thread.java:1012)
+12-10 20:59:51.444 6710 8653 I IDM-BluetoothRfcommServerImpl: END mAcceptThread, socket Type: 
+12-10 20:59:51.888 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 13 New state: 10
+12-10 20:59:51.888 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 20:59:51.888 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 20:59:51.888 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 10
+12-10 20:59:51.888 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 20:59:51.888 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 20:59:51.888 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 20:59:52.739 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.android.bluetooth
+12-10 20:59:54.261 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 10 New state: 11
+12-10 20:59:54.261 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 20:59:54.261 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 20:59:54.261 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 11
+12-10 20:59:54.261 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 20:59:54.261 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 20:59:54.267 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 20:59:54.690 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 11 New state: 12
+12-10 20:59:54.690 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 20:59:54.690 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: ON
+12-10 20:59:54.690 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 12
+12-10 20:59:54.691 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: ON
+12-10 20:59:54.691 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 20:59:54.691 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to ON, start bleGatt service
+12-10 20:59:54.691 6710 19707 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 20:59:54.700 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 20:59:54.700 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 20:59:54.702 6710 8653 I IDM-BluetoothRfcommServerImpl: enable page scan
+12-10 20:59:54.709 6710 8653 W IDM-BluetoothRfcommServerImpl: enable page scan fail, page scan is already enable
+12-10 20:59:55.469 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.android.bluetooth
+12-10 20:59:56.811 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.mi.health
+12-10 21:15:20.213 6710 7979 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 2address is 26:**:**:**:**:32
+12-10 21:17:51.832 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 12 New state: 13
+12-10 21:17:51.832 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 21:17:51.836 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 21:17:51.839 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 13
+12-10 21:17:51.839 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 21:17:51.839 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 21:17:51.840 6710 6710 E IDM-BleGattServer: Remove Primary Service
+12-10 21:17:51.840 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 21:17:51.841 6710 8653 E IDM-BluetoothRfcommServerImpl: Socket Type accept() failed
+java.io.IOException: read failed, socket might closed or timeout, read ret: -1
+	at android.bluetooth.BluetoothSocket.readAll(BluetoothSocket.java:987)
+	at android.bluetooth.BluetoothSocket.waitSocketSignal(BluetoothSocket.java:940)
+	at android.bluetooth.BluetoothSocket.accept(BluetoothSocket.java:651)
+	at android.bluetooth.BluetoothServerSocket.accept(BluetoothServerSocket.java:195)
+	at android.bluetooth.BluetoothServerSocket.accept(BluetoothServerSocket.java:178)
+	at com.xiaomi.continuity.proxy.BluetoothRfcommServerStubImpl$AcceptThread.lambda$run$0(Unknown Source:147)
+	at com.xiaomi.continuity.proxy.BluetoothRfcommServerStubImpl$AcceptThread.a(Unknown Source:0)
+	at com.xiaomi.continuity.proxy.f0.run(Unknown Source:2)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1251)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:668)
+	at java.lang.Thread.run(Thread.java:1012)
+12-10 21:17:51.841 6710 8653 I IDM-BluetoothRfcommServerImpl: END mAcceptThread, socket Type: 
+12-10 21:17:52.271 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 13 New state: 10
+12-10 21:17:52.271 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 21:17:52.271 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 21:17:52.271 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 10
+12-10 21:17:52.271 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 21:17:52.271 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 21:17:52.277 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 21:17:53.207 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.android.bluetooth
+12-10 21:17:54.384 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.android.bluetooth
+12-10 21:17:58.284 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 10 New state: 11
+12-10 21:17:58.284 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 21:17:58.284 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 21:17:58.284 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 11
+12-10 21:17:58.284 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 21:17:58.284 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 21:17:58.285 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 21:17:58.555 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 11 New state: 12
+12-10 21:17:58.555 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 21:17:58.555 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: ON
+12-10 21:17:58.555 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 12
+12-10 21:17:58.555 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 21:17:58.555 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to ON, start bleGatt service
+12-10 21:17:58.555 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: ON
+12-10 21:17:58.556 6710 23563 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 21:17:58.563 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 21:17:58.563 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 21:17:58.569 6710 8653 I IDM-BluetoothRfcommServerImpl: enable page scan
+12-10 21:17:58.576 6710 8653 W IDM-BluetoothRfcommServerImpl: enable page scan fail, page scan is already enable
+12-10 21:17:59.410 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.android.bluetooth
+12-10 21:18:03.620 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.mi.health
+12-10 21:18:27.827 6710 7307 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 2address is 26:**:**:**:**:32
+12-10 21:25:44.720 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 12 New state: 13
+12-10 21:25:44.720 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 21:25:44.726 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 21:25:44.726 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 13
+12-10 21:25:44.726 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 21:25:44.726 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 21:25:44.726 6710 6710 E IDM-BleGattServer: Remove Primary Service
+12-10 21:25:44.726 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 21:25:44.727 6710 8653 E IDM-BluetoothRfcommServerImpl: Socket Type accept() failed
+java.io.IOException: read failed, socket might closed or timeout, read ret: -1
+	at android.bluetooth.BluetoothSocket.readAll(BluetoothSocket.java:987)
+	at android.bluetooth.BluetoothSocket.waitSocketSignal(BluetoothSocket.java:940)
+	at android.bluetooth.BluetoothSocket.accept(BluetoothSocket.java:651)
+	at android.bluetooth.BluetoothServerSocket.accept(BluetoothServerSocket.java:195)
+	at android.bluetooth.BluetoothServerSocket.accept(BluetoothServerSocket.java:178)
+	at com.xiaomi.continuity.proxy.BluetoothRfcommServerStubImpl$AcceptThread.lambda$run$0(Unknown Source:147)
+	at com.xiaomi.continuity.proxy.BluetoothRfcommServerStubImpl$AcceptThread.a(Unknown Source:0)
+	at com.xiaomi.continuity.proxy.f0.run(Unknown Source:2)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1251)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:668)
+	at java.lang.Thread.run(Thread.java:1012)
+12-10 21:25:44.727 6710 8653 I IDM-BluetoothRfcommServerImpl: END mAcceptThread, socket Type: 
+12-10 21:25:45.287 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 13 New state: 10
+12-10 21:25:45.287 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 21:25:45.287 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 21:25:45.287 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 10
+12-10 21:25:45.287 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 21:25:45.287 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 21:25:45.287 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 21:25:46.104 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.android.bluetooth
+12-10 21:25:47.180 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.android.bluetooth
+12-10 21:25:47.783 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 10 New state: 11
+12-10 21:25:47.783 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 21:25:47.783 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 21:25:47.783 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 11
+12-10 21:25:47.783 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 21:25:47.784 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 21:25:47.784 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 21:25:48.163 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 11 New state: 12
+12-10 21:25:48.163 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 21:25:48.163 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: ON
+12-10 21:25:48.163 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 12
+12-10 21:25:48.163 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 21:25:48.163 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to ON, start bleGatt service
+12-10 21:25:48.164 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: ON
+12-10 21:25:48.164 6710 28098 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 21:25:48.169 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 21:25:48.169 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 21:25:48.185 6710 8653 I IDM-BluetoothRfcommServerImpl: enable page scan
+12-10 21:25:48.189 6710 8653 W IDM-BluetoothRfcommServerImpl: enable page scan fail, page scan is already enable
+12-10 21:25:48.966 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.android.bluetooth
+12-10 21:25:50.271 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.mi.health
+12-10 21:30:32.912 6710 7524 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 2address is 26:**:**:**:**:32
+12-10 21:39:27.192 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 12 New state: 13
+12-10 21:39:27.192 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 21:39:27.192 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 21:39:27.192 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 13
+12-10 21:39:27.192 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 21:39:27.192 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 21:39:27.192 6710 6710 E IDM-BleGattServer: Remove Primary Service
+12-10 21:39:27.193 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 21:39:27.244 6710 8653 E IDM-BluetoothRfcommServerImpl: Socket Type accept() failed
+java.io.IOException: read failed, socket might closed or timeout, read ret: -1
+	at android.bluetooth.BluetoothSocket.readAll(BluetoothSocket.java:987)
+	at android.bluetooth.BluetoothSocket.waitSocketSignal(BluetoothSocket.java:940)
+	at android.bluetooth.BluetoothSocket.accept(BluetoothSocket.java:651)
+	at android.bluetooth.BluetoothServerSocket.accept(BluetoothServerSocket.java:195)
+	at android.bluetooth.BluetoothServerSocket.accept(BluetoothServerSocket.java:178)
+	at com.xiaomi.continuity.proxy.BluetoothRfcommServerStubImpl$AcceptThread.lambda$run$0(Unknown Source:147)
+	at com.xiaomi.continuity.proxy.BluetoothRfcommServerStubImpl$AcceptThread.a(Unknown Source:0)
+	at com.xiaomi.continuity.proxy.f0.run(Unknown Source:2)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1251)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:668)
+	at java.lang.Thread.run(Thread.java:1012)
+12-10 21:39:27.244 6710 8653 I IDM-BluetoothRfcommServerImpl: END mAcceptThread, socket Type: 
+12-10 21:39:27.726 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 13 New state: 10
+12-10 21:39:27.726 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 21:39:27.726 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 21:39:27.726 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 10
+12-10 21:39:27.726 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 21:39:27.726 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 21:39:27.726 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 21:39:28.499 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.android.bluetooth
+12-10 21:39:29.632 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.android.bluetooth
+12-10 21:39:30.340 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 10 New state: 11
+12-10 21:39:30.340 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 21:39:30.340 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 21:39:30.340 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 11
+12-10 21:39:30.340 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 21:39:30.340 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 21:39:30.340 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 21:39:30.646 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 11 New state: 12
+12-10 21:39:30.647 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 21:39:30.647 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: ON
+12-10 21:39:30.647 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 12
+12-10 21:39:30.647 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 21:39:30.647 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to ON, start bleGatt service
+12-10 21:39:30.647 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: ON
+12-10 21:39:30.647 6710 16591 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 21:39:30.653 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 21:39:30.653 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 21:39:30.658 6710 8653 I IDM-BluetoothRfcommServerImpl: enable page scan
+12-10 21:39:30.666 6710 8653 W IDM-BluetoothRfcommServerImpl: enable page scan fail, page scan is already enable
+12-10 21:39:31.460 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.android.bluetooth
+12-10 21:39:35.369 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.mi.health
+12-10 21:40:02.625 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 12 New state: 13
+12-10 21:40:02.625 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 21:40:02.625 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 21:40:02.625 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 13
+12-10 21:40:02.625 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 21:40:02.627 6710 8653 E IDM-BluetoothRfcommServerImpl: Socket Type accept() failed
+java.io.IOException: read failed, socket might closed or timeout, read ret: -1
+	at android.bluetooth.BluetoothSocket.readAll(BluetoothSocket.java:987)
+	at android.bluetooth.BluetoothSocket.waitSocketSignal(BluetoothSocket.java:940)
+	at android.bluetooth.BluetoothSocket.accept(BluetoothSocket.java:651)
+	at android.bluetooth.BluetoothServerSocket.accept(BluetoothServerSocket.java:195)
+	at android.bluetooth.BluetoothServerSocket.accept(BluetoothServerSocket.java:178)
+	at com.xiaomi.continuity.proxy.BluetoothRfcommServerStubImpl$AcceptThread.lambda$run$0(Unknown Source:147)
+	at com.xiaomi.continuity.proxy.BluetoothRfcommServerStubImpl$AcceptThread.a(Unknown Source:0)
+	at com.xiaomi.continuity.proxy.f0.run(Unknown Source:2)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1251)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:668)
+	at java.lang.Thread.run(Thread.java:1012)
+12-10 21:40:02.627 6710 8653 I IDM-BluetoothRfcommServerImpl: END mAcceptThread, socket Type: 
+12-10 21:40:02.627 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 21:40:02.627 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 21:40:02.628 6710 6710 E IDM-BleGattServer: Remove Primary Service
+12-10 21:40:03.117 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 13 New state: 10
+12-10 21:40:03.117 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 21:40:03.117 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 21:40:03.117 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 10
+12-10 21:40:03.117 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 21:40:03.117 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 21:40:03.117 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 21:40:03.961 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.android.bluetooth
+12-10 21:40:05.116 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.android.bluetooth
+12-10 21:40:09.613 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 10 New state: 11
+12-10 21:40:09.613 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 21:40:09.613 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 21:40:09.613 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 11
+12-10 21:40:09.613 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 21:40:09.613 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 21:40:09.613 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 21:40:09.909 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 11 New state: 12
+12-10 21:40:09.909 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 21:40:09.909 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: ON
+12-10 21:40:09.910 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 12
+12-10 21:40:09.910 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 21:40:09.910 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to ON, start bleGatt service
+12-10 21:40:09.910 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: ON
+12-10 21:40:09.911 6710 16591 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 21:40:09.913 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 21:40:09.913 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 21:40:09.918 6710 8653 I IDM-BluetoothRfcommServerImpl: enable page scan
+12-10 21:40:09.923 6710 8653 W IDM-BluetoothRfcommServerImpl: enable page scan fail, page scan is already enable
+12-10 21:40:10.740 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.android.bluetooth
+12-10 21:40:15.966 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.mi.health
+12-10 21:40:35.027 6710 27396 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 2address is 26:**:**:**:**:32
+12-10 21:42:34.604 6710 27396 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 0address is 26:**:**:**:**:32
+12-10 21:42:34.967 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 12 New state: 13
+12-10 21:42:34.967 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 21:42:34.967 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 21:42:34.967 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 13
+12-10 21:42:34.967 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 21:42:34.968 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 21:42:34.968 6710 6710 E IDM-BleGattServer: Remove Primary Service
+12-10 21:42:34.968 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 21:42:34.969 6710 8653 E IDM-BluetoothRfcommServerImpl: Socket Type accept() failed
+java.io.IOException: read failed, socket might closed or timeout, read ret: -1
+	at android.bluetooth.BluetoothSocket.readAll(BluetoothSocket.java:987)
+	at android.bluetooth.BluetoothSocket.waitSocketSignal(BluetoothSocket.java:940)
+	at android.bluetooth.BluetoothSocket.accept(BluetoothSocket.java:651)
+	at android.bluetooth.BluetoothServerSocket.accept(BluetoothServerSocket.java:195)
+	at android.bluetooth.BluetoothServerSocket.accept(BluetoothServerSocket.java:178)
+	at com.xiaomi.continuity.proxy.BluetoothRfcommServerStubImpl$AcceptThread.lambda$run$0(Unknown Source:147)
+	at com.xiaomi.continuity.proxy.BluetoothRfcommServerStubImpl$AcceptThread.a(Unknown Source:0)
+	at com.xiaomi.continuity.proxy.f0.run(Unknown Source:2)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1251)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:668)
+	at java.lang.Thread.run(Thread.java:1012)
+12-10 21:42:34.969 6710 8653 I IDM-BluetoothRfcommServerImpl: END mAcceptThread, socket Type: 
+12-10 21:42:35.344 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 13 New state: 10
+12-10 21:42:35.344 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 21:42:35.344 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 21:42:35.344 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 10
+12-10 21:42:35.344 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 21:42:35.344 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 21:42:35.345 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 21:42:36.264 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.android.bluetooth
+12-10 21:51:46.142 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.miui.weather2
+12-10 21:55:28.849 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 21:55:28.850 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 21:55:28.851 6710 21225 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled false
+12-10 21:57:00.650 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 21:57:00.653 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 21:57:00.655 6710 21535 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled false
+12-10 21:57:07.535 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 21:57:07.537 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 21:57:07.537 6710 21535 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled false
+12-10 21:57:09.569 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 21:57:09.570 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 21:57:09.570 6710 21535 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled false
+12-10 22:02:32.062 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 22:02:32.063 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 22:02:32.071 6710 26218 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled false
+12-10 22:09:07.680 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 22:09:07.693 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 22:09:07.705 6710 26865 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled false
+12-10 22:10:19.160 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 22:10:19.161 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 22:10:19.162 6710 28043 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled false
+12-10 22:17:21.012 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 22:17:21.013 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 22:17:21.015 6710 28359 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled false
+12-10 22:17:34.571 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 22:17:34.571 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 22:17:34.572 6710 28359 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled false
+12-10 22:18:52.036 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 22:18:52.037 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 22:18:52.041 6710 29455 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled false
+12-10 22:19:27.761 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 22:19:27.762 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 22:19:27.762 6710 29455 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled false
+12-10 22:27:20.443 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 22:27:20.443 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 22:27:20.444 6710 31604 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled false
+12-10 22:29:32.290 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_OFF
+12-10 22:29:32.291 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOffTask
+12-10 22:29:32.299 6710 3219 I IDM-ProxyBleAdvertisingService: startScreenOffAdv mIsBind true IsBluetoothEnabled false
+12-10 22:32:26.051 6710 6710 I IDM-ProxyService.ManagerService: BroadcastReceiver ACTION_SCREEN_ON
+12-10 22:32:26.051 6710 11276 I IDM-ProxyService.ManagerService: Execute screenOnTask
+12-10 22:32:26.054 6710 4803 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled false
+12-10 22:32:35.094 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 10 New state: 11
+12-10 22:32:35.094 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 22:32:35.094 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 22:32:35.094 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 11
+12-10 22:32:35.094 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 22:32:35.094 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 22:32:35.095 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 22:32:35.792 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 11 New state: 12
+12-10 22:32:35.792 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 22:32:35.792 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: ON
+12-10 22:32:35.792 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 12
+12-10 22:32:35.792 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 22:32:35.792 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to ON, start bleGatt service
+12-10 22:32:35.792 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: ON
+12-10 22:32:35.794 6710 4803 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 22:32:35.817 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 22:32:35.817 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 22:32:35.831 6710 8653 I IDM-BluetoothRfcommServerImpl: enable page scan
+12-10 22:32:35.843 6710 8653 W IDM-BluetoothRfcommServerImpl: enable page scan fail, page scan is already enable
+12-10 22:32:36.444 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.android.bluetooth
+12-10 22:32:38.711 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.mi.health
+12-10 22:33:50.935 6710 25003 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 2address is 26:**:**:**:**:32
+12-10 22:35:57.452 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 12 New state: 13
+12-10 22:35:57.452 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 22:35:57.459 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 22:35:57.462 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 13
+12-10 22:35:57.462 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 22:35:57.462 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 22:35:57.462 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 22:35:57.462 6710 6710 E IDM-BleGattServer: Remove Primary Service
+12-10 22:35:57.463 6710 8653 E IDM-BluetoothRfcommServerImpl: Socket Type accept() failed
+java.io.IOException: read failed, socket might closed or timeout, read ret: -1
+	at android.bluetooth.BluetoothSocket.readAll(BluetoothSocket.java:987)
+	at android.bluetooth.BluetoothSocket.waitSocketSignal(BluetoothSocket.java:940)
+	at android.bluetooth.BluetoothSocket.accept(BluetoothSocket.java:651)
+	at android.bluetooth.BluetoothServerSocket.accept(BluetoothServerSocket.java:195)
+	at android.bluetooth.BluetoothServerSocket.accept(BluetoothServerSocket.java:178)
+	at com.xiaomi.continuity.proxy.BluetoothRfcommServerStubImpl$AcceptThread.lambda$run$0(Unknown Source:147)
+	at com.xiaomi.continuity.proxy.BluetoothRfcommServerStubImpl$AcceptThread.a(Unknown Source:0)
+	at com.xiaomi.continuity.proxy.f0.run(Unknown Source:2)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1251)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:668)
+	at java.lang.Thread.run(Thread.java:1012)
+12-10 22:35:57.463 6710 8653 I IDM-BluetoothRfcommServerImpl: END mAcceptThread, socket Type: 
+12-10 22:35:58.021 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 13 New state: 10
+12-10 22:35:58.023 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 22:35:58.023 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 22:35:58.023 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 10
+12-10 22:35:58.023 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 22:35:58.023 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 22:35:58.023 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 22:35:58.816 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.android.bluetooth
+12-10 22:49:29.857 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 10 New state: 11
+12-10 22:49:29.857 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 22:49:29.865 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 22:49:29.865 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 11
+12-10 22:49:29.865 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 22:49:29.865 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 22:49:29.865 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 22:49:30.241 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 11 New state: 12
+12-10 22:49:30.241 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 22:49:30.241 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: ON
+12-10 22:49:30.241 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 12
+12-10 22:49:30.241 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 22:49:30.241 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to ON, start bleGatt service
+12-10 22:49:30.241 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: ON
+12-10 22:49:30.244 6710 11276 I IDM-ProxyService.ManagerService: ProxyServiceManagerService: Bt State turn on
+12-10 22:49:30.245 6710 11276 I IDM-ProxyService.BLEService: startBackgroundScan local scan!
+12-10 22:49:30.245 6710 25545 I IDM-ProxyBleAdvertisingService: startScreenOnAdv isBind :true IsBluetoothEnabled true
+12-10 22:49:30.249 6710 8653 I IDM-BluetoothRfcommServerImpl: enable page scan
+12-10 22:49:30.253 6710 8653 W IDM-BluetoothRfcommServerImpl: enable page scan fail, page scan is already enable
+12-10 22:49:31.074 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.android.bluetooth
+12-10 22:49:33.179 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.mi.health
+12-10 22:49:52.599 6710 13472 I IDM-BleGattServer: Server ConnState(0-disConn,1-ing, 2-conn, 3-disConing) : 2address is 26:**:**:**:**:32
+12-10 22:51:51.823 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 12 New state: 13
+12-10 22:51:51.823 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 22:51:51.823 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 22:51:51.823 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 13
+12-10 22:51:51.824 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 22:51:51.824 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 22:51:51.824 6710 6710 E IDM-BleGattServer: Remove Primary Service
+12-10 22:51:51.825 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 22:51:51.826 6710 8653 E IDM-BluetoothRfcommServerImpl: Socket Type accept() failed
+java.io.IOException: read failed, socket might closed or timeout, read ret: -1
+	at android.bluetooth.BluetoothSocket.readAll(BluetoothSocket.java:987)
+	at android.bluetooth.BluetoothSocket.waitSocketSignal(BluetoothSocket.java:940)
+	at android.bluetooth.BluetoothSocket.accept(BluetoothSocket.java:651)
+	at android.bluetooth.BluetoothServerSocket.accept(BluetoothServerSocket.java:195)
+	at android.bluetooth.BluetoothServerSocket.accept(BluetoothServerSocket.java:178)
+	at com.xiaomi.continuity.proxy.BluetoothRfcommServerStubImpl$AcceptThread.lambda$run$0(Unknown Source:147)
+	at com.xiaomi.continuity.proxy.BluetoothRfcommServerStubImpl$AcceptThread.a(Unknown Source:0)
+	at com.xiaomi.continuity.proxy.f0.run(Unknown Source:2)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1251)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:668)
+	at java.lang.Thread.run(Thread.java:1012)
+12-10 22:51:51.826 6710 8653 I IDM-BluetoothRfcommServerImpl: END mAcceptThread, socket Type: 
+12-10 22:51:52.239 6710 6710 I IDM-BluetoothAdapterStateReceiver: Previous state: 13 New state: 10
+12-10 22:51:52.239 6710 6710 I IDM-BluetoothAdapterStateReceiver: isSupportBluetoothRestrict false
+12-10 22:51:52.240 6710 6710 I IDM-BluetoothRfcommServerService: Execute BluetoothAdapterState state: OFF
+12-10 22:51:52.240 6710 6710 I IDM-ProxyService.ManagerService: BluetoothAdapterState state: 10
+12-10 22:51:52.240 6710 6710 E IDM-BluetoothAdapterStateReceiver: BtClassic GovernorCallback is null
+12-10 22:51:52.240 6710 6710 I IDM-BleGattServerManagerService: BluetoothState change to OFF, stop bleGatt service
+12-10 22:51:52.241 6710 11276 I IDM-ProxyService.ManagerService: Execute BluetoothAdapterState state: OFF
+12-10 22:51:53.164 6710 6710 I IDM-AppStaticConfigManager: : onPackageChanged:com.android.bluetooth

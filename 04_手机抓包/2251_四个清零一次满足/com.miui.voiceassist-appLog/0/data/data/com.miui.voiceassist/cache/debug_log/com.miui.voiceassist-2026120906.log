@@ -1,0 +1,28 @@
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: 4c1282393df748f7b08658835a65e9cc
+
+12-09 05:21:03.852 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 05:21:03.887 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 05:21:03.905 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 05:21:03.917 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 05:21:03.948 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 05:21:03.998 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 05:21:04.006 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 06:10:04.237 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 06:10:04.264 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 06:10:04.908 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 06:10:04.912 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 06:17:01.274 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 06:17:01.283 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 06:17:01.295 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 06:17:01.303 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 06:17:01.778 29680 TopAppChangedObserver-thread I VA_ElapsedTimeUtils: ActivityUtils getTopActivity overtime cost = 445
+12-09 06:17:01.778 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 06:17:01.800 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 06:17:02.736 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 06:17:02.746 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 06:31:05.766 29680 androidx.work-4 I VA_ResourceWorker: current upload time = 1796769065766

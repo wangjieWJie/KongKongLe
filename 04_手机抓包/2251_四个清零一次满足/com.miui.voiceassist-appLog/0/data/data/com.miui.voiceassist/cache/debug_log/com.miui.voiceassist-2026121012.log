@@ -1,0 +1,149 @@
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: none
+
+12-10 10:37:07.429 19721 CloudControlManager I VA_AivsSDK-[AIVS 14688-CloudControlManager] CloudControlManager: getCloudConfigFromNet body: {"version":99,"requestInterval":1440,"clear":{"httpdns":false,"publickey":false,"AESkey":false,"nmapcache":false,"logcache":false},"linkWss":false,"linkMode":"xmd","uploadLogSwitch":false,"wakeupAudioSR":5,"asrAudioSR":5,"wakeupDataControl":{"SysVersionProportion":100,"realSingleLossy":100,"realSingleLossless":5,"realMultiLossless":5,"suspectSingleLossless":{"suspectLevel1":5,"suspectMiddle":100,"suspectTts":100,"suspectMiddleTts":100},"suspectMultiLossless":5,"suspectHardSingLossless":5,"suspectHardMultiLossless":5,"sca":5}}
+12-10 10:37:07.481 19721 CloudControlManager I VA_AivsSDK-[AIVS 14688-CloudControlManager] CloudControlManager: applyCloudConfig: aivsCloudConfigBean:AivsCloudConfigBean{version=99, clear=ClearBean{httpdns=false, publickey=false, AESkey=false, nmapcache=false, logcache=false}, linkMode=xmd, requestInterval=1440, uploadLogSwitch=false}
+12-10 10:37:07.481 19721 CloudControlManager W VA_AivsSDK-[AIVS 14688-CloudControlManager] CloudControlManager: applyCloudConfig: localVersion: 99 cloudVersion: 99
+12-10 10:37:07.481 19721 CloudControlManager I VA_AivsSDK-[AIVS 14688-CloudControlManager] CloudControlManager: startNext: 1013 min
+12-10 10:37:07.482 19721 CloudControlManager I VA_AivsSDK-[AIVS 14688-CloudControlManager] CloudControlManager: remove last task
+12-10 12:09:53.979 19721 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 12:09:54.229 19721 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_ON
+12-10 12:09:54.229 19721 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-10 12:09:54.261 19721 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_ON:android.intent.action.SCREEN_ON
+12-10 12:09:55.282 19721 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: SecurityCenterHelper.getUserId:0
+12-10 12:09:59.791 19721 IO_task_15 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-10 12:09:59.802 19721 IO_task_15 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:10:03.224 19721 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-10 12:10:03.236 19721 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-10 12:10:03.244 19721 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.tencent.mobileqq from=com.miui.home fromPkg=com.tencent.mobileqq
+12-10 12:10:03.248 19721 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.tencent.mobileqq
+12-10 12:10:03.502 19721 IO_task_15 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mobileqq/com.tencent.mobileqq.activity.JumpActivity}
+12-10 12:10:03.503 19721 IO_task_15 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:10:04.224 19721 IO_task_15 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mobileqq/com.qzone.reborn.feedpro.activity.QzoneFriendFeedProActivity}
+12-10 12:10:04.224 19721 IO_task_15 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:10:04.632 19721 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 12:10:14.385 19721 IO_task_15 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mobileqq/com.qzone.reborn.base.QZoneShellActivity}
+12-10 12:10:14.385 19721 IO_task_15 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:10:14.576 19721 IO_task_15 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mobileqq/com.tencent.mobileqq.activity.QPublicTransFragmentActivity}
+12-10 12:10:14.576 19721 IO_task_15 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:10:15.629 19721 IO_task_15 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mobileqq/com.qzone.reborn.base.QZoneShellActivity}
+12-10 12:10:15.630 19721 IO_task_15 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:10:21.535 19721 IO_task_15 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mobileqq/com.qzone.reborn.layer.part.QzoneFeedProGalleryActivity}
+12-10 12:10:21.536 19721 IO_task_15 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:10:23.971 19721 IO_task_15 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mobileqq/com.qzone.reborn.base.QZoneShellActivity}
+12-10 12:10:23.971 19721 IO_task_15 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:10:28.062 19721 IO_task_15 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mobileqq/com.qzone.reborn.feedpro.activity.QzoneFriendFeedProActivity}
+12-10 12:10:28.062 19721 IO_task_15 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:10:49.428 19721 IO_task_16 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mobileqq/com.qzone.reborn.layer.part.QzoneFeedProGalleryActivity}
+12-10 12:10:49.428 19721 IO_task_16 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:10:56.098 19721 IO_task_16 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mobileqq/com.qzone.reborn.feedpro.activity.QzoneFriendFeedProActivity}
+12-10 12:10:56.098 19721 IO_task_16 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:11:07.005 19721 IO_task_16 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mobileqq/com.qzone.reborn.layer.part.QzoneFeedProGalleryActivity}
+12-10 12:11:07.006 19721 IO_task_16 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:11:14.100 19721 IO_task_16 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mobileqq/com.qzone.reborn.feedpro.activity.QzoneFriendFeedProActivity}
+12-10 12:11:14.100 19721 IO_task_16 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:12:14.991 19721 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-10 12:12:14.992 19721 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-10 12:12:14.992 19721 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.home from=com.tencent.mobileqq fromPkg=com.miui.home
+12-10 12:12:14.993 19721 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.miui.home
+12-10 12:12:15.005 19721 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-10 12:12:15.005 19721 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:12:16.058 19721 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 12:12:21.284 19721 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-10 12:12:21.284 19721 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-10 12:12:21.284 19721 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.dragon.read from=com.miui.home fromPkg=com.dragon.read
+12-10 12:12:21.284 19721 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.dragon.read
+12-10 12:12:22.962 19721 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.pages.main.MainFragmentActivity}
+12-10 12:12:22.963 19721 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:12:23.237 19721 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.pages.main.MainFragmentActivity}
+12-10 12:12:23.237 19721 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:12:23.453 19721 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-10 12:12:44.021 19721 IO_task_18 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.component.biz.impl.bookshelf.bookgroup.BookGroupActivity}
+12-10 12:12:44.032 19721 IO_task_18 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:12:46.789 19721 IO_task_18 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 12:12:46.789 19721 IO_task_18 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:17:08.740 19721 IO_task_19 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.social.profile.ProfileActivity}
+12-10 12:17:08.740 19721 IO_task_19 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:17:20.912 19721 IO_task_19 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 12:17:20.912 19721 IO_task_19 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:17:26.321 19721 IO_task_19 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.social.profile.ProfileActivity}
+12-10 12:17:26.321 19721 IO_task_19 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:17:42.228 19721 IO_task_20 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 12:17:42.229 19721 IO_task_20 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:17:46.985 19721 IO_task_20 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.social.profile.ProfileActivity}
+12-10 12:17:46.986 19721 IO_task_20 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:17:48.308 19721 IO_task_20 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 12:17:48.308 19721 IO_task_20 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:17:49.559 19721 IO_task_20 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.social.profile.ProfileActivity}
+12-10 12:17:49.559 19721 IO_task_20 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:17:50.535 19721 IO_task_20 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 12:17:50.535 19721 IO_task_20 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:17:54.084 19721 IO_task_20 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.social.profile.ProfileActivity}
+12-10 12:17:54.084 19721 IO_task_20 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:17:55.096 19721 IO_task_20 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 12:17:55.096 19721 IO_task_20 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:17:57.131 19721 IO_task_20 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.social.profile.ProfileActivity}
+12-10 12:17:57.131 19721 IO_task_20 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:17:57.850 19721 IO_task_20 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 12:17:57.850 19721 IO_task_20 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:17:58.800 19721 IO_task_20 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.social.profile.ProfileActivity}
+12-10 12:17:58.800 19721 IO_task_20 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:18:02.770 19721 IO_task_20 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 12:18:02.770 19721 IO_task_20 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:28:27.330 19721 IO_task_21 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.pages.preview.normal.NormalPreviewImageActivity}
+12-10 12:28:27.331 19721 IO_task_21 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:28:33.339 19721 IO_task_21 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 12:28:33.340 19721 IO_task_21 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:28:36.020 19721 IO_task_21 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.pages.preview.normal.NormalPreviewImageActivity}
+12-10 12:28:36.020 19721 IO_task_21 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:28:37.869 19721 IO_task_21 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 12:28:37.870 19721 IO_task_21 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:36:43.793 19721 IO_task_22 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.pages.preview.normal.NormalPreviewImageActivity}
+12-10 12:36:43.793 19721 IO_task_22 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:36:46.396 19721 IO_task_22 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 12:36:46.397 19721 IO_task_22 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:42:19.748 19721 IO_task_23 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.community.impl.detail.page.CSSBookCommentDetailsActivity}
+12-10 12:42:19.749 19721 IO_task_23 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:43:02.200 19721 IO_task_24 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 12:43:02.200 19721 IO_task_24 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:43:17.353 19721 IO_task_25 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.component.biz.impl.bookshelf.bookgroup.BookGroupActivity}
+12-10 12:43:17.353 19721 IO_task_25 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:43:19.370 19721 IO_task_25 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 12:43:19.370 19721 IO_task_25 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:43:35.377 19721 IO_task_26 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.component.biz.impl.bookshelf.bookgroup.BookGroupActivity}
+12-10 12:43:35.377 19721 IO_task_26 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:43:40.671 19721 IO_task_26 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 12:43:40.671 19721 IO_task_26 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:44:03.807 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.social.profile.ProfileActivity}
+12-10 12:44:03.807 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:44:08.741 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 12:44:08.742 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:44:09.600 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.social.profile.ProfileActivity}
+12-10 12:44:09.600 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:44:18.230 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.community.impl.detail.page.CSSBookCommentDetailsActivity}
+12-10 12:44:18.230 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:44:21.520 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.social.profile.ProfileActivity}
+12-10 12:44:21.520 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:44:22.326 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.community.impl.detail.page.CSSBookCommentDetailsActivity}
+12-10 12:44:22.326 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:44:26.032 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.social.profile.ProfileActivity}
+12-10 12:44:26.032 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:44:33.562 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.component.biz.impl.bookshelf.bookgroup.BookGroupActivity}
+12-10 12:44:33.562 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:44:37.094 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 12:44:37.094 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:44:51.051 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.social.ideapost.view.IdeaPostActivity}
+12-10 12:44:51.051 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:44:59.569 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 12:44:59.569 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:45:09.251 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.social.ideapost.view.IdeaPostActivity}
+12-10 12:45:09.252 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:45:15.445 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 12:45:15.445 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:45:17.408 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.component.biz.impl.bookshelf.bookgroup.BookGroupActivity}
+12-10 12:45:17.408 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 12:45:19.794 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}

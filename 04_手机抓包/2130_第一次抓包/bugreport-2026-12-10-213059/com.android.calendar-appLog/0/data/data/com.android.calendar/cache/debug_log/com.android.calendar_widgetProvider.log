@@ -1,0 +1,103 @@
+2026-12-08 00:00:01,673 - [INFO::com.android.calendar:widgetProvider] - Cal:D:SpecialAgendaWidgetProvider: onReceive action: com.miui.action.MIDNIGHT
+2026-12-08 00:00:01,703 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NormalAgendaWidgetProvider: onReceive action: com.miui.action.MIDNIGHT
+2026-12-08 00:00:01,711 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: onReceive action: com.miui.action.MIDNIGHT
+2026-12-08 00:00:01,715 - [INFO::com.android.calendar:widgetProvider] - Cal:D:DateWidgetProvider: onReceive action: com.miui.action.MIDNIGHT
+2026-12-08 00:00:01,719 - [INFO::com.android.calendar:widgetProvider] - Cal:D:SmallDateWidget: onReceive action: com.miui.action.MIDNIGHT
+2026-12-08 00:00:01,722 - [INFO::com.android.calendar:widgetProvider] - Cal:D:CountDownAppWidget: onReceive action: com.miui.action.MIDNIGHT
+2026-12-08 00:00:01,730 - [INFO::com.android.calendar:widgetProvider] - Cal:D:MonthImageWidgetProvider: onReceive action: com.miui.action.MIDNIGHT
+2026-12-08 00:00:01,734 - [INFO::com.android.calendar:widgetProvider] - Cal:D:SmallMonthWidgetProvider: onReceive action: com.miui.action.MIDNIGHT
+2026-12-08 00:00:01,756 - [INFO::com.android.calendar:widgetProvider] - Cal:D:BaseMonthAppWidget: currentDay: 8
+2026-12-08 00:00:02,064 - [INFO::com.android.calendar:widgetProvider] - Cal:D:SpecialAgendaWidgetProvider: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-08 00:00:02,068 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NormalAgendaWidgetProvider: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-08 00:00:02,073 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-08 00:00:02,075 - [INFO::com.android.calendar:widgetProvider] - Cal:D:DateWidgetProvider: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-08 00:00:02,077 - [INFO::com.android.calendar:widgetProvider] - Cal:D:SmallDateWidget: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-08 00:00:02,081 - [INFO::com.android.calendar:widgetProvider] - Cal:D:CountDownAppWidget: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-08 00:00:02,087 - [INFO::com.android.calendar:widgetProvider] - Cal:D:MonthImageWidgetProvider: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-08 00:00:02,089 - [INFO::com.android.calendar:widgetProvider] - Cal:D:SmallMonthWidgetProvider: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-08 00:00:02,178 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: updateAppWidget appWidgetId: 24
+2026-12-08 00:00:02,179 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: onReceive action: android.appwidget.action.APPWIDGET_UPDATE_OPTIONS
+2026-12-08 00:00:02,190 - [INFO::com.android.calendar:widgetProvider] - Cal:D:BaseMonthAppWidget: currentDay: 8
+2026-12-08 00:00:02,316 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: updateAppWidget appWidgetId: 24
+2026-12-08 00:00:02,318 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: onReceive action: android.appwidget.action.APPWIDGET_UPDATE_OPTIONS
+2026-12-08 01:50:38,868 - [INFO::com.android.calendar:widgetProvider] - Cal:D:MonthImageWidgetProvider: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-08 01:50:51,312 - [INFO::com.android.calendar:widgetProvider] - Cal:D:SpecialAgendaWidgetProvider: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-08 01:50:51,321 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NormalAgendaWidgetProvider: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-08 01:50:51,337 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-08 01:50:51,344 - [INFO::com.android.calendar:widgetProvider] - Cal:D:DateWidgetProvider: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-08 01:50:51,350 - [INFO::com.android.calendar:widgetProvider] - Cal:D:BaseMonthAppWidget: currentDay: 8
+2026-12-08 01:50:51,351 - [INFO::com.android.calendar:widgetProvider] - Cal:D:SmallDateWidget: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-08 01:50:51,358 - [INFO::com.android.calendar:widgetProvider] - Cal:D:CountDownAppWidget: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-08 01:50:51,377 - [INFO::com.android.calendar:widgetProvider] - Cal:D:MonthImageWidgetProvider: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-08 01:50:51,379 - [INFO::com.android.calendar:widgetProvider] - Cal:D:SmallMonthWidgetProvider: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-08 01:50:51,453 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: updateAppWidget appWidgetId: 24
+2026-12-08 01:50:51,455 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: onReceive action: android.appwidget.action.APPWIDGET_UPDATE_OPTIONS
+2026-12-08 01:50:56,314 - [INFO::com.android.calendar:widgetProvider] - Cal:D:SpecialAgendaWidgetProvider: onReceive action: android.intent.action.PROVIDER_CHANGED
+2026-12-08 01:50:56,327 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NormalAgendaWidgetProvider: onReceive action: android.intent.action.PROVIDER_CHANGED
+2026-12-08 01:50:56,345 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: onReceive action: android.intent.action.PROVIDER_CHANGED
+2026-12-08 01:50:56,348 - [INFO::com.android.calendar:widgetProvider] - Cal:D:CountDownAppWidget: onReceive action: android.intent.action.PROVIDER_CHANGED
+2026-12-08 01:50:56,352 - [INFO::com.android.calendar:widgetProvider] - Cal:D:BaseMonthAppWidget: currentDay: 8
+2026-12-08 01:50:56,441 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: updateAppWidget appWidgetId: 24
+2026-12-08 01:50:56,442 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: onReceive action: android.appwidget.action.APPWIDGET_UPDATE_OPTIONS
+2026-12-08 01:52:46,060 - [INFO::com.android.calendar:widgetProvider] - Cal:D:SpecialAgendaWidgetProvider: onReceive action: android.intent.action.PROVIDER_CHANGED
+2026-12-08 01:52:46,066 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NormalAgendaWidgetProvider: onReceive action: android.intent.action.PROVIDER_CHANGED
+2026-12-08 01:52:46,073 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: onReceive action: android.intent.action.PROVIDER_CHANGED
+2026-12-08 01:52:46,076 - [INFO::com.android.calendar:widgetProvider] - Cal:D:CountDownAppWidget: onReceive action: android.intent.action.PROVIDER_CHANGED
+2026-12-08 01:52:46,081 - [INFO::com.android.calendar:widgetProvider] - Cal:D:BaseMonthAppWidget: currentDay: 8
+2026-12-08 01:52:46,221 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: updateAppWidget appWidgetId: 24
+2026-12-08 01:52:46,222 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: onReceive action: android.appwidget.action.APPWIDGET_UPDATE_OPTIONS
+2026-12-08 16:50:10,911 - [INFO::com.android.calendar:widgetProvider] - Cal:D:MonthImageWidgetProvider: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-09 00:00:00,407 - [INFO::com.android.calendar:widgetProvider] - Cal:D:SpecialAgendaWidgetProvider: onReceive action: com.miui.action.MIDNIGHT
+2026-12-09 00:00:00,430 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NormalAgendaWidgetProvider: onReceive action: com.miui.action.MIDNIGHT
+2026-12-09 00:00:00,436 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: onReceive action: com.miui.action.MIDNIGHT
+2026-12-09 00:00:00,440 - [INFO::com.android.calendar:widgetProvider] - Cal:D:DateWidgetProvider: onReceive action: com.miui.action.MIDNIGHT
+2026-12-09 00:00:00,444 - [INFO::com.android.calendar:widgetProvider] - Cal:D:SmallDateWidget: onReceive action: com.miui.action.MIDNIGHT
+2026-12-09 00:00:00,449 - [INFO::com.android.calendar:widgetProvider] - Cal:D:CountDownAppWidget: onReceive action: com.miui.action.MIDNIGHT
+2026-12-09 00:00:00,458 - [INFO::com.android.calendar:widgetProvider] - Cal:D:MonthImageWidgetProvider: onReceive action: com.miui.action.MIDNIGHT
+2026-12-09 00:00:00,462 - [INFO::com.android.calendar:widgetProvider] - Cal:D:SmallMonthWidgetProvider: onReceive action: com.miui.action.MIDNIGHT
+2026-12-09 00:00:00,479 - [INFO::com.android.calendar:widgetProvider] - Cal:D:BaseMonthAppWidget: currentDay: 9
+2026-12-09 00:00:00,787 - [INFO::com.android.calendar:widgetProvider] - Cal:D:SpecialAgendaWidgetProvider: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-09 00:00:00,795 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NormalAgendaWidgetProvider: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-09 00:00:00,798 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-09 00:00:00,800 - [INFO::com.android.calendar:widgetProvider] - Cal:D:DateWidgetProvider: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-09 00:00:00,802 - [INFO::com.android.calendar:widgetProvider] - Cal:D:SmallDateWidget: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-09 00:00:00,804 - [INFO::com.android.calendar:widgetProvider] - Cal:D:CountDownAppWidget: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-09 00:00:00,809 - [INFO::com.android.calendar:widgetProvider] - Cal:D:MonthImageWidgetProvider: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-09 00:00:00,811 - [INFO::com.android.calendar:widgetProvider] - Cal:D:SmallMonthWidgetProvider: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-09 00:00:00,879 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: updateAppWidget appWidgetId: 24
+2026-12-09 00:00:00,879 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: onReceive action: android.appwidget.action.APPWIDGET_UPDATE_OPTIONS
+2026-12-09 00:00:00,887 - [INFO::com.android.calendar:widgetProvider] - Cal:D:BaseMonthAppWidget: currentDay: 9
+2026-12-09 00:00:00,972 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: updateAppWidget appWidgetId: 24
+2026-12-09 00:00:00,972 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: onReceive action: android.appwidget.action.APPWIDGET_UPDATE_OPTIONS
+2026-12-09 00:30:29,772 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: onReceive action: android.appwidget.action.APPWIDGET_UPDATE_OPTIONS
+2026-12-09 00:41:09,672 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: onReceive action: android.appwidget.action.APPWIDGET_UPDATE_OPTIONS
+2026-12-09 19:02:49,791 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: onReceive action: miui.appwidget.action.APPWIDGET_UPDATE
+2026-12-09 19:02:49,837 - [INFO::com.android.calendar:widgetProvider] - Cal:D:BaseMonthAppWidget: currentDay: 9
+2026-12-09 19:02:50,242 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: updateAppWidget appWidgetId: 24
+2026-12-09 19:02:51,767 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: onReceive action: android.appwidget.action.APPWIDGET_UPDATE_OPTIONS
+2026-12-09 23:58:56,032 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: onReceive action: miui.appwidget.action.APPWIDGET_UPDATE
+2026-12-09 23:58:56,055 - [INFO::com.android.calendar:widgetProvider] - Cal:D:BaseMonthAppWidget: currentDay: 9
+2026-12-09 23:58:56,381 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: updateAppWidget appWidgetId: 24
+2026-12-09 23:58:57,891 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: onReceive action: android.appwidget.action.APPWIDGET_UPDATE_OPTIONS
+2026-12-10 00:00:00,057 - [INFO::com.android.calendar:widgetProvider] - Cal:D:SpecialAgendaWidgetProvider: onReceive action: com.miui.action.MIDNIGHT
+2026-12-10 00:00:00,075 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NormalAgendaWidgetProvider: onReceive action: com.miui.action.MIDNIGHT
+2026-12-10 00:00:00,083 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: onReceive action: com.miui.action.MIDNIGHT
+2026-12-10 00:00:00,091 - [INFO::com.android.calendar:widgetProvider] - Cal:D:DateWidgetProvider: onReceive action: com.miui.action.MIDNIGHT
+2026-12-10 00:00:00,103 - [INFO::com.android.calendar:widgetProvider] - Cal:D:SmallDateWidget: onReceive action: com.miui.action.MIDNIGHT
+2026-12-10 00:00:00,108 - [INFO::com.android.calendar:widgetProvider] - Cal:D:CountDownAppWidget: onReceive action: com.miui.action.MIDNIGHT
+2026-12-10 00:00:00,117 - [INFO::com.android.calendar:widgetProvider] - Cal:D:BaseMonthAppWidget: currentDay: 10
+2026-12-10 00:00:00,130 - [INFO::com.android.calendar:widgetProvider] - Cal:D:MonthImageWidgetProvider: onReceive action: com.miui.action.MIDNIGHT
+2026-12-10 00:00:00,147 - [INFO::com.android.calendar:widgetProvider] - Cal:D:SmallMonthWidgetProvider: onReceive action: com.miui.action.MIDNIGHT
+2026-12-10 00:00:00,253 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: onReceive action: android.appwidget.action.APPWIDGET_UPDATE_OPTIONS
+2026-12-10 00:00:00,255 - [INFO::com.android.calendar:widgetProvider] - Cal:D:SpecialAgendaWidgetProvider: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-10 00:00:00,257 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NormalAgendaWidgetProvider: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-10 00:00:00,260 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: updateAppWidget appWidgetId: 24
+2026-12-10 00:00:00,268 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-10 00:00:00,272 - [INFO::com.android.calendar:widgetProvider] - Cal:D:DateWidgetProvider: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-10 00:00:00,274 - [INFO::com.android.calendar:widgetProvider] - Cal:D:BaseMonthAppWidget: currentDay: 10
+2026-12-10 00:00:00,286 - [INFO::com.android.calendar:widgetProvider] - Cal:D:SmallDateWidget: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-10 00:00:00,289 - [INFO::com.android.calendar:widgetProvider] - Cal:D:CountDownAppWidget: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-10 00:00:00,294 - [INFO::com.android.calendar:widgetProvider] - Cal:D:MonthImageWidgetProvider: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-10 00:00:00,297 - [INFO::com.android.calendar:widgetProvider] - Cal:D:SmallMonthWidgetProvider: onReceive action: com.android.calendar.APPWIDGET_UPDATE
+2026-12-10 00:00:00,373 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: onReceive action: android.appwidget.action.APPWIDGET_UPDATE_OPTIONS
+2026-12-10 00:00:00,374 - [INFO::com.android.calendar:widgetProvider] - Cal:D:NearEventAppWidget: updateAppWidget appWidgetId: 24

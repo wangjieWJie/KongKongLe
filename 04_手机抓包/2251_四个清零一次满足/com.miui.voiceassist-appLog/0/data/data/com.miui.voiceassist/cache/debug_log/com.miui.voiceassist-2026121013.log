@@ -1,0 +1,29 @@
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: none
+
+12-10 12:45:19.794 19721 IO_task_27 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 13:12:24.587 19721 IO_task_28 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.social.ideapost.view.IdeaPostActivity}
+12-10 13:12:24.588 19721 IO_task_28 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 13:13:14.736 19721 IO_task_29 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 13:13:14.737 19721 IO_task_29 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 13:13:18.369 19721 IO_task_29 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.social.ideapost.view.IdeaPostActivity}
+12-10 13:13:18.369 19721 IO_task_29 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 13:14:27.704 19721 IO_task_30 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 13:14:27.704 19721 IO_task_30 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 13:14:30.595 19721 IO_task_30 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.social.ideapost.view.IdeaPostActivity}
+12-10 13:14:30.595 19721 IO_task_30 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 13:15:39.210 19721 IO_task_31 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 13:15:39.210 19721 IO_task_31 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 13:15:46.525 19721 IO_task_31 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.social.ideapost.view.IdeaPostActivity}
+12-10 13:15:46.525 19721 IO_task_31 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 13:15:50.927 19721 IO_task_31 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.reader.ui.ReaderActivity}
+12-10 13:15:50.927 19721 IO_task_31 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 13:15:52.242 19721 IO_task_31 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.component.biz.impl.bookshelf.bookgroup.BookGroupActivity}
+12-10 13:15:52.242 19721 IO_task_31 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 13:15:53.907 19721 IO_task_31 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.pages.main.MainFragmentActivity}
+12-10 13:15:53.907 19721 IO_task_31 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-10 13:15:59.277 19721 IO_task_31 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.dragon.read/com.dragon.read.component.biz.impl.bookshelf.bookgroup.BookGroupActivity}

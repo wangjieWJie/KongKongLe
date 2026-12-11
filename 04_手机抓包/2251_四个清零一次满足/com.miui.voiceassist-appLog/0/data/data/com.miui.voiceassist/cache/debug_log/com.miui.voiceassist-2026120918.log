@@ -1,0 +1,175 @@
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: none
+
+12-09 17:55:58.189 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 17:55:58.427 26783 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_OFF
+12-09 17:55:58.427 26783 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-09 17:55:58.428 26783 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_OFF:android.intent.action.SCREEN_OFF
+12-09 18:03:46.123 26783 IO_task_10 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-09 18:03:46.123 26783 IO_task_10 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:03:46.460 26783 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_ON
+12-09 18:03:46.461 26783 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-09 18:03:46.461 26783 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_ON:android.intent.action.SCREEN_ON
+12-09 18:03:47.463 26783 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: SecurityCenterHelper.getUserId:0
+12-09 18:03:48.891 26783 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 18:03:48.891 26783 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-09 18:03:48.891 26783 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.eg.android.AlipayGphone
+12-09 18:03:48.892 26783 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.eg.android.AlipayGphone from=com.miui.home fromPkg=com.eg.android.AlipayGphone
+12-09 18:03:49.655 26783 IO_task_10 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.eg.android.AlipayGphone/com.eg.android.AlipayGphone.AlipayLogin}
+12-09 18:03:49.655 26783 IO_task_10 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:03:50.238 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 18:03:54.580 26783 IO_task_10 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.eg.android.AlipayGphone/com.alipay.android.phone.msgboxapp.ui.activity.MBoxPortraitTabPageActivity}
+12-09 18:03:54.580 26783 IO_task_10 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:04:10.387 26783 IO_task_11 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.eg.android.AlipayGphone/com.alipay.mobile.nebulax.xriver.activity.XRiverActivity}
+12-09 18:04:10.387 26783 IO_task_11 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:04:55.853 26783 IO_task_12 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.eg.android.AlipayGphone/com.alipay.android.phone.msgboxapp.ui.activity.MBoxPortraitTabPageActivity}
+12-09 18:04:55.853 26783 IO_task_12 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:05:02.957 26783 IO_task_12 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.eg.android.AlipayGphone/com.alipay.mobile.nebulax.xriver.activity.XRiverActivity}
+12-09 18:05:02.957 26783 IO_task_12 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:05:05.517 26783 IO_task_12 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.eg.android.AlipayGphone/com.alipay.android.phone.msgboxapp.ui.activity.MBoxPortraitTabPageActivity}
+12-09 18:05:05.518 26783 IO_task_12 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:05:10.073 26783 IO_task_12 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.eg.android.AlipayGphone/com.eg.android.AlipayGphone.AlipayLogin}
+12-09 18:05:10.073 26783 IO_task_12 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:05:12.455 26783 IO_task_12 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.eg.android.AlipayGphone/com.alipay.android.phone.xriver.bundlex.CSGAPushActivity}
+12-09 18:05:12.455 26783 IO_task_12 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:06:00.384 26783 IO_task_13 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.eg.android.AlipayGphone/com.eg.android.AlipayGphone.AlipayLogin}
+12-09 18:06:00.385 26783 IO_task_13 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:06:16.437 26783 IO_task_14 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.eg.android.AlipayGphone/com.alipay.mobile.nebulax.xriver.activity.XRiverActivity}
+12-09 18:06:16.438 26783 IO_task_14 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:06:46.506 26783 Single_task_1 I VA_MemorySyncHelper: doSyncIfNeed , needSyncMemory = false , needSyncFavorite = false, needSyncPrivate = 1
+12-09 18:06:46.596 26783 Single_task_1 I VA_MemoryDataHelper: MemoryRoom generateDb() enter
+12-09 18:06:46.701 26783 Single_task_1 I VA_MemoryDataHelper: generateDb hasKey true
+12-09 18:06:46.704 26783 Single_task_1 I VA_MemoryDataHelper: MemoryRoom generateDb() finish
+12-09 18:06:47.358 26783 Single_task_1 I VA_MemoryReminderReportHelper: reportMemoryCreateDBEvent: PARAM_RESULT = success, tip = 255.246.4.1.44639 failReason = null
+12-09 18:06:47.367 26783 pool-19-thread-2 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 18:06:47.367 26783 pool-19-thread-2 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 18:06:47.367 26783 pool-19-thread-2 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 18:06:47.369 26783 Single_task_1 I VA_MemoryDbAccess: getTotalCount = 0
+12-09 18:06:47.369 26783 Single_task_1 I VA_MemorySyncHelper: needDeleteAll = true, hasSyncClear = true
+12-09 18:06:47.369 26783 Single_task_1 I VA_MemorySyncHelper: NO Need SyncMemory
+12-09 18:06:47.369 26783 pool-19-thread-2 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 18:06:47.369 26783 pool-19-thread-2 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 18:06:51.567 26783 IO_task_15 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.eg.android.AlipayGphone/com.alipay.mobile.appstoreapp.ui.InsertAppActivity}
+12-09 18:06:51.567 26783 IO_task_15 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:06:51.784 26783 IO_task_15 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.eg.android.AlipayGphone/com.alipay.mobile.nebulax.xriver.activity.XRiverActivity}
+12-09 18:06:51.784 26783 IO_task_15 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:07:00.474 26783 IO_task_15 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.eg.android.AlipayGphone/com.alipay.mobile.nebulax.xriver.activity.XRiverLoadingActivity}
+12-09 18:07:00.475 26783 IO_task_15 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:07:00.662 26783 IO_task_15 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.eg.android.AlipayGphone/com.alipay.mobile.nebulax.xriver.activity.XRiverActivity}
+12-09 18:07:00.662 26783 IO_task_15 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:07:01.540 26783 IO_task_15 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.eg.android.AlipayGphone/com.alipay.mobile.nebulax.xriver.activity.XRiverActivity}
+12-09 18:07:01.540 26783 IO_task_15 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:07:24.442 26783 IO_task_16 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.eg.android.AlipayGphone/com.alipay.mobile.nebulax.xriver.activity.XRiverActivity}
+12-09 18:07:24.442 26783 IO_task_16 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:07:43.013 26783 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.eg.android.AlipayGphone/com.alipay.mobile.nebulax.xriver.activity.XRiverActivity}
+12-09 18:07:43.013 26783 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:07:55.507 26783 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.eg.android.AlipayGphone/com.alipay.mobile.nebulax.xriver.activity.XRiverActivity}
+12-09 18:07:55.507 26783 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:07:57.747 26783 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.eg.android.AlipayGphone/com.alipay.mobile.nebulax.xriver.activity.XRiverActivity}
+12-09 18:07:57.747 26783 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:08:03.830 26783 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.eg.android.AlipayGphone/com.alipay.mobile.nebulax.xriver.activity.XRiverActivity}
+12-09 18:08:03.830 26783 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:08:04.846 26783 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.eg.android.AlipayGphone/com.eg.android.AlipayGphone.AlipayLogin}
+12-09 18:08:04.846 26783 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:08:07.711 26783 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-09 18:08:07.712 26783 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:08:07.713 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 18:08:11.742 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 18:08:17.002 26783 IO_task_17 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-09 18:08:17.002 26783 IO_task_17 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:08:17.008 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 18:08:18.349 26783 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 18:08:18.357 26783 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-09 18:08:18.374 26783 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.miui.home
+12-09 18:08:18.388 26783 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.miui.home from=com.eg.android.AlipayGphone fromPkg=com.miui.home
+12-09 18:08:22.718 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 18:08:22.732 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 18:08:22.976 26783 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_OFF
+12-09 18:08:22.976 26783 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-09 18:08:22.977 26783 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_OFF:android.intent.action.SCREEN_OFF
+12-09 18:25:40.032 26783 Single_task_1 I VA_MemorySyncHelper: doSyncIfNeed , needSyncMemory = false , needSyncFavorite = false, needSyncPrivate = 1
+12-09 18:25:40.035 26783 Single_task_1 I VA_MemoryDbAccess: getTotalCount = 0
+12-09 18:25:40.036 26783 Single_task_1 I VA_MemorySyncHelper: needDeleteAll = true, hasSyncClear = true
+12-09 18:25:40.036 26783 Single_task_1 I VA_MemorySyncHelper: NO Need SyncMemory
+12-09 18:34:57.656 26783 Single_task_1 I VA_MemorySyncHelper: doSyncIfNeed , needSyncMemory = false , needSyncFavorite = false, needSyncPrivate = 1
+12-09 18:34:57.665 26783 Single_task_1 I VA_MemoryDbAccess: getTotalCount = 0
+12-09 18:34:57.665 26783 Single_task_1 I VA_MemorySyncHelper: needDeleteAll = true, hasSyncClear = true
+12-09 18:34:57.665 26783 Single_task_1 I VA_MemorySyncHelper: NO Need SyncMemory
+12-09 18:37:30.527 26783 Single_task_1 I VA_MemorySyncHelper: doSyncIfNeed , needSyncMemory = false , needSyncFavorite = false, needSyncPrivate = 1
+12-09 18:37:30.530 26783 Single_task_1 I VA_MemoryDbAccess: getTotalCount = 0
+12-09 18:37:30.531 26783 Single_task_1 I VA_MemorySyncHelper: needDeleteAll = true, hasSyncClear = true
+12-09 18:37:30.531 26783 Single_task_1 I VA_MemorySyncHelper: NO Need SyncMemory
+12-09 18:38:52.867 26783 Single_task_1 I VA_MemorySyncHelper: doSyncIfNeed , needSyncMemory = false , needSyncFavorite = false, needSyncPrivate = 1
+12-09 18:38:52.870 26783 Single_task_1 I VA_MemoryDbAccess: getTotalCount = 0
+12-09 18:38:52.870 26783 Single_task_1 I VA_MemorySyncHelper: needDeleteAll = true, hasSyncClear = true
+12-09 18:38:52.870 26783 Single_task_1 I VA_MemorySyncHelper: NO Need SyncMemory
+12-09 18:40:22.342 26783 main I VA_VAJobService: start job: 110002
+12-09 18:40:22.368 26783 IO_task_18 I VA_SimpleTask: Start: DownloadAllAppInfoAsyncTask 1796812822367
+12-09 18:40:22.384 26783 IO_task_18 I VA_XAUpdate:UpdateHelper: parseConfigFromLocal: resource_dynamic_list- reload from local file
+12-09 18:40:22.426 26783 pool-19-thread-3 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 18:40:22.427 26783 pool-19-thread-3 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 18:40:22.427 26783 pool-19-thread-3 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 18:40:22.428 26783 pool-19-thread-3 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 18:40:22.428 26783 pool-19-thread-3 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 18:40:22.433 26783 IO_task_18 W VA_XAUpdate:UpdateHelper: initResources ,but response = null || response.getResources() is empty
+12-09 18:40:22.434 26783 IO_task_18 I VA_SimpleTask: Start: UpdateHelper 1796812822434
+12-09 18:40:22.436 26783 IO_task_20 I VA_XAUpdate:DownloadTask: tobeUpdateList size = 1
+12-09 18:40:22.464 26783 IO_task_20 I VA_AivsSDK-[AIVS 14655-IO_task_20] OAuthProvider: getAuthHeader: forceRefresh : false isTrack : false
+12-09 18:40:23.660 26783 pool-19-thread-3 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 18:40:23.660 26783 pool-19-thread-3 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 18:40:23.660 26783 pool-19-thread-3 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 18:40:23.660 26783 pool-19-thread-3 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 18:40:23.660 26783 pool-19-thread-3 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 18:40:23.687 26783 main I VA_SimpleTask: Finish: UpdateHelper 1796812822434 used time:1253
+12-09 18:40:23.900 26783 main I VA_SimpleTask: Finish: DownloadAllAppInfoAsyncTask 1796812822367 used time:1533
+12-09 18:40:24.164 26783 IO_task_19 I VA_XAUpdate:UpdateHelper: notifyDataReceive: downloadinfo=fileName = resource_dynamic_list
+downloadResultSucc = false
+downloadFailReason = serverVersion <= clientVersion : serverVersion = 254 clientVersion = 254
+process = 0
+version = -1
+12-09 18:40:24.165 26783 pool-19-thread-3 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 18:40:24.165 26783 pool-19-thread-3 I VA_ContinuousDialogCapabilityManager: User disabled continuous dialog
+12-09 18:40:24.166 26783 pool-19-thread-3 I VA_FullDuplexHelper: supportInternal = false complete
+12-09 18:40:24.166 26783 pool-19-thread-3 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 18:40:24.166 26783 pool-19-thread-3 I VA_QueryOriginTrackHelper: getLaunchSource=com.miui.voiceassist.ACTION_VOICE_START_VOICEASSIST&&power_long_click_event
+12-09 18:40:24.168 26783 IO_task_19 E VA_XAUpdate:UpdateHelper: notifyDataReceive callback size == 0
+12-09 18:40:24.168 26783 IO_task_19 E VA_FileUtils: clearCache resource_dynamic_list
+12-09 18:43:09.956 26783 Single_task_1 I VA_MemorySyncHelper: doSyncIfNeed , needSyncMemory = false , needSyncFavorite = false, needSyncPrivate = 1
+12-09 18:43:09.961 26783 Single_task_1 I VA_MemoryDbAccess: getTotalCount = 0
+12-09 18:43:09.961 26783 Single_task_1 I VA_MemorySyncHelper: needDeleteAll = true, hasSyncClear = true
+12-09 18:43:09.961 26783 Single_task_1 I VA_MemorySyncHelper: NO Need SyncMemory
+12-09 18:57:25.862 26783 IO_task_21 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher}
+12-09 18:57:25.863 26783 IO_task_21 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:57:26.309 26783 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_ON
+12-09 18:57:26.309 26783 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-09 18:57:26.309 26783 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_ON:android.intent.action.SCREEN_ON
+12-09 18:57:27.318 26783 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: SecurityCenterHelper.getUserId:0
+12-09 18:57:28.337 26783 main I VA_ConversationManager: lastQueryOrigin====null;fromCar=false
+12-09 18:57:28.340 26783 main I VA_ConversationManager: lastQueryOrigin====null;fromDevice=false
+12-09 18:57:28.341 26783 main I VA__LAS_LocalAppSearch: onTopAppChanged: com.tencent.mm
+12-09 18:57:28.362 26783 main I VA_HybridLifecycleListener: onTopAppChanged: newApp=com.tencent.mm from=com.miui.home fromPkg=com.tencent.mm
+12-09 18:57:29.167 26783 IO_task_21 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.ui.LauncherUI}
+12-09 18:57:29.167 26783 IO_task_21 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:57:30.103 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 18:57:33.413 26783 IO_task_21 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.plugin.mall.ui.MallIndexUIv2}
+12-09 18:57:33.413 26783 IO_task_21 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:57:34.556 26783 IO_task_21 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.plugin.appbrand.launching.AppBrandLaunchProxyUI}
+12-09 18:57:34.556 26783 IO_task_21 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:57:34.585 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 18:57:34.719 26783 IO_task_21 I VA_ActivityStateHelper: activityResumed componentName ComponentInfo{com.tencent.mm/com.tencent.mm.plugin.appbrand.ui.AppBrandUI00}
+12-09 18:57:34.720 26783 IO_task_21 I VA_ActivityStateHelper: activityResumed mAiSkillPush is false
+12-09 18:57:35.704 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 18:58:47.558 26783 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_OFF
+12-09 18:58:47.558 26783 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-09 18:58:47.559 26783 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_OFF:android.intent.action.SCREEN_OFF
+12-09 18:59:00.718 26783 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_ON
+12-09 18:59:00.718 26783 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive complete
+12-09 18:59:00.718 26783 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: ACTION_SCREEN_ON:android.intent.action.SCREEN_ON
+12-09 18:59:00.752 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 18:59:00.800 26783 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 18:59:01.747 26783 VoiceTrigger:ForceDoze-thread E VA_VoiceTrigger:ForceDoze: SecurityCenterHelper.getUserId:0
+12-09 18:59:03.099 26783 VoiceTrigger:ForceDoze-thread I VA_VoiceTrigger:ForceDoze: mScreenReceiver onReceive action = android.intent.action.SCREEN_OFF

@@ -1,0 +1,2049 @@
+CameraOpt:
+11-29 19:51:51.824 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mobileqq
+11-29 19:51:51.824 CamOpt_Booster inhibit feature is not support
+11-29 19:51:51.824 CamOpt_Booster updateForegroundState: false
+11-29 19:51:51.824 CamOpt_Booster updateOOMLevel: false
+11-29 22:30:54.278 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-29 22:30:54.280 CamOpt_Booster freeMemory: 1951456 cameraThreshold: 2936012, isMiuiCamera: true
+11-29 22:30:54.280 CamOpt_Booster freeMemory = 448164, cache : 1503292, adjThreshold = 0 skip_task_num = 1 gap = 1051836
+11-29 22:30:54.280 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-29 22:30:54.298 CamOpt_Booster gap : 1051836, pss_total : 1167674
+11-29 22:30:54.508 CamOpt_Booster boost camera kill 21 processes, will free memory:837081KB
+11-29 22:30:54.544 CamOpt_Booster kill 4 processes, will free memory:225073KB
+11-29 22:30:54.551 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: true, scene :1
+11-29 22:30:54.552 CamOpt_Booster twice kill duration is lower than threshold, duration: 273, threshold: 2000
+11-29 22:30:54.552 CamOpt_Booster inhibit feature is not support
+11-29 22:30:54.553 CamOpt_Booster updateForegroundState: true
+11-29 22:30:54.558 CamOpt_Booster updateOOMLevel: true
+11-29 22:31:03.211 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: false, scene :1
+11-29 22:31:03.212 CamOpt_Booster inhibit feature is not support
+11-29 22:31:03.253 CamOpt_Booster process: com.xiaomi.market spent 1740 ms during camera foreground
+11-29 22:31:03.253 CamOpt_Booster process: com.miui.gallery spent 950 ms during camera foreground
+11-29 22:31:03.254 CamOpt_Booster process: com.tencent.mm:push spent 250 ms during camera foreground
+11-29 22:31:03.254 CamOpt_Booster process: com.tencent.mm:appbrand1 spent 150 ms during camera foreground
+11-29 22:31:03.254 CamOpt_Booster process: com.google.process.gservices spent 120 ms during camera foreground
+11-29 22:31:03.254 CamOpt_Booster process: com.google.process.gapps spent 110 ms during camera foreground
+11-29 22:31:03.254 CamOpt_Booster process: com.mi.health:device spent 90 ms during camera foreground
+11-29 22:31:03.254 CamOpt_Booster process: com.miui.securitycenter:ui spent 80 ms during camera foreground
+11-29 22:31:03.254 CamOpt_Booster process: com.android.phone spent 80 ms during camera foreground
+11-29 22:31:03.255 CamOpt_Booster process: com.miui.touchassistant:float spent 40 ms during camera foreground
+11-29 22:31:03.255 CamOpt_Booster mMqsEnable value : -1
+11-29 22:31:08.212 CamOpt_Booster updateForegroundState: false
+11-29 22:31:08.212 CamOpt_Booster updateOOMLevel: false
+11-29 22:31:09.952 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: true, scene :1
+11-29 22:31:09.954 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-29 22:31:09.963 CamOpt_Booster freeMemory: 1934824 cameraThreshold: 2936012, isMiuiCamera: true
+11-29 22:31:09.966 CamOpt_Booster freeMemory = 100688, cache : 1834136, adjThreshold = 0 skip_task_num = 1 gap = 1399312
+11-29 22:31:09.967 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-29 22:31:10.005 CamOpt_Booster gap : 1399312, pss_total : 105520
+11-29 22:31:10.112 CamOpt_Booster kill 3 processes, will free memory:62793KB
+11-29 22:31:10.113 CamOpt_Booster inhibit feature is not support
+11-29 22:31:10.114 CamOpt_Booster updateForegroundState: true
+11-29 22:31:10.118 CamOpt_Booster updateOOMLevel: true
+11-29 22:31:13.153 CamOpt_Adapter run camera procs compact
+11-29 22:31:14.164 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: false, scene :1
+11-29 22:31:14.164 CamOpt_Booster inhibit feature is not support
+11-29 22:31:14.188 CamOpt_Booster process: com.miui.gallery spent 810 ms during camera foreground
+11-29 22:31:14.188 CamOpt_Booster process: com.tencent.mm:xweb_sandboxed_process_0:com.tencent.xweb.pinus.sdk.process.SandboxedProcessService0 spent 300 ms during camera foreground
+11-29 22:31:14.188 CamOpt_Booster process: com.tencent.mm:push spent 160 ms during camera foreground
+11-29 22:31:14.188 CamOpt_Booster process: com.tencent.mm:xweb_privileged_process_0 spent 150 ms during camera foreground
+11-29 22:31:14.188 CamOpt_Booster process: com.miui.securitycenter:ui spent 100 ms during camera foreground
+11-29 22:31:14.188 CamOpt_Booster process: com.miui.voiceassist spent 70 ms during camera foreground
+11-29 22:31:14.189 CamOpt_Booster process: com.mi.health:device spent 70 ms during camera foreground
+11-29 22:31:14.189 CamOpt_Booster process: com.tencent.mm:appbrand1 spent 70 ms during camera foreground
+11-29 22:31:14.189 CamOpt_Booster process: com.tencent.mm spent 50 ms during camera foreground
+11-29 22:31:14.189 CamOpt_Booster process: com.miui.notes spent 30 ms during camera foreground
+11-29 22:31:14.190 CamOpt_Booster mMqsEnable value : -1
+11-29 22:31:18.787 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: true, scene :1
+11-29 22:31:18.787 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-29 22:31:18.789 CamOpt_Booster freeMemory: 2024392 cameraThreshold: 2097152, isMiuiCamera: false
+11-29 22:31:18.789 CamOpt_Booster freeMemory = 392280, cache : 1632112, adjThreshold = 900 skip_task_num = 4 gap = 1107720
+11-29 22:31:18.790 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-29 22:31:18.811 CamOpt_Booster gap : 1107720, pss_total : 27062
+11-29 22:31:18.811 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-29 22:31:18.812 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-29 22:31:18.825 CamOpt_Booster kill 2 processes, will free memory:56387KB
+11-29 22:31:18.825 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-29 22:31:18.826 CamOpt_Booster inhibit feature is not support
+11-29 22:31:18.827 CamOpt_Booster updateForegroundState: true
+11-29 22:31:18.843 CamOpt_Booster updateOOMLevel: true
+11-29 22:31:24.378 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: false, scene :1
+11-29 22:31:24.379 CamOpt_Booster inhibit feature is not support
+11-29 22:31:24.410 CamOpt_Booster process: com.xiaomi.xmsf:services spent 1980 ms during camera foreground
+11-29 22:31:24.410 CamOpt_Booster process: com.miui.gallery spent 1410 ms during camera foreground
+11-29 22:31:24.410 CamOpt_Booster process: com.miui.hybrid spent 400 ms during camera foreground
+11-29 22:31:24.411 CamOpt_Booster process: com.miui.packageinstaller spent 330 ms during camera foreground
+11-29 22:31:24.411 CamOpt_Booster process: com.xiaomi.xmsf:privacy spent 210 ms during camera foreground
+11-29 22:31:24.411 CamOpt_Booster process: com.xiaomi.xmsf:kit7 spent 120 ms during camera foreground
+11-29 22:31:24.411 CamOpt_Booster process: com.miui.securitycenter:ui spent 100 ms during camera foreground
+11-29 22:31:24.411 CamOpt_Booster process: com.tencent.mm:appbrand1 spent 100 ms during camera foreground
+11-29 22:31:24.411 CamOpt_Booster process: com.miui.voiceassist spent 90 ms during camera foreground
+11-29 22:31:24.411 CamOpt_Booster process: com.xiaomi.xmsf spent 90 ms during camera foreground
+11-29 22:31:24.412 CamOpt_Booster mMqsEnable value : -1
+11-29 22:31:29.295 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: true, scene :1
+11-29 22:31:29.295 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-29 22:31:29.300 CamOpt_Booster freeMemory: 1934044 cameraThreshold: 2097152, isMiuiCamera: false
+11-29 22:31:29.300 CamOpt_Booster freeMemory = 295724, cache : 1638320, adjThreshold = 900 skip_task_num = 4 gap = 1204276
+11-29 22:31:29.301 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-29 22:31:29.343 CamOpt_Booster gap : 1204276, pss_total : 415034
+11-29 22:31:29.353 CamOpt_Booster boost camera kill 1 processes, will free memory:91808KB
+11-29 22:31:29.376 CamOpt_Booster kill 3 processes, will free memory:296164KB
+11-29 22:31:29.401 CamOpt_Booster kill 1 processes, will free memory:126718KB
+11-29 22:31:29.402 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-29 22:31:29.402 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-29 22:31:29.402 CamOpt_Booster inhibit feature is not support
+11-29 22:31:29.404 CamOpt_Booster updateForegroundState: true
+11-29 22:31:29.407 CamOpt_Booster updateOOMLevel: true
+11-29 22:31:29.928 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: false, scene :1
+11-29 22:31:29.928 CamOpt_Booster inhibit feature is not support
+11-29 22:31:29.969 CamOpt_Booster process: com.miui.voiceassist spent 60 ms during camera foreground
+11-29 22:31:29.971 CamOpt_Booster process: com.google.process.gapps spent 40 ms during camera foreground
+11-29 22:31:29.973 CamOpt_Booster process: com.miui.gallery spent 30 ms during camera foreground
+11-29 22:31:29.974 CamOpt_Booster process: com.android.phone spent 20 ms during camera foreground
+11-29 22:31:29.974 CamOpt_Booster process: com.xiaomi.xmsf:services spent 20 ms during camera foreground
+11-29 22:31:29.976 CamOpt_Booster process: com.tencent.mm:push spent 20 ms during camera foreground
+11-29 22:31:29.977 CamOpt_Booster process: com.miui.touchassistant:float spent 10 ms during camera foreground
+11-29 22:31:29.979 CamOpt_Booster process: com.miui.home spent 10 ms during camera foreground
+11-29 22:31:29.979 CamOpt_Booster process: com.android.settings:remote spent 0 ms during camera foreground
+11-29 22:31:29.980 CamOpt_Booster process: com.miui.powerkeeper spent 0 ms during camera foreground
+11-29 22:31:29.981 CamOpt_Booster mMqsEnable value : -1
+11-29 22:31:34.929 CamOpt_Booster updateForegroundState: false
+11-29 22:31:34.930 CamOpt_Booster updateOOMLevel: false
+11-30 08:27:04.760 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-30 08:27:04.764 CamOpt_Booster freeMemory: 884820 cameraThreshold: 2097152, isMiuiCamera: false
+11-30 08:27:04.764 CamOpt_Booster freeMemory = 105516, cache : 779304, adjThreshold = 50 skip_task_num = 3 gap = 1394484
+11-30 08:27:04.765 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-30 08:27:04.765 CamOpt_Booster add recent task to protect: com.dragon.read : 2
+11-30 08:27:05.231 CamOpt_Booster gap : 1394484, pss_total : 2212232
+11-30 08:27:06.640 CamOpt_Booster boost camera kill 34 processes, will free memory:1401414KB
+11-30 08:27:06.640 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-30 08:27:06.640 CamOpt_Booster inhibit feature is not support
+11-30 08:27:06.644 CamOpt_Booster updateForegroundState: true
+11-30 08:27:06.652 CamOpt_Booster updateOOMLevel: true
+11-30 08:27:08.024 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-30 08:27:08.025 CamOpt_Booster inhibit feature is not support
+11-30 08:27:08.025 CamOpt_Booster updateForegroundState: false
+11-30 08:27:08.026 CamOpt_Booster updateOOMLevel: false
+11-30 08:27:08.171 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-30 08:27:08.173 CamOpt_Booster freeMemory: 1856008 cameraThreshold: 2097152, isMiuiCamera: false
+11-30 08:27:08.174 CamOpt_Booster freeMemory = 150568, cache : 1705440, adjThreshold = 900 skip_task_num = 4 gap = 1349432
+11-30 08:27:08.174 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-30 08:27:08.174 CamOpt_Booster add recent task to protect: com.dragon.read : 2
+11-30 08:27:08.204 CamOpt_Booster gap : 1349432, pss_total : 681494
+11-30 08:27:08.496 CamOpt_Booster boost camera kill 13 processes, will free memory:179179KB
+11-30 08:27:08.636 CamOpt_Booster kill 7 processes, will free memory:370292KB
+11-30 08:27:08.637 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-30 08:27:08.643 CamOpt_Booster kill 1 processes, will free memory:23151KB
+11-30 08:27:08.644 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-30 08:27:08.644 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-30 08:27:08.644 CamOpt_Booster inhibit feature is not support
+11-30 08:27:08.645 CamOpt_Booster updateForegroundState: true
+11-30 08:27:08.654 CamOpt_Booster updateOOMLevel: true
+11-30 08:28:00.263 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-30 08:28:00.263 CamOpt_Booster inhibit feature is not support
+11-30 08:28:00.263 CamOpt_Booster updateForegroundState: false
+11-30 08:28:00.264 CamOpt_Booster updateOOMLevel: false
+11-30 16:10:36.191 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-30 16:10:36.192 CamOpt_Booster freeMemory: 3022792 cameraThreshold: 2936012, isMiuiCamera: true
+11-30 16:10:36.192 CamOpt_Booster freeMemory = 1885048, cache : 1137744, adjThreshold = 800 skip_task_num = 4 gap = 0
+11-30 16:10:36.192 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-30 16:10:36.215 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: true, scene :1
+11-30 16:10:36.215 CamOpt_Booster twice kill duration is lower than threshold, duration: 24, threshold: 2000
+11-30 16:10:36.215 CamOpt_Booster inhibit feature is not support
+11-30 16:10:36.216 CamOpt_Booster updateForegroundState: true
+11-30 16:10:36.218 CamOpt_Booster updateOOMLevel: true
+11-30 16:11:32.360 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: false, scene :1
+11-30 16:11:32.361 CamOpt_Booster inhibit feature is not support
+11-30 16:11:32.390 CamOpt_Booster process: com.android.camera spent 41770 ms during camera foreground
+11-30 16:11:32.390 CamOpt_Booster process: com.miui.gallery spent 29360 ms during camera foreground
+11-30 16:11:32.390 CamOpt_Booster process: com.netease.cloudmusic spent 17290 ms during camera foreground
+11-30 16:11:32.390 CamOpt_Booster process: com.android.systemui spent 3220 ms during camera foreground
+11-30 16:11:32.390 CamOpt_Booster process: com.android.providers.media.module spent 1730 ms during camera foreground
+11-30 16:11:32.390 CamOpt_Booster process: com.mi.health:device spent 750 ms during camera foreground
+11-30 16:11:32.390 CamOpt_Booster process: com.android.phone spent 670 ms during camera foreground
+11-30 16:11:32.391 CamOpt_Booster process: com.xiaomi.market spent 670 ms during camera foreground
+11-30 16:11:32.391 CamOpt_Booster process: com.tencent.mm spent 640 ms during camera foreground
+11-30 16:11:32.391 CamOpt_Booster process: com.tencent.mm:push spent 630 ms during camera foreground
+11-30 16:11:32.392 CamOpt_Booster mMqsEnable value : -1
+11-30 16:11:37.362 CamOpt_Booster updateForegroundState: false
+11-30 16:11:37.362 CamOpt_Booster updateOOMLevel: false
+11-30 21:26:33.404 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-30 21:26:33.405 CamOpt_Booster freeMemory: 1287076 cameraThreshold: 2097152, isMiuiCamera: false
+11-30 21:26:33.405 CamOpt_Booster freeMemory = 68084, cache : 1218992, adjThreshold = 50 skip_task_num = 3 gap = 1431916
+11-30 21:26:33.406 CamOpt_Booster add recent task to protect: com.ss.android.ugc.aweme : 1
+11-30 21:26:33.406 CamOpt_Booster add recent task to protect: com.tencent.mm : 2
+11-30 21:26:33.432 CamOpt_Booster gap : 1431916, pss_total : 1294450
+11-30 21:26:33.586 CamOpt_Booster boost camera kill 27 processes, will free memory:866475KB
+11-30 21:26:33.646 CamOpt_Booster kill 6 processes, will free memory:295436KB
+11-30 21:26:33.649 CamOpt_Booster kill 1 processes, will free memory:42400KB
+11-30 21:26:33.655 CamOpt_Booster kill 1 processes, will free memory:35290KB
+11-30 21:26:33.655 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-30 21:26:33.670 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.ss.android.ugc.aweme
+11-30 21:26:33.671 CamOpt_Booster inhibit feature is not support
+11-30 21:26:33.672 CamOpt_Booster updateForegroundState: true
+11-30 21:26:33.681 CamOpt_Booster updateOOMLevel: true
+11-30 21:26:42.230 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.ss.android.ugc.aweme
+11-30 21:26:42.231 CamOpt_Booster inhibit feature is not support
+11-30 21:26:42.233 CamOpt_Booster updateForegroundState: false
+11-30 21:26:42.234 CamOpt_Booster updateOOMLevel: false
+11-30 21:26:52.484 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-30 21:26:52.486 CamOpt_Booster freeMemory: 1564200 cameraThreshold: 2097152, isMiuiCamera: false
+11-30 21:26:52.486 CamOpt_Booster freeMemory = 125240, cache : 1438960, adjThreshold = 50 skip_task_num = 3 gap = 1374760
+11-30 21:26:52.486 CamOpt_Booster add recent task to protect: com.ss.android.ugc.aweme : 1
+11-30 21:26:52.487 CamOpt_Booster add recent task to protect: com.tencent.mm : 2
+11-30 21:26:52.502 CamOpt_Booster gap : 1374760, pss_total : 132539
+11-30 21:26:52.503 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-30 21:26:52.503 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-30 21:26:52.503 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-30 21:26:52.503 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-30 21:26:52.504 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.ss.android.ugc.aweme
+11-30 21:26:52.504 CamOpt_Booster inhibit feature is not support
+11-30 21:26:52.504 CamOpt_Booster updateForegroundState: true
+11-30 21:26:52.508 CamOpt_Booster updateOOMLevel: true
+11-30 21:26:57.509 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.ss.android.ugc.aweme
+11-30 21:26:57.510 CamOpt_Booster inhibit feature is not support
+11-30 21:26:57.510 CamOpt_Booster updateForegroundState: false
+11-30 21:26:57.510 CamOpt_Booster updateOOMLevel: false
+11-30 21:27:00.191 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-30 21:27:00.193 CamOpt_Booster freeMemory: 1656024 cameraThreshold: 2097152, isMiuiCamera: false
+11-30 21:27:00.193 CamOpt_Booster freeMemory = 63884, cache : 1592140, adjThreshold = 900 skip_task_num = 4 gap = 1436116
+11-30 21:27:00.193 CamOpt_Booster add recent task to protect: com.ss.android.ugc.aweme : 1
+11-30 21:27:00.194 CamOpt_Booster add recent task to protect: com.tencent.mm : 2
+11-30 21:27:00.213 CamOpt_Booster gap : 1436116, pss_total : 321925
+11-30 21:27:00.220 CamOpt_Booster boost camera kill 1 processes, will free memory:71376KB
+11-30 21:27:00.241 CamOpt_Booster kill 4 processes, will free memory:166755KB
+11-30 21:27:00.241 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-30 21:27:00.242 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-30 21:27:00.242 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-30 21:27:00.248 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: true, scene :1
+11-30 21:27:00.248 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-30 21:27:00.251 CamOpt_Booster freeMemory: 1755376 cameraThreshold: 2097152, isMiuiCamera: false
+11-30 21:27:00.252 CamOpt_Booster freeMemory = 170208, cache : 1585168, adjThreshold = 900 skip_task_num = 4 gap = 1329792
+11-30 21:27:00.253 CamOpt_Booster add recent task to protect: com.ss.android.ugc.aweme : 1
+11-30 21:27:00.253 CamOpt_Booster add recent task to protect: com.tencent.mm : 2
+11-30 21:27:00.268 CamOpt_Booster gap : 1329792, pss_total : 83794
+11-30 21:27:00.268 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-30 21:27:00.269 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-30 21:27:00.270 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-30 21:27:00.270 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-30 21:27:00.270 CamOpt_Booster inhibit feature is not support
+11-30 21:27:00.283 CamOpt_Booster updateForegroundState: true
+11-30 21:27:00.297 CamOpt_Booster updateOOMLevel: true
+11-30 21:27:09.598 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: false, scene :1
+11-30 21:27:09.598 CamOpt_Booster inhibit feature is not support
+11-30 21:27:09.646 CamOpt_Booster process: system spent 189080 ms during camera foreground
+11-30 21:27:09.647 CamOpt_Booster process: com.ss.android.ugc.aweme spent 4370 ms during camera foreground
+11-30 21:27:09.647 CamOpt_Booster process: com.android.camera spent 3450 ms during camera foreground
+11-30 21:27:09.647 CamOpt_Booster process: com.google.android.gms spent 1940 ms during camera foreground
+11-30 21:27:09.647 CamOpt_Booster process: com.android.providers.media.module spent 1280 ms during camera foreground
+11-30 21:27:09.647 CamOpt_Booster process: com.xiaomi.market spent 1220 ms during camera foreground
+11-30 21:27:09.648 CamOpt_Booster process: com.android.systemui spent 790 ms during camera foreground
+11-30 21:27:09.648 CamOpt_Booster process: com.miui.gallery spent 530 ms during camera foreground
+11-30 21:27:09.649 CamOpt_Booster process: com.xiaomi.misettings spent 490 ms during camera foreground
+11-30 21:27:09.649 CamOpt_Booster process: com.miui.home spent 360 ms during camera foreground
+11-30 21:27:09.649 CamOpt_Booster mMqsEnable value : -1
+11-30 21:27:14.599 CamOpt_Booster updateForegroundState: false
+11-30 21:27:14.601 CamOpt_Booster updateOOMLevel: false
+11-30 21:28:17.405 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: true, scene :1
+11-30 21:28:17.405 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-30 21:28:17.412 CamOpt_Booster freeMemory: 2085096 cameraThreshold: 2936012, isMiuiCamera: true
+11-30 21:28:17.412 CamOpt_Booster freeMemory = 154572, cache : 1930524, adjThreshold = 0 skip_task_num = 1 gap = 1345428
+11-30 21:28:17.413 CamOpt_Booster add recent task to protect: com.ss.android.ugc.aweme : 1
+11-30 21:28:17.414 CamOpt_Booster LockedApp: com.tencent.mm useid 0 index: 1
+11-30 21:28:17.427 CamOpt_Booster gap : 1345428, pss_total : 411769
+11-30 21:28:17.468 CamOpt_Booster boost camera kill 4 processes, will free memory:129416KB
+11-30 21:28:17.531 CamOpt_Booster kill 4 processes, will free memory:190895KB
+11-30 21:28:17.532 CamOpt_Booster inhibit feature is not support
+11-30 21:28:17.534 CamOpt_Booster updateForegroundState: true
+11-30 21:28:17.537 CamOpt_Booster updateOOMLevel: true
+11-30 21:28:19.445 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: false, scene :1
+11-30 21:28:19.446 CamOpt_Booster inhibit feature is not support
+11-30 21:28:19.566 CamOpt_Booster process: com.xiaomi.market spent 780 ms during camera foreground
+11-30 21:28:19.566 CamOpt_Booster process: com.android.camera spent 540 ms during camera foreground
+11-30 21:28:19.567 CamOpt_Booster process: com.android.systemui spent 250 ms during camera foreground
+11-30 21:28:19.567 CamOpt_Booster process: com.miui.home spent 210 ms during camera foreground
+11-30 21:28:19.567 CamOpt_Booster process: com.milink.runtime spent 160 ms during camera foreground
+11-30 21:28:19.567 CamOpt_Booster process: com.miui.powerkeeper spent 130 ms during camera foreground
+11-30 21:28:19.567 CamOpt_Booster process: com.android.providers.media.module spent 110 ms during camera foreground
+11-30 21:28:19.568 CamOpt_Booster process: com.miui.securitycenter:ui spent 60 ms during camera foreground
+11-30 21:28:19.568 CamOpt_Booster process: com.miui.voiceassist spent 60 ms during camera foreground
+11-30 21:28:19.569 CamOpt_Booster process: com.miui.touchassistant:float spent 50 ms during camera foreground
+11-30 21:28:19.570 CamOpt_Booster mMqsEnable value : -1
+11-30 21:28:20.560 CamOpt_Adapter run camera procs compact
+11-30 21:28:24.450 CamOpt_Booster updateForegroundState: false
+11-30 21:28:24.451 CamOpt_Booster updateOOMLevel: false
+12-01 09:11:39.589 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 09:11:39.595 CamOpt_Booster freeMemory: 1582660 cameraThreshold: 2097152, isMiuiCamera: false
+12-01 09:11:39.596 CamOpt_Booster freeMemory = 515832, cache : 1066828, adjThreshold = 50 skip_task_num = 3 gap = 984168
+12-01 09:11:39.596 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-01 09:11:39.597 CamOpt_Booster add recent task to protect: com.dragon.read : 2
+12-01 09:11:39.675 CamOpt_Booster gap : 984168, pss_total : 1477153
+12-01 09:11:40.479 CamOpt_Booster boost camera kill 25 processes, will free memory:1011159KB
+12-01 09:11:40.484 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 09:11:40.485 CamOpt_Booster inhibit feature is not support
+12-01 09:11:40.487 CamOpt_Booster updateForegroundState: true
+12-01 09:11:40.489 CamOpt_Booster updateOOMLevel: true
+12-01 09:11:42.193 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 09:11:42.194 CamOpt_Booster inhibit feature is not support
+12-01 09:11:42.194 CamOpt_Booster updateForegroundState: false
+12-01 09:11:42.194 CamOpt_Booster updateOOMLevel: false
+12-01 09:11:42.391 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 09:11:42.392 CamOpt_Booster freeMemory: 2249720 cameraThreshold: 2097152, isMiuiCamera: false
+12-01 09:11:42.393 CamOpt_Booster freeMemory = 191004, cache : 2058716, adjThreshold = 900 skip_task_num = 4 gap = 1308996
+12-01 09:11:42.393 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-01 09:11:42.393 CamOpt_Booster add recent task to protect: com.dragon.read : 2
+12-01 09:11:42.427 CamOpt_Booster gap : 1308996, pss_total : 391264
+12-01 09:11:42.528 CamOpt_Booster kill 5 processes, will free memory:304452KB
+12-01 09:11:42.529 CamOpt_Booster kill 1 processes, will free memory:37204KB
+12-01 09:11:42.536 CamOpt_Booster kill 1 processes, will free memory:27123KB
+12-01 09:11:42.536 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 09:11:42.537 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 09:11:42.537 CamOpt_Booster inhibit feature is not support
+12-01 09:11:42.537 CamOpt_Booster updateForegroundState: true
+12-01 09:11:42.543 CamOpt_Booster updateOOMLevel: true
+12-01 09:13:55.032 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 09:13:55.032 CamOpt_Booster inhibit feature is not support
+12-01 09:13:55.032 CamOpt_Booster updateForegroundState: false
+12-01 09:13:55.033 CamOpt_Booster updateOOMLevel: false
+12-01 16:20:12.820 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 16:20:12.822 CamOpt_Booster freeMemory: 1696936 cameraThreshold: 2097152, isMiuiCamera: false
+12-01 16:20:12.822 CamOpt_Booster freeMemory = 185684, cache : 1511252, adjThreshold = 50 skip_task_num = 3 gap = 1314316
+12-01 16:20:12.822 CamOpt_Booster add recent task to protect: com.ss.android.ugc.aweme : 1
+12-01 16:20:12.823 CamOpt_Booster add recent task to protect: com.tencent.mm : 2
+12-01 16:20:12.836 CamOpt_Booster gap : 1314316, pss_total : 1038460
+12-01 16:20:13.086 CamOpt_Booster boost camera kill 25 processes, will free memory:744802KB
+12-01 16:20:13.119 CamOpt_Booster kill 6 processes, will free memory:214839KB
+12-01 16:20:13.119 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 16:20:13.121 CamOpt_Booster kill 1 processes, will free memory:37929KB
+12-01 16:20:13.133 CamOpt_Booster kill 1 processes, will free memory:1049254KB
+12-01 16:20:13.136 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.ss.android.ugc.aweme
+12-01 16:20:13.137 CamOpt_Booster inhibit feature is not support
+12-01 16:20:13.137 CamOpt_Booster updateForegroundState: true
+12-01 16:20:13.139 CamOpt_Booster updateOOMLevel: true
+12-01 16:20:36.864 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.ss.android.ugc.aweme
+12-01 16:20:36.865 CamOpt_Booster inhibit feature is not support
+12-01 16:20:36.865 CamOpt_Booster updateForegroundState: false
+12-01 16:20:36.865 CamOpt_Booster updateOOMLevel: false
+12-01 17:42:31.830 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 17:42:31.831 CamOpt_Booster freeMemory: 3072616 cameraThreshold: 2936012, isMiuiCamera: true
+12-01 17:42:31.832 CamOpt_Booster freeMemory = 1140460, cache : 1932156, adjThreshold = 251 skip_task_num = 4 gap = 359540
+12-01 17:42:31.832 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-01 17:42:31.849 CamOpt_Booster gap : 359540, pss_total : 1187464
+12-01 17:42:31.899 CamOpt_Booster boost camera kill 4 processes, will free memory:377874KB
+12-01 17:42:31.904 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: true, scene :1
+12-01 17:42:31.905 CamOpt_Booster twice kill duration is lower than threshold, duration: 74, threshold: 2000
+12-01 17:42:31.905 CamOpt_Booster inhibit feature is not support
+12-01 17:42:31.907 CamOpt_Booster updateForegroundState: true
+12-01 17:42:31.912 CamOpt_Booster updateOOMLevel: true
+12-01 17:43:01.308 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: false, scene :1
+12-01 17:43:01.308 CamOpt_Booster inhibit feature is not support
+12-01 17:43:01.343 CamOpt_Booster process: com.android.camera spent 20820 ms during camera foreground
+12-01 17:43:01.343 CamOpt_Booster process: com.android.systemui spent 2170 ms during camera foreground
+12-01 17:43:01.343 CamOpt_Booster process: com.miui.gallery spent 2170 ms during camera foreground
+12-01 17:43:01.343 CamOpt_Booster process: com.android.providers.media.module spent 790 ms during camera foreground
+12-01 17:43:01.344 CamOpt_Booster process: com.tencent.mm:push spent 440 ms during camera foreground
+12-01 17:43:01.344 CamOpt_Booster process: com.android.phone spent 320 ms during camera foreground
+12-01 17:43:01.344 CamOpt_Booster process: com.android.settings spent 290 ms during camera foreground
+12-01 17:43:01.344 CamOpt_Booster process: com.miui.home spent 230 ms during camera foreground
+12-01 17:43:01.348 CamOpt_Booster process: com.xiaomi.aicr:cognitionService spent 230 ms during camera foreground
+12-01 17:43:01.348 CamOpt_Booster process: com.tencent.mm spent 210 ms during camera foreground
+12-01 17:43:01.348 CamOpt_Booster mMqsEnable value : -1
+12-01 17:43:06.310 CamOpt_Booster updateForegroundState: false
+12-01 17:43:06.311 CamOpt_Booster updateOOMLevel: false
+12-01 18:13:29.478 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 18:13:29.483 CamOpt_Booster freeMemory: 3027112 cameraThreshold: 2936012, isMiuiCamera: true
+12-01 18:13:29.483 CamOpt_Booster freeMemory = 328148, cache : 2698964, adjThreshold = 251 skip_task_num = 1 gap = 1171852
+12-01 18:13:29.483 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-01 18:13:29.505 CamOpt_Booster gap : 1171852, pss_total : 779233
+12-01 18:13:29.765 CamOpt_Booster boost camera kill 16 processes, will free memory:442024KB
+12-01 18:13:29.795 CamOpt_Booster kill 4 processes, will free memory:247393KB
+12-01 18:13:29.822 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: true, scene :1
+12-01 18:13:29.823 CamOpt_Booster twice kill duration is lower than threshold, duration: 345, threshold: 2000
+12-01 18:13:29.823 CamOpt_Booster inhibit feature is not support
+12-01 18:13:29.824 CamOpt_Booster updateForegroundState: true
+12-01 18:13:29.837 CamOpt_Booster updateOOMLevel: true
+12-01 18:13:32.860 CamOpt_Adapter run camera procs compact
+12-01 18:15:12.464 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: false, scene :1
+12-01 18:15:12.465 CamOpt_Booster inhibit feature is not support
+12-01 18:15:12.486 CamOpt_Booster process: com.android.camera spent 84190 ms during camera foreground
+12-01 18:15:12.487 CamOpt_Booster process: com.miui.gallery spent 20630 ms during camera foreground
+12-01 18:15:12.487 CamOpt_Booster process: com.tencent.mm:appbrand1 spent 19360 ms during camera foreground
+12-01 18:15:12.487 CamOpt_Booster process: com.android.systemui spent 5800 ms during camera foreground
+12-01 18:15:12.487 CamOpt_Booster process: com.android.providers.media.module spent 2910 ms during camera foreground
+12-01 18:15:12.489 CamOpt_Booster process: com.miui.systemAdSolution spent 2210 ms during camera foreground
+12-01 18:15:12.490 CamOpt_Booster process: com.android.email spent 1480 ms during camera foreground
+12-01 18:15:12.492 CamOpt_Booster process: com.google.android.gms spent 1350 ms during camera foreground
+12-01 18:15:12.492 CamOpt_Booster process: com.miui.mediaeditor spent 1340 ms during camera foreground
+12-01 18:15:12.492 CamOpt_Booster process: com.android.phone spent 920 ms during camera foreground
+12-01 18:15:12.492 CamOpt_Booster mMqsEnable value : -1
+12-01 18:15:17.187 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: true, scene :1
+12-01 18:15:17.188 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 18:15:17.189 CamOpt_Booster freeMemory: 3070936 cameraThreshold: 2097152, isMiuiCamera: false
+12-01 18:15:17.189 CamOpt_Booster freeMemory = 314492, cache : 2756444, adjThreshold = 900 skip_task_num = 4 gap = 1185508
+12-01 18:15:17.190 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-01 18:15:17.285 CamOpt_Booster gap : 1185508, pss_total : 621502
+12-01 18:15:17.337 CamOpt_Booster boost camera kill 7 processes, will free memory:306395KB
+12-01 18:15:17.376 CamOpt_Booster kill 4 processes, will free memory:216193KB
+12-01 18:15:17.379 CamOpt_Booster kill 1 processes, will free memory:239834KB
+12-01 18:15:17.381 CamOpt_Booster kill 1 processes, will free memory:27777KB
+12-01 18:15:17.383 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 18:15:17.383 CamOpt_Booster inhibit feature is not support
+12-01 18:15:17.389 CamOpt_Booster updateForegroundState: true
+12-01 18:15:17.394 CamOpt_Booster updateOOMLevel: true
+12-01 18:15:49.833 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: false, scene :1
+12-01 18:15:49.834 CamOpt_Booster inhibit feature is not support
+12-01 18:15:49.866 CamOpt_Booster process: com.android.camera spent 30950 ms during camera foreground
+12-01 18:15:49.866 CamOpt_Booster process: com.miui.gallery spent 5520 ms during camera foreground
+12-01 18:15:49.866 CamOpt_Booster process: com.miui.systemAdSolution spent 2170 ms during camera foreground
+12-01 18:15:49.866 CamOpt_Booster process: com.android.systemui spent 2080 ms during camera foreground
+12-01 18:15:49.866 CamOpt_Booster process: com.android.providers.media.module spent 1340 ms during camera foreground
+12-01 18:15:49.866 CamOpt_Booster process: com.tencent.mm:appbrand1 spent 910 ms during camera foreground
+12-01 18:15:49.866 CamOpt_Booster process: com.xiaomi.aicr spent 900 ms during camera foreground
+12-01 18:15:49.867 CamOpt_Booster process: com.google.android.gms spent 750 ms during camera foreground
+12-01 18:15:49.867 CamOpt_Booster process: com.xiaomi.xmsf:services spent 700 ms during camera foreground
+12-01 18:15:49.867 CamOpt_Booster process: com.xiaomi.misettings spent 520 ms during camera foreground
+12-01 18:15:49.867 CamOpt_Booster mMqsEnable value : -1
+12-01 18:15:54.835 CamOpt_Booster updateForegroundState: false
+12-01 18:15:54.836 CamOpt_Booster updateOOMLevel: false
+12-01 21:27:27.504 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 21:27:27.506 CamOpt_Booster freeMemory: 1411120 cameraThreshold: 2097152, isMiuiCamera: false
+12-01 21:27:27.506 CamOpt_Booster freeMemory = 188960, cache : 1222160, adjThreshold = 50 skip_task_num = 3 gap = 1311040
+12-01 21:27:27.506 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-01 21:27:27.507 CamOpt_Booster add recent task to protect: com.larus.nova : 2
+12-01 21:27:27.525 CamOpt_Booster gap : 1311040, pss_total : 1581908
+12-01 21:27:27.802 CamOpt_Booster boost camera kill 38 processes, will free memory:1170934KB
+12-01 21:27:27.807 CamOpt_Booster kill 2 processes, will free memory:166319KB
+12-01 21:27:27.817 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:27:27.820 CamOpt_Booster inhibit feature is not support
+12-01 21:27:27.823 CamOpt_Booster updateForegroundState: true
+12-01 21:27:27.832 CamOpt_Booster updateOOMLevel: true
+12-01 21:27:35.109 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:27:35.109 CamOpt_Booster inhibit feature is not support
+12-01 21:27:35.110 CamOpt_Booster updateForegroundState: false
+12-01 21:27:35.110 CamOpt_Booster updateOOMLevel: false
+12-01 21:31:12.091 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 21:31:12.093 CamOpt_Booster freeMemory: 1798300 cameraThreshold: 2097152, isMiuiCamera: false
+12-01 21:31:12.093 CamOpt_Booster freeMemory = 346676, cache : 1451624, adjThreshold = 50 skip_task_num = 3 gap = 1153324
+12-01 21:31:12.093 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-01 21:31:12.093 CamOpt_Booster add recent task to protect: com.larus.nova : 2
+12-01 21:31:12.109 CamOpt_Booster gap : 1153324, pss_total : 397161
+12-01 21:31:12.109 CamOpt_Booster boost camera kill 0 processes, will free memory:0KB
+12-01 21:31:12.147 CamOpt_Booster kill 5 processes, will free memory:236013KB
+12-01 21:31:12.148 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:31:12.169 CamOpt_Booster kill 1 processes, will free memory:35466KB
+12-01 21:31:12.182 CamOpt_Booster kill 1 processes, will free memory:1367089KB
+12-01 21:31:12.188 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:31:12.188 CamOpt_Booster inhibit feature is not support
+12-01 21:31:12.188 CamOpt_Booster updateForegroundState: true
+12-01 21:31:12.192 CamOpt_Booster updateOOMLevel: true
+12-01 21:31:14.158 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:31:14.160 CamOpt_Booster inhibit feature is not support
+12-01 21:31:14.160 CamOpt_Booster updateForegroundState: false
+12-01 21:31:14.161 CamOpt_Booster updateOOMLevel: false
+12-01 21:31:23.991 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 21:31:23.992 CamOpt_Booster freeMemory: 2018712 cameraThreshold: 2097152, isMiuiCamera: false
+12-01 21:31:23.992 CamOpt_Booster freeMemory = 78352, cache : 1940360, adjThreshold = 50 skip_task_num = 3 gap = 1421648
+12-01 21:31:23.992 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-01 21:31:23.992 CamOpt_Booster add recent task to protect: com.larus.nova : 2
+12-01 21:31:24.013 CamOpt_Booster gap : 1421648, pss_total : 252498
+12-01 21:31:24.018 CamOpt_Booster boost camera kill 1 processes, will free memory:91350KB
+12-01 21:31:24.018 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:31:24.018 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:31:24.019 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:31:24.019 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:31:24.019 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:31:24.019 CamOpt_Booster inhibit feature is not support
+12-01 21:31:24.020 CamOpt_Booster updateForegroundState: true
+12-01 21:31:24.021 CamOpt_Booster updateOOMLevel: true
+12-01 21:31:29.329 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:31:29.330 CamOpt_Booster inhibit feature is not support
+12-01 21:31:29.330 CamOpt_Booster updateForegroundState: false
+12-01 21:31:29.330 CamOpt_Booster updateOOMLevel: false
+12-01 21:31:30.944 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 21:31:30.945 CamOpt_Booster freeMemory: 2271240 cameraThreshold: 2097152, isMiuiCamera: false
+12-01 21:31:30.945 CamOpt_Booster freeMemory = 1380576, cache : 890664, adjThreshold = 900 skip_task_num = 4 gap = 119424
+12-01 21:31:30.946 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-01 21:31:30.946 CamOpt_Booster add recent task to protect: com.larus.nova : 2
+12-01 21:31:30.960 CamOpt_Booster gap : 119424, pss_total : 107387
+12-01 21:31:30.960 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:31:30.961 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:31:30.961 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:31:30.961 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:31:30.962 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:31:30.962 CamOpt_Booster inhibit feature is not support
+12-01 21:31:30.962 CamOpt_Booster updateForegroundState: true
+12-01 21:31:30.965 CamOpt_Booster updateOOMLevel: true
+12-01 21:31:32.488 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:31:32.488 CamOpt_Booster inhibit feature is not support
+12-01 21:31:32.489 CamOpt_Booster updateForegroundState: false
+12-01 21:31:32.491 CamOpt_Booster updateOOMLevel: false
+12-01 21:31:38.595 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 21:31:38.597 CamOpt_Booster freeMemory: 2109736 cameraThreshold: 2097152, isMiuiCamera: false
+12-01 21:31:38.597 CamOpt_Booster freeMemory = 968892, cache : 1140844, adjThreshold = 251 skip_task_num = 4 gap = 531108
+12-01 21:31:38.597 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-01 21:31:38.597 CamOpt_Booster add recent task to protect: com.larus.nova : 2
+12-01 21:31:38.624 CamOpt_Booster gap : 531108, pss_total : 294154
+12-01 21:31:38.627 CamOpt_Booster boost camera kill 1 processes, will free memory:58113KB
+12-01 21:31:38.638 CamOpt_Booster kill 3 processes, will free memory:103556KB
+12-01 21:31:38.638 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:31:38.638 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:31:38.639 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:31:38.639 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:31:38.639 CamOpt_Booster inhibit feature is not support
+12-01 21:31:38.639 CamOpt_Booster updateForegroundState: true
+12-01 21:31:38.643 CamOpt_Booster updateOOMLevel: true
+12-01 21:31:41.099 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:31:41.100 CamOpt_Booster inhibit feature is not support
+12-01 21:31:41.100 CamOpt_Booster updateForegroundState: false
+12-01 21:31:41.100 CamOpt_Booster updateOOMLevel: false
+12-01 21:31:42.097 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 21:31:42.098 CamOpt_Booster freeMemory: 2315896 cameraThreshold: 2097152, isMiuiCamera: false
+12-01 21:31:42.098 CamOpt_Booster freeMemory = 988072, cache : 1327824, adjThreshold = 900 skip_task_num = 4 gap = 511928
+12-01 21:31:42.098 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-01 21:31:42.098 CamOpt_Booster add recent task to protect: com.larus.nova : 2
+12-01 21:31:42.112 CamOpt_Booster gap : 511928, pss_total : 175584
+12-01 21:31:42.116 CamOpt_Booster boost camera kill 2 processes, will free memory:60576KB
+12-01 21:31:42.116 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:31:42.117 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:31:42.117 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:31:42.117 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:31:42.118 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:31:42.118 CamOpt_Booster inhibit feature is not support
+12-01 21:31:42.118 CamOpt_Booster updateForegroundState: true
+12-01 21:31:42.120 CamOpt_Booster updateOOMLevel: true
+12-01 21:31:44.306 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:31:44.306 CamOpt_Booster inhibit feature is not support
+12-01 21:31:44.306 CamOpt_Booster updateForegroundState: false
+12-01 21:31:44.307 CamOpt_Booster updateOOMLevel: false
+12-01 21:31:50.518 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 21:31:50.519 CamOpt_Booster freeMemory: 2157428 cameraThreshold: 2097152, isMiuiCamera: false
+12-01 21:31:50.520 CamOpt_Booster freeMemory = 816192, cache : 1341236, adjThreshold = 251 skip_task_num = 4 gap = 683808
+12-01 21:31:50.520 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-01 21:31:50.520 CamOpt_Booster add recent task to protect: com.larus.nova : 2
+12-01 21:31:50.534 CamOpt_Booster gap : 683808, pss_total : 472824
+12-01 21:31:50.557 CamOpt_Booster boost camera kill 4 processes, will free memory:322055KB
+12-01 21:31:50.560 CamOpt_Booster kill 1 processes, will free memory:18284KB
+12-01 21:31:50.560 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:31:50.561 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:31:50.561 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:31:50.561 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:31:50.562 CamOpt_Booster inhibit feature is not support
+12-01 21:31:50.562 CamOpt_Booster updateForegroundState: true
+12-01 21:31:50.567 CamOpt_Booster updateOOMLevel: true
+12-01 21:31:52.690 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:31:52.691 CamOpt_Booster inhibit feature is not support
+12-01 21:31:52.691 CamOpt_Booster updateForegroundState: false
+12-01 21:31:52.691 CamOpt_Booster updateOOMLevel: false
+12-01 21:32:39.650 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 21:32:39.651 CamOpt_Booster freeMemory: 2263428 cameraThreshold: 2097152, isMiuiCamera: false
+12-01 21:32:39.651 CamOpt_Booster freeMemory = 1250416, cache : 1013012, adjThreshold = 251 skip_task_num = 4 gap = 249584
+12-01 21:32:39.651 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-01 21:32:39.651 CamOpt_Booster add recent task to protect: com.larus.nova : 2
+12-01 21:32:39.663 CamOpt_Booster gap : 249584, pss_total : 366425
+12-01 21:32:39.680 CamOpt_Booster kill 5 processes, will free memory:233940KB
+12-01 21:32:39.680 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:32:39.681 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:32:39.681 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:32:39.681 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:32:39.682 CamOpt_Booster inhibit feature is not support
+12-01 21:32:39.682 CamOpt_Booster updateForegroundState: true
+12-01 21:32:39.697 CamOpt_Booster updateOOMLevel: true
+12-01 21:32:41.466 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:32:41.466 CamOpt_Booster inhibit feature is not support
+12-01 21:32:41.472 CamOpt_Booster updateForegroundState: false
+12-01 21:32:41.473 CamOpt_Booster updateOOMLevel: false
+12-01 21:32:56.588 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 21:32:56.590 CamOpt_Booster freeMemory: 2225484 cameraThreshold: 2097152, isMiuiCamera: false
+12-01 21:32:56.590 CamOpt_Booster freeMemory = 990704, cache : 1234780, adjThreshold = 251 skip_task_num = 4 gap = 509296
+12-01 21:32:56.590 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-01 21:32:56.591 CamOpt_Booster add recent task to protect: com.larus.nova : 2
+12-01 21:32:56.613 CamOpt_Booster gap : 509296, pss_total : 132485
+12-01 21:32:56.613 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:32:56.614 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:32:56.614 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:32:56.614 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:32:56.615 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:32:56.621 CamOpt_Booster inhibit feature is not support
+12-01 21:32:56.621 CamOpt_Booster updateForegroundState: true
+12-01 21:32:56.623 CamOpt_Booster updateOOMLevel: true
+12-01 21:32:58.440 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:32:58.441 CamOpt_Booster inhibit feature is not support
+12-01 21:32:58.441 CamOpt_Booster updateForegroundState: false
+12-01 21:32:58.441 CamOpt_Booster updateOOMLevel: false
+12-01 21:34:51.122 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 21:34:51.123 CamOpt_Booster freeMemory: 2039424 cameraThreshold: 2097152, isMiuiCamera: false
+12-01 21:34:51.123 CamOpt_Booster freeMemory = 320624, cache : 1718800, adjThreshold = 50 skip_task_num = 3 gap = 1179376
+12-01 21:34:51.123 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-01 21:34:51.124 CamOpt_Booster add recent task to protect: com.larus.nova : 2
+12-01 21:34:51.138 CamOpt_Booster gap : 1179376, pss_total : 485280
+12-01 21:34:51.153 CamOpt_Booster boost camera kill 4 processes, will free memory:80623KB
+12-01 21:34:51.201 CamOpt_Booster kill 5 processes, will free memory:253193KB
+12-01 21:34:51.202 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:34:51.202 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:34:51.202 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:34:51.202 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:34:51.208 CamOpt_Booster inhibit feature is not support
+12-01 21:34:51.209 CamOpt_Booster updateForegroundState: true
+12-01 21:34:51.219 CamOpt_Booster updateOOMLevel: true
+12-01 21:34:52.527 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:34:52.528 CamOpt_Booster inhibit feature is not support
+12-01 21:34:52.528 CamOpt_Booster updateForegroundState: false
+12-01 21:34:52.533 CamOpt_Booster updateOOMLevel: false
+12-01 21:35:01.022 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 21:35:01.023 CamOpt_Booster freeMemory: 2078040 cameraThreshold: 2097152, isMiuiCamera: false
+12-01 21:35:01.024 CamOpt_Booster freeMemory = 1059572, cache : 1018468, adjThreshold = 800 skip_task_num = 4 gap = 440428
+12-01 21:35:01.024 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-01 21:35:01.024 CamOpt_Booster add recent task to protect: com.larus.nova : 2
+12-01 21:35:01.047 CamOpt_Booster gap : 440428, pss_total : 107567
+12-01 21:35:01.047 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:35:01.048 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:35:01.048 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:35:01.048 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:35:01.048 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:35:01.049 CamOpt_Booster inhibit feature is not support
+12-01 21:35:01.049 CamOpt_Booster updateForegroundState: true
+12-01 21:35:01.054 CamOpt_Booster updateOOMLevel: true
+12-01 21:35:02.683 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:35:02.688 CamOpt_Booster inhibit feature is not support
+12-01 21:35:02.689 CamOpt_Booster updateForegroundState: false
+12-01 21:35:02.689 CamOpt_Booster updateOOMLevel: false
+12-01 21:35:03.365 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 21:35:03.365 CamOpt_Booster freeMemory: 1804632 cameraThreshold: 2097152, isMiuiCamera: false
+12-01 21:35:03.366 CamOpt_Booster freeMemory = 714996, cache : 1089636, adjThreshold = 900 skip_task_num = 4 gap = 785004
+12-01 21:35:03.366 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-01 21:35:03.366 CamOpt_Booster add recent task to protect: com.larus.nova : 2
+12-01 21:35:03.378 CamOpt_Booster gap : 785004, pss_total : 107567
+12-01 21:35:03.379 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:35:03.379 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:35:03.380 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:35:03.380 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:35:03.380 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:35:03.381 CamOpt_Booster inhibit feature is not support
+12-01 21:35:03.381 CamOpt_Booster updateForegroundState: true
+12-01 21:35:03.383 CamOpt_Booster updateOOMLevel: true
+12-01 21:35:04.936 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:35:04.938 CamOpt_Booster inhibit feature is not support
+12-01 21:35:04.938 CamOpt_Booster updateForegroundState: false
+12-01 21:35:04.938 CamOpt_Booster updateOOMLevel: false
+12-01 21:35:12.050 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 21:35:12.051 CamOpt_Booster freeMemory: 1788928 cameraThreshold: 2097152, isMiuiCamera: false
+12-01 21:35:12.052 CamOpt_Booster freeMemory = 517012, cache : 1271916, adjThreshold = 50 skip_task_num = 3 gap = 982988
+12-01 21:35:12.052 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-01 21:35:12.052 CamOpt_Booster add recent task to protect: com.larus.nova : 2
+12-01 21:35:12.064 CamOpt_Booster gap : 982988, pss_total : 165193
+12-01 21:35:12.077 CamOpt_Booster boost camera kill 1 processes, will free memory:13472KB
+12-01 21:35:12.077 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:35:12.078 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:35:12.078 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:35:12.079 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:35:12.079 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:35:12.079 CamOpt_Booster inhibit feature is not support
+12-01 21:35:12.081 CamOpt_Booster updateForegroundState: true
+12-01 21:35:12.085 CamOpt_Booster updateOOMLevel: true
+12-01 21:35:13.899 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:35:13.900 CamOpt_Booster inhibit feature is not support
+12-01 21:35:13.900 CamOpt_Booster updateForegroundState: false
+12-01 21:35:13.900 CamOpt_Booster updateOOMLevel: false
+12-01 21:35:24.945 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 21:35:24.946 CamOpt_Booster freeMemory: 1792200 cameraThreshold: 2097152, isMiuiCamera: false
+12-01 21:35:24.946 CamOpt_Booster freeMemory = 332736, cache : 1459464, adjThreshold = 50 skip_task_num = 3 gap = 1167264
+12-01 21:35:24.946 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-01 21:35:24.946 CamOpt_Booster add recent task to protect: com.larus.nova : 2
+12-01 21:35:24.959 CamOpt_Booster gap : 1167264, pss_total : 638453
+12-01 21:35:24.963 CamOpt_Booster boost camera kill 2 processes, will free memory:112305KB
+12-01 21:35:24.976 CamOpt_Booster kill 5 processes, will free memory:374427KB
+12-01 21:35:24.978 CamOpt_Booster kill 1 processes, will free memory:138243KB
+12-01 21:35:24.979 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:35:24.979 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:35:24.980 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:35:24.980 CamOpt_Booster inhibit feature is not support
+12-01 21:35:24.980 CamOpt_Booster updateForegroundState: true
+12-01 21:35:24.983 CamOpt_Booster updateOOMLevel: true
+12-01 21:35:26.652 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:35:26.652 CamOpt_Booster inhibit feature is not support
+12-01 21:35:26.652 CamOpt_Booster updateForegroundState: false
+12-01 21:35:26.653 CamOpt_Booster updateOOMLevel: false
+12-01 21:35:27.875 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 21:35:27.876 CamOpt_Booster freeMemory: 2310572 cameraThreshold: 2097152, isMiuiCamera: false
+12-01 21:35:27.877 CamOpt_Booster freeMemory = 657348, cache : 1653224, adjThreshold = 900 skip_task_num = 4 gap = 842652
+12-01 21:35:27.877 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-01 21:35:27.877 CamOpt_Booster add recent task to protect: com.larus.nova : 2
+12-01 21:35:27.892 CamOpt_Booster gap : 842652, pss_total : 123058
+12-01 21:35:27.893 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:35:27.893 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:35:27.893 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:35:27.894 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:35:27.894 CamOpt_Booster inhibit feature is not support
+12-01 21:35:27.894 CamOpt_Booster updateForegroundState: true
+12-01 21:35:27.897 CamOpt_Booster updateOOMLevel: true
+12-01 21:35:29.974 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:35:29.974 CamOpt_Booster inhibit feature is not support
+12-01 21:35:29.974 CamOpt_Booster updateForegroundState: false
+12-01 21:35:29.975 CamOpt_Booster updateOOMLevel: false
+12-01 21:35:40.380 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 21:35:40.381 CamOpt_Booster freeMemory: 1891496 cameraThreshold: 2097152, isMiuiCamera: false
+12-01 21:35:40.382 CamOpt_Booster freeMemory = 138232, cache : 1753264, adjThreshold = 50 skip_task_num = 3 gap = 1361768
+12-01 21:35:40.382 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-01 21:35:40.382 CamOpt_Booster add recent task to protect: com.larus.nova : 2
+12-01 21:35:40.401 CamOpt_Booster gap : 1361768, pss_total : 151721
+12-01 21:35:40.401 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:35:40.402 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:35:40.402 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:35:40.402 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:35:40.402 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:35:40.403 CamOpt_Booster inhibit feature is not support
+12-01 21:35:40.403 CamOpt_Booster updateForegroundState: true
+12-01 21:35:40.405 CamOpt_Booster updateOOMLevel: true
+12-01 21:35:42.436 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:35:42.437 CamOpt_Booster inhibit feature is not support
+12-01 21:35:42.437 CamOpt_Booster updateForegroundState: false
+12-01 21:35:42.437 CamOpt_Booster updateOOMLevel: false
+12-01 21:36:05.298 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 21:36:05.299 CamOpt_Booster freeMemory: 1921604 cameraThreshold: 2097152, isMiuiCamera: false
+12-01 21:36:05.299 CamOpt_Booster freeMemory = 176788, cache : 1744816, adjThreshold = 50 skip_task_num = 3 gap = 1323212
+12-01 21:36:05.300 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-01 21:36:05.300 CamOpt_Booster add recent task to protect: com.larus.nova : 2
+12-01 21:36:05.313 CamOpt_Booster gap : 1323212, pss_total : 364389
+12-01 21:36:05.331 CamOpt_Booster kill 5 processes, will free memory:212668KB
+12-01 21:36:05.332 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:36:05.332 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:36:05.333 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:36:05.333 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:36:05.334 CamOpt_Booster inhibit feature is not support
+12-01 21:36:05.334 CamOpt_Booster updateForegroundState: true
+12-01 21:36:05.336 CamOpt_Booster updateOOMLevel: true
+12-01 21:36:13.954 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:36:13.954 CamOpt_Booster inhibit feature is not support
+12-01 21:36:13.954 CamOpt_Booster updateForegroundState: false
+12-01 21:36:13.954 CamOpt_Booster updateOOMLevel: false
+12-01 21:48:59.268 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 21:48:59.270 CamOpt_Booster freeMemory: 746516 cameraThreshold: 2097152, isMiuiCamera: false
+12-01 21:48:59.270 CamOpt_Booster freeMemory = 413224, cache : 333292, adjThreshold = 50 skip_task_num = 3 gap = 1350636
+12-01 21:48:59.270 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-01 21:48:59.270 CamOpt_Booster add recent task to protect: com.larus.nova : 2
+12-01 21:48:59.289 CamOpt_Booster gap : 1350636, pss_total : 1121012
+12-01 21:48:59.352 CamOpt_Booster boost camera kill 13 processes, will free memory:760787KB
+12-01 21:48:59.410 CamOpt_Booster kill 5 processes, will free memory:205805KB
+12-01 21:48:59.411 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:48:59.414 CamOpt_Booster kill 1 processes, will free memory:25635KB
+12-01 21:48:59.414 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 21:48:59.415 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:48:59.415 CamOpt_Booster inhibit feature is not support
+12-01 21:48:59.416 CamOpt_Booster updateForegroundState: true
+12-01 21:48:59.419 CamOpt_Booster updateOOMLevel: true
+12-01 21:49:04.095 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+12-01 21:49:04.095 CamOpt_Booster inhibit feature is not support
+12-01 21:49:04.095 CamOpt_Booster updateForegroundState: false
+12-01 21:49:04.096 CamOpt_Booster updateOOMLevel: false
+12-01 22:30:40.095 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 22:30:40.096 CamOpt_Booster freeMemory: 1001616 cameraThreshold: 2097152, isMiuiCamera: false
+12-01 22:30:40.098 CamOpt_Booster freeMemory = 210256, cache : 791360, adjThreshold = 50 skip_task_num = 3 gap = 1289744
+12-01 22:30:40.098 CamOpt_Booster add recent task to protect: com.ss.android.ugc.aweme : 1
+12-01 22:30:40.098 CamOpt_Booster add recent task to protect: com.tencent.mm : 2
+12-01 22:30:40.098 CamOpt_Booster add recent task to protect: com.larus.nova : 3
+12-01 22:30:40.114 CamOpt_Booster gap : 1289744, pss_total : 764466
+12-01 22:30:40.210 CamOpt_Booster boost camera kill 9 processes, will free memory:393379KB
+12-01 22:30:40.283 CamOpt_Booster kill 5 processes, will free memory:222208KB
+12-01 22:30:40.284 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 22:30:40.288 CamOpt_Booster kill 1 processes, will free memory:33075KB
+12-01 22:30:40.288 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 22:30:40.289 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.ss.android.ugc.aweme
+12-01 22:30:40.289 CamOpt_Booster inhibit feature is not support
+12-01 22:30:40.290 CamOpt_Booster updateForegroundState: true
+12-01 22:30:40.293 CamOpt_Booster updateOOMLevel: true
+12-01 22:30:44.460 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.ss.android.ugc.aweme
+12-01 22:30:44.461 CamOpt_Booster inhibit feature is not support
+12-01 22:30:44.461 CamOpt_Booster updateForegroundState: false
+12-01 22:30:44.462 CamOpt_Booster updateOOMLevel: false
+12-01 22:30:44.544 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-01 22:30:44.545 CamOpt_Booster freeMemory: 1243460 cameraThreshold: 2097152, isMiuiCamera: false
+12-01 22:30:44.546 CamOpt_Booster freeMemory = 174224, cache : 1069236, adjThreshold = 900 skip_task_num = 4 gap = 1325776
+12-01 22:30:44.546 CamOpt_Booster add recent task to protect: com.ss.android.ugc.aweme : 1
+12-01 22:30:44.546 CamOpt_Booster add recent task to protect: com.tencent.mm : 2
+12-01 22:30:44.546 CamOpt_Booster add recent task to protect: com.larus.nova : 3
+12-01 22:30:44.557 CamOpt_Booster gap : 1325776, pss_total : 90534
+12-01 22:30:44.558 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 22:30:44.558 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 22:30:44.558 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 22:30:44.559 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-01 22:30:44.559 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.ss.android.ugc.aweme
+12-01 22:30:44.559 CamOpt_Booster inhibit feature is not support
+12-01 22:30:44.559 CamOpt_Booster updateForegroundState: true
+12-01 22:30:44.561 CamOpt_Booster updateOOMLevel: true
+12-01 22:30:53.649 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.ss.android.ugc.aweme
+12-01 22:30:53.649 CamOpt_Booster inhibit feature is not support
+12-01 22:30:53.650 CamOpt_Booster updateForegroundState: false
+12-01 22:30:53.650 CamOpt_Booster updateOOMLevel: false
+12-02 02:33:41.319 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-02 02:33:41.321 CamOpt_Booster freeMemory: 1499216 cameraThreshold: 2097152, isMiuiCamera: false
+12-02 02:33:41.321 CamOpt_Booster freeMemory = 154876, cache : 1344340, adjThreshold = 50 skip_task_num = 3 gap = 1345124
+12-02 02:33:41.321 CamOpt_Booster add recent task to protect: org.telegram.messenger : 1
+12-02 02:33:41.321 CamOpt_Booster add recent task to protect: com.github.metacubex.clash.meta : 2
+12-02 02:33:41.351 CamOpt_Booster gap : 1345124, pss_total : 2539862
+12-02 02:33:41.891 CamOpt_Booster boost camera kill 45 processes, will free memory:1354605KB
+12-02 02:33:41.891 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : org.telegram.messenger
+12-02 02:33:41.892 CamOpt_Booster inhibit feature is not support
+12-02 02:33:41.893 CamOpt_Booster updateForegroundState: true
+12-02 02:33:41.895 CamOpt_Booster updateOOMLevel: true
+12-02 02:33:42.489 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : org.telegram.messenger
+12-02 02:33:42.490 CamOpt_Booster inhibit feature is not support
+12-02 02:33:42.490 CamOpt_Booster updateForegroundState: false
+12-02 02:33:42.490 CamOpt_Booster updateOOMLevel: false
+12-03 17:25:08.537 CamOpt_QuickCamera QuickCamera send event success
+12-03 17:25:28.690 CamOpt_QuickCamera QuickCamera send event success
+12-03 17:25:32.765 CamOpt_QuickCamera QuickCamera send event success
+12-05 11:21:54.691 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-05 11:21:54.693 CamOpt_Booster freeMemory: 1140132 cameraThreshold: 2097152, isMiuiCamera: false
+12-05 11:21:54.694 CamOpt_Booster freeMemory = 426964, cache : 713168, adjThreshold = 50 skip_task_num = 3 gap = 1073036
+12-05 11:21:54.694 CamOpt_Booster add recent task to protect: com.eg.android.AlipayGphone : 1
+12-05 11:21:54.695 CamOpt_Booster add recent task to protect: com.dragon.read : 2
+12-05 11:21:54.695 CamOpt_Booster add recent task to protect: com.tencent.mm : 3
+12-05 11:21:54.708 CamOpt_Booster gap : 1073036, pss_total : 1304078
+12-05 11:21:55.002 CamOpt_Booster boost camera kill 22 processes, will free memory:883842KB
+12-05 11:21:55.013 CamOpt_Booster kill 2 processes, will free memory:206752KB
+12-05 11:21:55.026 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.eg.android.AlipayGphone
+12-05 11:21:55.027 CamOpt_Booster inhibit feature is not support
+12-05 11:21:55.028 CamOpt_Booster updateForegroundState: true
+12-05 11:21:55.031 CamOpt_Booster updateOOMLevel: true
+12-05 11:22:04.157 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.eg.android.AlipayGphone
+12-05 11:22:04.157 CamOpt_Booster inhibit feature is not support
+12-05 11:22:04.157 CamOpt_Booster updateForegroundState: false
+12-05 11:22:04.157 CamOpt_Booster updateOOMLevel: false
+12-05 11:22:32.985 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-05 11:22:32.989 CamOpt_Booster freeMemory: 2238960 cameraThreshold: 2097152, isMiuiCamera: false
+12-05 11:22:32.989 CamOpt_Booster freeMemory = 913416, cache : 1325544, adjThreshold = 251 skip_task_num = 4 gap = 586584
+12-05 11:22:32.992 CamOpt_Booster add recent task to protect: com.eg.android.AlipayGphone : 1
+12-05 11:22:32.992 CamOpt_Booster add recent task to protect: com.dragon.read : 2
+12-05 11:22:32.993 CamOpt_Booster add recent task to protect: com.tencent.mm : 3
+12-05 11:22:33.016 CamOpt_Booster gap : 586584, pss_total : 332189
+12-05 11:22:33.022 CamOpt_Booster boost camera kill 1 processes, will free memory:14317KB
+12-05 11:22:33.040 CamOpt_Booster kill 5 processes, will free memory:275333KB
+12-05 11:22:33.042 CamOpt_Booster kill 1 processes, will free memory:44055KB
+12-05 11:22:33.047 CamOpt_Booster kill 1 processes, will free memory:34017KB
+12-05 11:22:33.047 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-05 11:22:33.047 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.eg.android.AlipayGphone
+12-05 11:22:33.048 CamOpt_Booster inhibit feature is not support
+12-05 11:22:33.048 CamOpt_Booster updateForegroundState: true
+12-05 11:22:33.064 CamOpt_Booster updateOOMLevel: true
+12-05 11:22:34.614 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.eg.android.AlipayGphone
+12-05 11:22:34.615 CamOpt_Booster inhibit feature is not support
+12-05 11:22:34.615 CamOpt_Booster updateForegroundState: false
+12-05 11:22:34.615 CamOpt_Booster updateOOMLevel: false
+12-05 19:41:02.954 CamOpt_QuickCamera QuickCamera send event success
+12-05 19:41:42.474 CamOpt_QuickCamera QuickCamera send event success
+12-05 19:42:49.999 CamOpt_QuickCamera QuickCamera send event success
+12-05 19:43:41.677 CamOpt_QuickCamera QuickCamera send event success
+12-05 19:43:49.872 CamOpt_QuickCamera QuickCamera send event success
+12-05 19:45:25.311 CamOpt_QuickCamera QuickCamera send event success
+12-05 19:45:31.841 CamOpt_QuickCamera QuickCamera send event success
+12-05 19:45:46.444 CamOpt_QuickCamera QuickCamera send event success
+12-05 19:45:57.638 CamOpt_QuickCamera QuickCamera send event success
+12-05 19:46:56.495 CamOpt_QuickCamera QuickCamera send event success
+12-05 19:47:06.384 CamOpt_QuickCamera QuickCamera send event success
+12-05 19:47:28.410 CamOpt_QuickCamera QuickCamera send event success
+12-05 19:48:30.483 CamOpt_QuickCamera QuickCamera send event success
+12-05 19:49:11.254 CamOpt_QuickCamera QuickCamera send event success
+12-05 19:51:07.159 CamOpt_QuickCamera QuickCamera send event success
+12-05 19:51:09.016 CamOpt_QuickCamera QuickCamera send event success
+12-05 19:51:10.505 CamOpt_QuickCamera QuickCamera send event success
+12-06 08:03:02.290 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-06 08:03:02.291 CamOpt_Booster freeMemory: 1296484 cameraThreshold: 2097152, isMiuiCamera: false
+12-06 08:03:02.292 CamOpt_Booster freeMemory = 325700, cache : 970784, adjThreshold = 50 skip_task_num = 3 gap = 1174300
+12-06 08:03:02.292 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-06 08:03:02.292 CamOpt_Booster add recent task to protect: com.dragon.read : 2
+12-06 08:03:02.319 CamOpt_Booster gap : 1174300, pss_total : 1547271
+12-06 08:03:03.101 CamOpt_Booster boost camera kill 28 processes, will free memory:1181378KB
+12-06 08:03:03.171 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+12-06 08:03:03.171 CamOpt_Booster inhibit feature is not support
+12-06 08:03:03.171 CamOpt_Booster updateForegroundState: true
+12-06 08:03:03.175 CamOpt_Booster updateOOMLevel: true
+12-06 08:03:04.353 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+12-06 08:03:04.353 CamOpt_Booster inhibit feature is not support
+12-06 08:03:04.354 CamOpt_Booster updateForegroundState: false
+12-06 08:03:04.355 CamOpt_Booster updateOOMLevel: false
+12-06 08:03:04.478 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-06 08:03:04.480 CamOpt_Booster freeMemory: 1741428 cameraThreshold: 2097152, isMiuiCamera: false
+12-06 08:03:04.481 CamOpt_Booster freeMemory = 186288, cache : 1555140, adjThreshold = 900 skip_task_num = 4 gap = 1313712
+12-06 08:03:04.481 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-06 08:03:04.481 CamOpt_Booster add recent task to protect: com.dragon.read : 2
+12-06 08:03:04.508 CamOpt_Booster gap : 1313712, pss_total : 273010
+12-06 08:03:04.562 CamOpt_Booster kill 5 processes, will free memory:227733KB
+12-06 08:03:04.562 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-06 08:03:04.567 CamOpt_Booster kill 1 processes, will free memory:27642KB
+12-06 08:03:04.572 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-06 08:03:04.577 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+12-06 08:03:04.578 CamOpt_Booster inhibit feature is not support
+12-06 08:03:04.578 CamOpt_Booster updateForegroundState: true
+12-06 08:03:04.587 CamOpt_Booster updateOOMLevel: true
+12-06 08:03:50.983 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+12-06 08:03:50.984 CamOpt_Booster inhibit feature is not support
+12-06 08:03:50.984 CamOpt_Booster updateForegroundState: false
+12-06 08:03:50.985 CamOpt_Booster updateOOMLevel: false
+12-06 20:38:00.345 CamOpt_QuickCamera QuickCamera send event success
+12-06 20:38:11.597 CamOpt_QuickCamera QuickCamera send event success
+12-06 20:38:34.144 CamOpt_QuickCamera QuickCamera send event success
+12-06 20:38:40.266 CamOpt_QuickCamera QuickCamera send event success
+12-07 17:20:08.230 CamOpt_QuickCamera QuickCamera send event success
+12-07 19:33:19.290 CamOpt_QuickCamera QuickCamera send event success
+12-07 19:33:19.577 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-07 19:33:19.578 CamOpt_Booster freeMemory: 1162732 cameraThreshold: 2097152, isMiuiCamera: false
+12-07 19:33:19.578 CamOpt_Booster freeMemory = 548040, cache : 614692, adjThreshold = 50 skip_task_num = 3 gap = 951960
+12-07 19:33:19.578 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-07 19:33:19.578 CamOpt_Booster add recent task to protect: com.dragon.read : 2
+12-07 19:33:19.578 CamOpt_Booster add recent task to protect: com.quark.browser : 3
+12-07 19:33:19.595 CamOpt_Booster gap : 951960, pss_total : 1806167
+12-07 19:33:19.787 CamOpt_Booster boost camera kill 19 processes, will free memory:966178KB
+12-07 19:33:19.807 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+12-07 19:33:19.813 CamOpt_Booster inhibit feature is not support
+12-07 19:33:19.813 CamOpt_Booster updateForegroundState: true
+12-07 19:33:19.815 CamOpt_Booster updateOOMLevel: true
+12-07 19:33:23.424 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+12-07 19:33:23.424 CamOpt_Booster inhibit feature is not support
+12-07 19:33:23.425 CamOpt_Booster updateForegroundState: false
+12-07 19:33:23.425 CamOpt_Booster updateOOMLevel: false
+12-08 19:36:03.856 CamOpt_QuickCamera QuickCamera send event success
+12-08 19:36:59.540 CamOpt_QuickCamera QuickCamera send event success
+12-08 19:37:20.250 CamOpt_QuickCamera QuickCamera send event success
+12-08 19:37:41.371 CamOpt_QuickCamera QuickCamera send event success
+12-08 19:39:15.573 CamOpt_QuickCamera QuickCamera send event success
+12-08 19:39:16.692 CamOpt_QuickCamera QuickCamera send event success
+12-08 19:39:22.994 CamOpt_QuickCamera QuickCamera send event success
+12-08 19:39:40.993 CamOpt_QuickCamera QuickCamera send event success
+12-08 19:39:46.721 CamOpt_QuickCamera QuickCamera send event success
+12-08 19:39:49.838 CamOpt_QuickCamera QuickCamera send event success
+12-08 19:40:06.593 CamOpt_QuickCamera QuickCamera send event success
+12-08 19:40:17.003 CamOpt_QuickCamera QuickCamera send event success
+12-08 19:48:51.219 CamOpt_QuickCamera QuickCamera send event success
+12-08 19:49:44.459 CamOpt_QuickCamera QuickCamera send event success
+12-08 19:50:05.561 CamOpt_QuickCamera QuickCamera send event success
+12-09 12:16:56.904 CamOpt_QuickCamera QuickCamera send event success
+12-09 17:19:55.615 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-09 17:19:55.618 CamOpt_Booster freeMemory: 1290764 cameraThreshold: 2097152, isMiuiCamera: false
+12-09 17:19:55.618 CamOpt_Booster freeMemory = 588032, cache : 702732, adjThreshold = 50 skip_task_num = 3 gap = 911968
+12-09 17:19:55.618 CamOpt_Booster add recent task to protect: com.autonavi.minimap : 1
+12-09 17:19:55.618 CamOpt_Booster add recent task to protect: com.android.mms : 2
+12-09 17:19:55.618 CamOpt_Booster add recent task to protect: com.android.contacts : 3
+12-09 17:19:55.619 CamOpt_Booster LockedApp: com.dragon.read useid 0 index: 1
+12-09 17:19:55.637 CamOpt_Booster gap : 911968, pss_total : 2412958
+12-09 17:19:55.637 CamOpt_Booster com.eg.android.AlipayGphone:sandboxed_privilege_process0not to be killed  for perceptible/white ui process
+12-09 17:19:55.756 CamOpt_Booster boost camera kill 19 processes, will free memory:917527KB
+12-09 17:19:55.757 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.autonavi.minimap
+12-09 17:19:55.757 CamOpt_Booster inhibit feature is not support
+12-09 17:19:55.757 CamOpt_Booster updateForegroundState: true
+12-09 17:19:55.759 CamOpt_Booster updateOOMLevel: true
+12-09 17:19:55.828 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.autonavi.minimap
+12-09 17:19:55.828 CamOpt_Booster inhibit feature is not support
+12-09 17:19:55.829 CamOpt_Booster updateForegroundState: false
+12-09 17:19:55.829 CamOpt_Booster updateOOMLevel: false
+12-09 17:19:59.443 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-09 17:19:59.444 CamOpt_Booster freeMemory: 1657280 cameraThreshold: 2097152, isMiuiCamera: false
+12-09 17:19:59.444 CamOpt_Booster freeMemory = 744912, cache : 912368, adjThreshold = 900 skip_task_num = 4 gap = 755088
+12-09 17:19:59.444 CamOpt_Booster add recent task to protect: com.autonavi.minimap : 1
+12-09 17:19:59.444 CamOpt_Booster add recent task to protect: com.android.mms : 2
+12-09 17:19:59.444 CamOpt_Booster add recent task to protect: com.android.contacts : 3
+12-09 17:19:59.444 CamOpt_Booster add recent task to protect: com.sankuai.meituan : 4
+12-09 17:19:59.445 CamOpt_Booster LockedApp: com.dragon.read useid 0 index: 1
+12-09 17:19:59.457 CamOpt_Booster gap : 755088, pss_total : 469564
+12-09 17:19:59.474 CamOpt_Booster boost camera kill 6 processes, will free memory:93924KB
+12-09 17:19:59.494 CamOpt_Booster kill 5 processes, will free memory:324509KB
+12-09 17:19:59.495 CamOpt_Booster kill 1 processes, will free memory:43779KB
+12-09 17:19:59.497 CamOpt_Booster kill 1 processes, will free memory:32654KB
+12-09 17:19:59.498 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-09 17:19:59.498 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.autonavi.minimap
+12-09 17:19:59.498 CamOpt_Booster inhibit feature is not support
+12-09 17:19:59.498 CamOpt_Booster updateForegroundState: true
+12-09 17:19:59.501 CamOpt_Booster updateOOMLevel: true
+12-09 17:20:09.203 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.autonavi.minimap
+12-09 17:20:09.204 CamOpt_Booster inhibit feature is not support
+12-09 17:20:09.204 CamOpt_Booster updateForegroundState: false
+12-09 17:20:09.204 CamOpt_Booster updateOOMLevel: false
+12-10 00:22:39.920 CamOpt_QuickCamera QuickCamera send event success
+12-10 00:26:01.563 CamOpt_QuickCamera QuickCamera send event success
+12-10 00:26:29.174 CamOpt_QuickCamera QuickCamera send event success
+12-10 00:27:08.441 CamOpt_QuickCamera QuickCamera send event success
+12-10 00:27:36.307 CamOpt_QuickCamera QuickCamera send event success
+12-10 00:27:49.592 CamOpt_QuickCamera QuickCamera send event success
+12-10 00:28:06.469 CamOpt_QuickCamera QuickCamera send event success
+12-10 00:28:29.861 CamOpt_QuickCamera QuickCamera send event success
+12-10 00:29:49.058 CamOpt_QuickCamera QuickCamera send event success
+12-10 00:30:01.473 CamOpt_QuickCamera QuickCamera send event success
+12-10 00:31:13.644 CamOpt_QuickCamera QuickCamera send event success
+12-10 00:33:33.347 CamOpt_QuickCamera QuickCamera send event success
+12-10 00:34:01.198 CamOpt_QuickCamera QuickCamera send event success
+12-10 00:34:08.999 CamOpt_QuickCamera QuickCamera send event success
+12-10 00:34:25.552 CamOpt_QuickCamera QuickCamera send event success
+12-10 00:35:11.346 CamOpt_QuickCamera QuickCamera send event success
+12-10 00:35:18.837 CamOpt_QuickCamera QuickCamera send event success
+12-10 15:45:22.052 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-10 15:45:22.055 CamOpt_Booster freeMemory: 3232144 cameraThreshold: 2936012, isMiuiCamera: true
+12-10 15:45:22.055 CamOpt_Booster freeMemory = 364340, cache : 2867804, adjThreshold = 251 skip_task_num = 1 gap = 1135660
+12-10 15:45:22.055 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-10 15:45:22.072 CamOpt_Booster gap : 1135660, pss_total : 894608
+12-10 15:45:22.193 CamOpt_Booster boost camera kill 12 processes, will free memory:636930KB
+12-10 15:45:22.251 CamOpt_Booster kill 5 processes, will free memory:239239KB
+12-10 15:45:22.261 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: true, scene :1
+12-10 15:45:22.262 CamOpt_Booster twice kill duration is lower than threshold, duration: 210, threshold: 2000
+12-10 15:45:22.262 CamOpt_Booster inhibit feature is not support
+12-10 15:45:22.263 CamOpt_Booster updateForegroundState: true
+12-10 15:45:22.265 CamOpt_Booster updateOOMLevel: true
+12-10 15:45:25.278 CamOpt_Adapter run camera procs compact
+12-10 15:45:52.587 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: false, scene :1
+12-10 15:45:52.587 CamOpt_Booster inhibit feature is not support
+12-10 15:45:52.627 CamOpt_Booster process: com.android.camera spent 23350 ms during camera foreground
+12-10 15:45:52.632 CamOpt_Booster process: com.miui.gallery spent 18900 ms during camera foreground
+12-10 15:45:52.633 CamOpt_Booster process: com.miui.mediaeditor spent 4280 ms during camera foreground
+12-10 15:45:52.633 CamOpt_Booster process: com.miui.systemAdSolution spent 2050 ms during camera foreground
+12-10 15:45:52.635 CamOpt_Booster process: com.google.android.gms spent 1730 ms during camera foreground
+12-10 15:45:52.635 CamOpt_Booster process: com.xiaomi.market spent 1670 ms during camera foreground
+12-10 15:45:52.635 CamOpt_Booster process: com.android.systemui spent 1620 ms during camera foreground
+12-10 15:45:52.635 CamOpt_Booster process: com.android.providers.media.module spent 1050 ms during camera foreground
+12-10 15:45:52.635 CamOpt_Booster process: com.xiaomi.finddevice spent 450 ms during camera foreground
+12-10 15:45:52.635 CamOpt_Booster process: com.xiaomi.misettings spent 430 ms during camera foreground
+12-10 15:45:52.636 CamOpt_Booster mMqsEnable value : -1
+12-10 15:45:56.380 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: true, scene :1
+12-10 15:45:56.380 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-10 15:45:56.398 CamOpt_Booster freeMemory: 2925248 cameraThreshold: 2097152, isMiuiCamera: false
+12-10 15:45:56.398 CamOpt_Booster freeMemory = 290548, cache : 2634700, adjThreshold = 900 skip_task_num = 4 gap = 1209452
+12-10 15:45:56.401 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-10 15:45:56.432 CamOpt_Booster gap : 1209452, pss_total : 550576
+12-10 15:45:56.497 CamOpt_Booster boost camera kill 6 processes, will free memory:315060KB
+12-10 15:45:56.562 CamOpt_Booster kill 4 processes, will free memory:217579KB
+12-10 15:45:56.567 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-10 15:45:56.569 CamOpt_Booster kill 1 processes, will free memory:29840KB
+12-10 15:45:56.570 CamOpt_Booster kill 0 processes, will free memory:0KB
+12-10 15:45:56.570 CamOpt_Booster inhibit feature is not support
+12-10 15:45:56.579 CamOpt_Booster updateForegroundState: true
+12-10 15:45:56.581 CamOpt_Booster updateOOMLevel: true
+12-10 15:46:20.920 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: false, scene :1
+12-10 15:46:20.921 CamOpt_Booster inhibit feature is not support
+12-10 15:46:20.950 CamOpt_Booster process: com.android.camera spent 24360 ms during camera foreground
+12-10 15:46:20.951 CamOpt_Booster process: com.miui.gallery spent 3890 ms during camera foreground
+12-10 15:46:20.951 CamOpt_Booster process: com.miui.systemAdSolution spent 2080 ms during camera foreground
+12-10 15:46:20.951 CamOpt_Booster process: com.google.android.gms spent 1990 ms during camera foreground
+12-10 15:46:20.951 CamOpt_Booster process: com.android.providers.media.module spent 1470 ms during camera foreground
+12-10 15:46:20.951 CamOpt_Booster process: com.xiaomi.xmsf:services spent 960 ms during camera foreground
+12-10 15:46:20.951 CamOpt_Booster process: com.mi.health:device spent 860 ms during camera foreground
+12-10 15:46:20.951 CamOpt_Booster process: com.android.systemui spent 820 ms during camera foreground
+12-10 15:46:20.951 CamOpt_Booster process: com.xiaomi.misettings spent 450 ms during camera foreground
+12-10 15:46:20.951 CamOpt_Booster process: com.miui.hybrid spent 400 ms during camera foreground
+12-10 15:46:20.952 CamOpt_Booster mMqsEnable value : -1
+12-10 15:46:24.026 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: true, scene :1
+12-10 15:46:24.026 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-10 15:46:24.028 CamOpt_Booster freeMemory: 3239652 cameraThreshold: 2097152, isMiuiCamera: false
+12-10 15:46:24.028 CamOpt_Booster freeMemory = 1301360, cache : 1938292, adjThreshold = 900 skip_task_num = 4 gap = 198640
+12-10 15:46:24.031 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-10 15:46:24.088 CamOpt_Booster gap : 198640, pss_total : 348482
+12-10 15:46:24.122 CamOpt_Booster boost camera kill 5 processes, will free memory:167175KB
+12-10 15:46:24.150 CamOpt_Booster kill 1 processes, will free memory:76254KB
+12-10 15:46:24.151 CamOpt_Booster inhibit feature is not support
+12-10 15:46:24.159 CamOpt_Booster updateForegroundState: true
+12-10 15:46:24.162 CamOpt_Booster updateOOMLevel: true
+12-10 15:46:48.248 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: false, scene :1
+12-10 15:46:48.249 CamOpt_Booster inhibit feature is not support
+12-10 15:46:48.276 CamOpt_Booster process: com.android.camera spent 22430 ms during camera foreground
+12-10 15:46:48.276 CamOpt_Booster process: com.miui.gallery spent 3380 ms during camera foreground
+12-10 15:46:48.276 CamOpt_Booster process: com.android.systemui spent 1490 ms during camera foreground
+12-10 15:46:48.276 CamOpt_Booster process: com.android.providers.media.module spent 950 ms during camera foreground
+12-10 15:46:48.276 CamOpt_Booster process: com.google.android.gms spent 690 ms during camera foreground
+12-10 15:46:48.276 CamOpt_Booster process: com.miui.systemAdSolution spent 280 ms during camera foreground
+12-10 15:46:48.277 CamOpt_Booster process: com.miui.securitycenter:ui spent 200 ms during camera foreground
+12-10 15:46:48.277 CamOpt_Booster process: com.tencent.mm spent 130 ms during camera foreground
+12-10 15:46:48.277 CamOpt_Booster process: com.android.phone spent 110 ms during camera foreground
+12-10 15:46:48.277 CamOpt_Booster process: com.xiaomi.metoknlp spent 90 ms during camera foreground
+12-10 15:46:48.277 CamOpt_Booster mMqsEnable value : -1
+12-10 15:46:53.252 CamOpt_Booster updateForegroundState: false
+12-10 15:46:53.253 CamOpt_Booster updateOOMLevel: false
+12-10 15:47:14.782 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: true, scene :1
+12-10 15:47:14.782 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-10 15:47:14.783 CamOpt_Booster freeMemory: 3577028 cameraThreshold: 2936012, isMiuiCamera: true
+12-10 15:47:14.783 CamOpt_Booster freeMemory = 1074832, cache : 2502196, adjThreshold = 251 skip_task_num = 4 gap = 425168
+12-10 15:47:14.792 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-10 15:47:14.816 CamOpt_Booster gap : 425168, pss_total : 380492
+12-10 15:47:14.932 CamOpt_Booster boost camera kill 5 processes, will free memory:149640KB
+12-10 15:47:15.004 CamOpt_Booster kill 4 processes, will free memory:185294KB
+12-10 15:47:15.005 CamOpt_Booster inhibit feature is not support
+12-10 15:47:15.007 CamOpt_Booster updateForegroundState: true
+12-10 15:47:15.010 CamOpt_Booster updateOOMLevel: true
+12-10 15:47:15.796 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: false, scene :1
+12-10 15:47:15.800 CamOpt_Booster inhibit feature is not support
+12-10 15:47:15.821 CamOpt_Booster process: com.android.camera spent 760 ms during camera foreground
+12-10 15:47:15.821 CamOpt_Booster process: com.android.email spent 250 ms during camera foreground
+12-10 15:47:15.821 CamOpt_Booster process: com.android.systemui spent 120 ms during camera foreground
+12-10 15:47:15.822 CamOpt_Booster process: com.miui.home spent 110 ms during camera foreground
+12-10 15:47:15.822 CamOpt_Booster process: com.miui.securitycenter:ui spent 50 ms during camera foreground
+12-10 15:47:15.822 CamOpt_Booster process: com.miui.touchassistant:float spent 20 ms during camera foreground
+12-10 15:47:15.822 CamOpt_Booster process: com.miui.securitycenter.remote spent 20 ms during camera foreground
+12-10 15:47:15.822 CamOpt_Booster process: com.miui.powerkeeper spent 10 ms during camera foreground
+12-10 15:47:15.822 CamOpt_Booster process: com.android.phone spent 10 ms during camera foreground
+12-10 15:47:15.822 CamOpt_Booster process: com.lbe.security.miui spent 10 ms during camera foreground
+12-10 15:47:15.823 CamOpt_Booster mMqsEnable value : -1
+12-10 15:47:18.030 CamOpt_Adapter run camera procs compact
+12-10 15:47:20.797 CamOpt_Booster updateForegroundState: false
+12-10 15:47:20.798 CamOpt_Booster updateOOMLevel: false
+12-10 20:06:46.043 CamOpt_QuickCamera QuickCamera send event success
+12-10 20:06:46.349 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-10 20:06:46.351 CamOpt_Booster freeMemory: 1103156 cameraThreshold: 2097152, isMiuiCamera: false
+12-10 20:06:46.351 CamOpt_Booster freeMemory = 605320, cache : 497836, adjThreshold = 50 skip_task_num = 3 gap = 993996
+12-10 20:06:46.352 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+12-10 20:06:46.352 CamOpt_Booster add recent task to protect: com.autonavi.minimap : 2
+12-10 20:06:46.352 CamOpt_Booster add recent task to protect: com.dragon.read : 3
+12-10 20:06:46.365 CamOpt_Booster gap : 993996, pss_total : 1509675
+12-10 20:06:46.648 CamOpt_Booster boost camera kill 29 processes, will free memory:1148877KB
+12-10 20:06:46.655 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+12-10 20:06:46.655 CamOpt_Booster inhibit feature is not support
+12-10 20:06:46.655 CamOpt_Booster updateForegroundState: true
+12-10 20:06:46.657 CamOpt_Booster updateOOMLevel: true
+12-10 20:06:54.653 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+12-10 20:06:54.654 CamOpt_Booster inhibit feature is not support
+12-10 20:06:54.654 CamOpt_Booster updateForegroundState: false
+12-10 20:06:54.658 CamOpt_Booster updateOOMLevel: false
+12-10 21:50:20.389 CamOpt_QuickCamera QuickCamera send event success
+12-10 21:57:01.534 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-10 21:57:01.535 CamOpt_Booster freeMemory: 1893980 cameraThreshold: 2936012, isMiuiCamera: true
+12-10 21:57:01.535 CamOpt_Booster freeMemory = 518944, cache : 1375036, adjThreshold = 0 skip_task_num = 1 gap = 1042032
+12-10 21:57:01.535 CamOpt_Booster add recent task to protect: com.xunmeng.pinduoduo : 1
+12-10 21:57:01.536 CamOpt_Booster LockedApp: com.tencent.mm useid 0 index: 1
+12-10 21:57:01.557 CamOpt_Booster gap : 1042032, pss_total : 1795269
+12-10 21:57:01.792 CamOpt_Booster boost camera kill 24 processes, will free memory:1048581KB
+12-10 21:57:01.819 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: true, scene :1
+12-10 21:57:01.820 CamOpt_Booster twice kill duration is lower than threshold, duration: 286, threshold: 2000
+12-10 21:57:01.820 CamOpt_Booster inhibit feature is not support
+12-10 21:57:01.829 CamOpt_Booster updateForegroundState: true
+12-10 21:57:01.834 CamOpt_Booster updateOOMLevel: true
+12-10 21:57:40.432 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: false, scene :1
+12-10 21:57:40.436 CamOpt_Booster inhibit feature is not support
+12-10 21:57:40.466 CamOpt_Booster process: com.android.camera spent 14020 ms during camera foreground
+12-10 21:57:40.467 CamOpt_Booster process: com.android.systemui spent 2530 ms during camera foreground
+12-10 21:57:40.467 CamOpt_Booster process: com.tencent.mm spent 1810 ms during camera foreground
+12-10 21:57:40.467 CamOpt_Booster process: com.miui.gallery spent 1450 ms during camera foreground
+12-10 21:57:40.467 CamOpt_Booster process: cn.wps.moffice_eng:pushservice spent 920 ms during camera foreground
+12-10 21:57:40.467 CamOpt_Booster process: com.tencent.mm:push spent 670 ms during camera foreground
+12-10 21:57:40.467 CamOpt_Booster process: com.android.providers.media.module spent 520 ms during camera foreground
+12-10 21:57:40.468 CamOpt_Booster process: com.xiaomi.aicr:cognitionService spent 410 ms during camera foreground
+12-10 21:57:40.468 CamOpt_Booster process: com.miui.securitycenter:ui spent 400 ms during camera foreground
+12-10 21:57:40.468 CamOpt_Booster process: com.android.phone spent 300 ms during camera foreground
+12-10 21:57:40.468 CamOpt_Booster mMqsEnable value : -1
+12-10 21:57:45.437 CamOpt_Booster updateForegroundState: false
+12-10 21:57:45.439 CamOpt_Booster updateOOMLevel: false
+12-10 22:00:32.946 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: true, scene :1
+12-10 22:00:32.946 CamOpt_Booster boostCameraIfNeeded threshold: 0
+12-10 22:00:32.949 CamOpt_Booster freeMemory: 2095360 cameraThreshold: 2936012, isMiuiCamera: true
+12-10 22:00:32.949 CamOpt_Booster freeMemory = 749652, cache : 1345708, adjThreshold = 800 skip_task_num = 4 gap = 840652
+12-10 22:00:32.950 CamOpt_Booster add recent task to protect: com.xunmeng.pinduoduo : 1
+12-10 22:00:32.950 CamOpt_Booster add recent task to protect: com.tencent.mm : 2
+12-10 22:00:32.975 CamOpt_Booster gap : 840652, pss_total : 639873
+12-10 22:00:33.183 CamOpt_Booster boost camera kill 11 processes, will free memory:264251KB
+12-10 22:00:33.241 CamOpt_Booster kill 5 processes, will free memory:288773KB
+12-10 22:00:33.241 CamOpt_Booster inhibit feature is not support
+12-10 22:00:33.242 CamOpt_Booster updateForegroundState: true
+12-10 22:00:33.247 CamOpt_Booster updateOOMLevel: true
+12-10 22:00:34.056 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: false, scene :1
+12-10 22:00:34.056 CamOpt_Booster inhibit feature is not support
+12-10 22:00:34.088 CamOpt_Booster process: com.android.email spent 250 ms during camera foreground
+12-10 22:00:34.089 CamOpt_Booster process: com.android.camera spent 240 ms during camera foreground
+12-10 22:00:34.089 CamOpt_Booster process: com.android.systemui spent 130 ms during camera foreground
+12-10 22:00:34.089 CamOpt_Booster process: com.xiaomi.xmsf:kit7 spent 100 ms during camera foreground
+12-10 22:00:34.089 CamOpt_Booster process: com.android.providers.media.module spent 70 ms during camera foreground
+12-10 22:00:34.089 CamOpt_Booster process: com.miui.securitycenter:ui spent 50 ms during camera foreground
+12-10 22:00:34.089 CamOpt_Booster process: com.miui.gallery spent 50 ms during camera foreground
+12-10 22:00:34.089 CamOpt_Booster process: com.miui.home spent 40 ms during camera foreground
+12-10 22:00:34.089 CamOpt_Booster process: com.miui.securitycenter.remote spent 20 ms during camera foreground
+12-10 22:00:34.090 CamOpt_Booster process: com.xiaomi.metoknlp spent 20 ms during camera foreground
+12-10 22:00:34.090 CamOpt_Booster mMqsEnable value : -1
+12-10 22:00:36.281 CamOpt_Adapter run camera procs compact
+12-10 22:00:39.059 CamOpt_Booster updateForegroundState: false
+12-10 22:00:39.059 CamOpt_Booster updateOOMLevel: false
+11-13 17:22:37.974 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: false, scene :1
+11-13 17:22:37.974 CamOpt_Booster inhibit feature is not support
+11-13 17:22:38.014 CamOpt_Booster process: com.android.camera spent 124130 ms during camera foreground
+11-13 17:22:38.014 CamOpt_Booster process: com.miui.gallery spent 8330 ms during camera foreground
+11-13 17:22:38.014 CamOpt_Booster process: com.android.systemui spent 6730 ms during camera foreground
+11-13 17:22:38.014 CamOpt_Booster process: com.android.providers.media.module spent 3250 ms during camera foreground
+11-13 17:22:38.015 CamOpt_Booster process: com.android.phone spent 940 ms during camera foreground
+11-13 17:22:38.015 CamOpt_Booster process: com.tencent.mm spent 750 ms during camera foreground
+11-13 17:22:38.015 CamOpt_Booster process: com.xiaomi.metoknlp spent 690 ms during camera foreground
+11-13 17:22:38.015 CamOpt_Booster process: com.xiaomi.aicr:cognitionService spent 410 ms during camera foreground
+11-13 17:22:38.015 CamOpt_Booster process: com.tencent.mm:push spent 380 ms during camera foreground
+11-13 17:22:38.015 CamOpt_Booster process: com.android.networkstack.process spent 320 ms during camera foreground
+11-13 17:22:38.015 CamOpt_Booster mMqsEnable value : -1
+11-13 17:22:42.974 CamOpt_Booster updateForegroundState: false
+11-13 17:22:42.976 CamOpt_Booster updateOOMLevel: false
+11-13 23:36:50.606 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-13 23:36:50.610 CamOpt_Booster freeMemory: 2107240 cameraThreshold: 2936012, isMiuiCamera: true
+11-13 23:36:50.610 CamOpt_Booster freeMemory = 618836, cache : 1488404, adjThreshold = 800 skip_task_num = 4 gap = 881164
+11-13 23:36:50.610 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-13 23:36:50.626 CamOpt_Booster gap : 881164, pss_total : 1054663
+11-13 23:36:50.887 CamOpt_Booster boost camera kill 21 processes, will free memory:781230KB
+11-13 23:36:50.904 CamOpt_Booster kill 2 processes, will free memory:102106KB
+11-13 23:36:50.911 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: true, scene :1
+11-13 23:36:50.912 CamOpt_Booster twice kill duration is lower than threshold, duration: 306, threshold: 2000
+11-13 23:36:50.912 CamOpt_Booster inhibit feature is not support
+11-13 23:36:50.914 CamOpt_Booster updateForegroundState: true
+11-13 23:36:50.918 CamOpt_Booster updateOOMLevel: true
+11-13 23:37:22.972 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: false, scene :1
+11-13 23:37:22.973 CamOpt_Booster inhibit feature is not support
+11-13 23:37:23.021 CamOpt_Booster process: com.android.camera spent 8720 ms during camera foreground
+11-13 23:37:23.022 CamOpt_Booster process: com.android.systemui spent 8420 ms during camera foreground
+11-13 23:37:23.022 CamOpt_Booster process: com.mi.health:device spent 3330 ms during camera foreground
+11-13 23:37:23.022 CamOpt_Booster process: com.miui.systemAdSolution spent 2290 ms during camera foreground
+11-13 23:37:23.022 CamOpt_Booster process: com.tencent.mm:push spent 980 ms during camera foreground
+11-13 23:37:23.022 CamOpt_Booster process: com.google.android.gms.persistent spent 910 ms during camera foreground
+11-13 23:37:23.022 CamOpt_Booster process: com.google.android.gms spent 800 ms during camera foreground
+11-13 23:37:23.022 CamOpt_Booster process: com.miui.securitycenter.remote spent 650 ms during camera foreground
+11-13 23:37:23.022 CamOpt_Booster process: com.tencent.mm spent 560 ms during camera foreground
+11-13 23:37:23.023 CamOpt_Booster process: com.xiaomi.aicr:cognitionService spent 490 ms during camera foreground
+11-13 23:37:23.023 CamOpt_Booster mMqsEnable value : -1
+11-13 23:37:27.973 CamOpt_Booster updateForegroundState: false
+11-13 23:37:27.975 CamOpt_Booster updateOOMLevel: false
+11-14 10:12:34.902 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-14 10:12:34.904 CamOpt_Booster freeMemory: 2952568 cameraThreshold: 2097152, isMiuiCamera: false
+11-14 10:12:34.904 CamOpt_Booster freeMemory = 1586692, cache : 1365876, adjThreshold = 800 skip_task_num = 4 gap = 0
+11-14 10:12:34.904 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-14 10:12:34.904 CamOpt_Booster add recent task to protect: com.android.calendar : 2
+11-14 10:12:35.021 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-14 10:12:35.021 CamOpt_Booster inhibit feature is not support
+11-14 10:12:35.022 CamOpt_Booster updateForegroundState: true
+11-14 10:12:35.024 CamOpt_Booster updateOOMLevel: true
+11-14 10:12:43.986 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-14 10:12:43.987 CamOpt_Booster inhibit feature is not support
+11-14 10:12:43.987 CamOpt_Booster updateForegroundState: false
+11-14 10:12:43.987 CamOpt_Booster updateOOMLevel: false
+11-14 10:12:44.057 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-14 10:12:44.059 CamOpt_Booster freeMemory: 2628216 cameraThreshold: 2097152, isMiuiCamera: false
+11-14 10:12:44.060 CamOpt_Booster freeMemory = 729804, cache : 1898412, adjThreshold = 900 skip_task_num = 4 gap = 770196
+11-14 10:12:44.060 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-14 10:12:44.060 CamOpt_Booster add recent task to protect: com.android.calendar : 2
+11-14 10:12:44.073 CamOpt_Booster gap : 770196, pss_total : 830600
+11-14 10:12:44.224 CamOpt_Booster boost camera kill 18 processes, will free memory:630762KB
+11-14 10:12:44.246 CamOpt_Booster kill 4 processes, will free memory:157790KB
+11-14 10:12:44.246 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-14 10:12:44.247 CamOpt_Booster inhibit feature is not support
+11-14 10:12:44.247 CamOpt_Booster updateForegroundState: true
+11-14 10:12:44.254 CamOpt_Booster updateOOMLevel: true
+11-14 10:14:30.173 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-14 10:14:30.173 CamOpt_Booster inhibit feature is not support
+11-14 10:14:30.173 CamOpt_Booster updateForegroundState: false
+11-14 10:14:30.173 CamOpt_Booster updateOOMLevel: false
+11-14 10:14:30.236 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-14 10:14:30.238 CamOpt_Booster freeMemory: 2236280 cameraThreshold: 2097152, isMiuiCamera: false
+11-14 10:14:30.238 CamOpt_Booster freeMemory = 1588584, cache : 647696, adjThreshold = 900 skip_task_num = 4 gap = -788584
+11-14 10:14:30.238 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-14 10:14:30.239 CamOpt_Booster add recent task to protect: com.android.calendar : 2
+11-14 10:14:30.251 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-14 10:14:30.252 CamOpt_Booster inhibit feature is not support
+11-14 10:14:30.252 CamOpt_Booster updateForegroundState: true
+11-14 10:14:30.254 CamOpt_Booster updateOOMLevel: true
+11-14 10:14:31.446 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-14 10:14:31.446 CamOpt_Booster inhibit feature is not support
+11-14 10:14:31.446 CamOpt_Booster updateForegroundState: false
+11-14 10:14:31.446 CamOpt_Booster updateOOMLevel: false
+11-14 10:14:31.500 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-14 10:14:31.501 CamOpt_Booster freeMemory: 2452484 cameraThreshold: 2097152, isMiuiCamera: false
+11-14 10:14:31.501 CamOpt_Booster freeMemory = 1282988, cache : 1169496, adjThreshold = 900 skip_task_num = 4 gap = 217012
+11-14 10:14:31.501 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-14 10:14:31.501 CamOpt_Booster add recent task to protect: com.android.calendar : 2
+11-14 10:14:31.513 CamOpt_Booster gap : 217012, pss_total : 183011
+11-14 10:14:31.536 CamOpt_Booster boost camera kill 3 processes, will free memory:32986KB
+11-14 10:14:31.567 CamOpt_Booster kill 4 processes, will free memory:132045KB
+11-14 10:14:31.567 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-14 10:14:31.572 CamOpt_Booster kill 1 processes, will free memory:24764KB
+11-14 10:14:31.572 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-14 10:14:31.572 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-14 10:14:31.572 CamOpt_Booster inhibit feature is not support
+11-14 10:14:31.573 CamOpt_Booster updateForegroundState: true
+11-14 10:14:31.575 CamOpt_Booster updateOOMLevel: true
+11-14 10:14:33.130 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-14 10:14:33.131 CamOpt_Booster inhibit feature is not support
+11-14 10:14:33.131 CamOpt_Booster updateForegroundState: false
+11-14 10:14:33.131 CamOpt_Booster updateOOMLevel: false
+11-14 10:14:33.196 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-14 10:14:33.197 CamOpt_Booster freeMemory: 2422652 cameraThreshold: 2097152, isMiuiCamera: false
+11-14 10:14:33.197 CamOpt_Booster freeMemory = 1064532, cache : 1358120, adjThreshold = 900 skip_task_num = 4 gap = 435468
+11-14 10:14:33.198 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-14 10:14:33.198 CamOpt_Booster add recent task to protect: com.android.calendar : 2
+11-14 10:14:33.215 CamOpt_Booster gap : 435468, pss_total : 17980
+11-14 10:14:33.216 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-14 10:14:33.216 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-14 10:14:33.216 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-14 10:14:33.217 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-14 10:14:33.217 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-14 10:14:33.217 CamOpt_Booster inhibit feature is not support
+11-14 10:14:33.217 CamOpt_Booster updateForegroundState: true
+11-14 10:14:33.220 CamOpt_Booster updateOOMLevel: true
+11-14 10:15:27.839 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-14 10:15:27.840 CamOpt_Booster inhibit feature is not support
+11-14 10:15:27.840 CamOpt_Booster updateForegroundState: false
+11-14 10:15:27.840 CamOpt_Booster updateOOMLevel: false
+11-14 10:15:27.888 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-14 10:15:27.889 CamOpt_Booster freeMemory: 2079512 cameraThreshold: 2097152, isMiuiCamera: false
+11-14 10:15:27.889 CamOpt_Booster freeMemory = 446972, cache : 1632540, adjThreshold = 900 skip_task_num = 4 gap = 1053028
+11-14 10:15:27.890 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-14 10:15:27.890 CamOpt_Booster add recent task to protect: com.android.calendar : 2
+11-14 10:15:27.904 CamOpt_Booster gap : 1053028, pss_total : 184528
+11-14 10:15:27.923 CamOpt_Booster boost camera kill 2 processes, will free memory:72834KB
+11-14 10:15:27.961 CamOpt_Booster kill 3 processes, will free memory:93714KB
+11-14 10:15:27.962 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-14 10:15:27.963 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-14 10:15:27.964 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-14 10:15:27.964 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-14 10:15:27.964 CamOpt_Booster inhibit feature is not support
+11-14 10:15:27.964 CamOpt_Booster updateForegroundState: true
+11-14 10:15:27.966 CamOpt_Booster updateOOMLevel: true
+11-14 10:18:28.265 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-14 10:18:28.265 CamOpt_Booster inhibit feature is not support
+11-14 10:18:28.266 CamOpt_Booster updateForegroundState: false
+11-14 10:18:28.266 CamOpt_Booster updateOOMLevel: false
+11-15 19:13:28.723 CamOpt_QuickCamera QuickCamera send event success
+11-15 19:13:44.430 CamOpt_QuickCamera QuickCamera send event success
+11-15 19:13:45.752 CamOpt_QuickCamera QuickCamera send event success
+11-15 19:14:08.346 CamOpt_QuickCamera QuickCamera send event success
+11-15 20:10:49.617 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-15 20:10:49.621 CamOpt_Booster freeMemory: 858992 cameraThreshold: 2097152, isMiuiCamera: false
+11-15 20:10:49.621 CamOpt_Booster freeMemory = 66920, cache : 792072, adjThreshold = 50 skip_task_num = 3 gap = 1433080
+11-15 20:10:49.621 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-15 20:10:49.621 CamOpt_Booster add recent task to protect: com.ss.android.ugc.aweme : 2
+11-15 20:10:49.667 CamOpt_Booster gap : 1433080, pss_total : 1497658
+11-15 20:10:50.328 CamOpt_Booster boost camera kill 32 processes, will free memory:1123825KB
+11-15 20:10:50.357 CamOpt_Booster kill 6 processes, will free memory:232059KB
+11-15 20:10:50.358 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-15 20:10:50.362 CamOpt_Booster kill 1 processes, will free memory:36713KB
+11-15 20:10:50.363 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-15 20:10:50.366 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-15 20:10:50.366 CamOpt_Booster inhibit feature is not support
+11-15 20:10:50.367 CamOpt_Booster updateForegroundState: true
+11-15 20:10:50.370 CamOpt_Booster updateOOMLevel: true
+11-15 20:11:05.702 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-15 20:11:05.704 CamOpt_Booster inhibit feature is not support
+11-15 20:11:05.712 CamOpt_Booster updateForegroundState: false
+11-15 20:11:05.713 CamOpt_Booster updateOOMLevel: false
+11-16 13:25:20.071 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-16 13:25:20.073 CamOpt_Booster freeMemory: 1744936 cameraThreshold: 2097152, isMiuiCamera: false
+11-16 13:25:20.073 CamOpt_Booster freeMemory = 924432, cache : 820504, adjThreshold = 800 skip_task_num = 4 gap = 575568
+11-16 13:25:20.073 CamOpt_Booster add recent task to protect: com.taobao.taobao : 1
+11-16 13:25:20.073 CamOpt_Booster add recent task to protect: com.tencent.mm : 2
+11-16 13:25:20.097 CamOpt_Booster gap : 575568, pss_total : 1525426
+11-16 13:25:20.214 CamOpt_Booster boost camera kill 7 processes, will free memory:594617KB
+11-16 13:25:20.219 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.taobao.taobao
+11-16 13:25:20.220 CamOpt_Booster inhibit feature is not support
+11-16 13:25:20.220 CamOpt_Booster updateForegroundState: true
+11-16 13:25:20.227 CamOpt_Booster updateOOMLevel: true
+11-16 13:25:21.117 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.taobao.taobao
+11-16 13:25:21.118 CamOpt_Booster inhibit feature is not support
+11-16 13:25:21.118 CamOpt_Booster updateForegroundState: false
+11-16 13:25:21.118 CamOpt_Booster updateOOMLevel: false
+11-17 08:22:48.121 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-17 08:22:48.128 CamOpt_Booster freeMemory: 2199032 cameraThreshold: 2097152, isMiuiCamera: false
+11-17 08:22:48.131 CamOpt_Booster freeMemory = 631176, cache : 1567856, adjThreshold = 251 skip_task_num = 4 gap = 868824
+11-17 08:22:48.132 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-17 08:22:48.172 CamOpt_Booster gap : 868824, pss_total : 1843136
+11-17 08:22:48.692 CamOpt_Booster boost camera kill 8 processes, will free memory:921000KB
+11-17 08:22:48.695 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-17 08:22:48.697 CamOpt_Booster inhibit feature is not support
+11-17 08:22:48.698 CamOpt_Booster updateForegroundState: true
+11-17 08:22:48.782 CamOpt_Booster updateOOMLevel: true
+11-17 08:22:50.762 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-17 08:22:50.762 CamOpt_Booster inhibit feature is not support
+11-17 08:22:50.762 CamOpt_Booster updateForegroundState: false
+11-17 08:22:50.763 CamOpt_Booster updateOOMLevel: false
+11-17 08:22:50.895 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-17 08:22:50.896 CamOpt_Booster freeMemory: 2071776 cameraThreshold: 2097152, isMiuiCamera: false
+11-17 08:22:50.896 CamOpt_Booster freeMemory = 135588, cache : 1936188, adjThreshold = 900 skip_task_num = 4 gap = 1364412
+11-17 08:22:50.897 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-17 08:22:50.913 CamOpt_Booster gap : 1364412, pss_total : 776349
+11-17 08:22:51.139 CamOpt_Booster boost camera kill 23 processes, will free memory:547682KB
+11-17 08:22:51.175 CamOpt_Booster kill 5 processes, will free memory:178446KB
+11-17 08:22:51.175 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-17 08:22:51.193 CamOpt_Booster kill 1 processes, will free memory:32655KB
+11-17 08:22:51.194 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-17 08:22:51.194 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-17 08:22:51.194 CamOpt_Booster inhibit feature is not support
+11-17 08:22:51.195 CamOpt_Booster updateForegroundState: true
+11-17 08:22:51.197 CamOpt_Booster updateOOMLevel: true
+11-17 08:23:45.269 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-17 08:23:45.276 CamOpt_Booster inhibit feature is not support
+11-17 08:23:45.277 CamOpt_Booster updateForegroundState: false
+11-17 08:23:45.277 CamOpt_Booster updateOOMLevel: false
+11-17 18:26:28.819 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-17 18:26:28.821 CamOpt_Booster freeMemory: 1212108 cameraThreshold: 2097152, isMiuiCamera: false
+11-17 18:26:28.822 CamOpt_Booster freeMemory = 366572, cache : 845536, adjThreshold = 50 skip_task_num = 3 gap = 1133428
+11-17 18:26:28.822 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-17 18:26:28.865 CamOpt_Booster gap : 1133428, pss_total : 2234847
+11-17 18:26:29.248 CamOpt_Booster boost camera kill 18 processes, will free memory:1140503KB
+11-17 18:26:29.248 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-17 18:26:29.249 CamOpt_Booster inhibit feature is not support
+11-17 18:26:29.250 CamOpt_Booster updateForegroundState: true
+11-17 18:26:29.261 CamOpt_Booster updateOOMLevel: true
+11-17 18:26:29.991 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-17 18:26:29.991 CamOpt_Booster inhibit feature is not support
+11-17 18:26:29.992 CamOpt_Booster updateForegroundState: false
+11-17 18:26:29.992 CamOpt_Booster updateOOMLevel: false
+11-17 18:26:30.058 CamOpt_Booster twice kill duration is lower than threshold, duration: 1238, threshold: 2000
+11-17 18:26:30.060 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-17 18:26:30.061 CamOpt_Booster inhibit feature is not support
+11-17 18:26:30.061 CamOpt_Booster updateForegroundState: true
+11-17 18:26:30.065 CamOpt_Booster updateOOMLevel: true
+11-17 18:26:30.630 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-17 18:26:30.630 CamOpt_Booster inhibit feature is not support
+11-17 18:26:30.631 CamOpt_Booster updateForegroundState: false
+11-17 18:26:30.631 CamOpt_Booster updateOOMLevel: false
+11-17 18:26:30.816 CamOpt_Booster twice kill duration is lower than threshold, duration: 1996, threshold: 2000
+11-17 18:26:30.816 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-17 18:26:30.817 CamOpt_Booster inhibit feature is not support
+11-17 18:26:30.817 CamOpt_Booster updateForegroundState: true
+11-17 18:26:30.820 CamOpt_Booster updateOOMLevel: true
+11-17 18:26:32.112 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-17 18:26:32.113 CamOpt_Booster inhibit feature is not support
+11-17 18:26:32.113 CamOpt_Booster updateForegroundState: false
+11-17 18:26:32.114 CamOpt_Booster updateOOMLevel: false
+11-17 18:26:35.752 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-17 18:26:35.754 CamOpt_Booster freeMemory: 1378960 cameraThreshold: 2097152, isMiuiCamera: false
+11-17 18:26:35.754 CamOpt_Booster freeMemory = 664384, cache : 714576, adjThreshold = 900 skip_task_num = 4 gap = 835616
+11-17 18:26:35.754 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-17 18:26:35.777 CamOpt_Booster gap : 835616, pss_total : 476728
+11-17 18:26:35.814 CamOpt_Booster boost camera kill 12 processes, will free memory:178335KB
+11-17 18:26:35.856 CamOpt_Booster kill 5 processes, will free memory:194838KB
+11-17 18:26:35.858 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-17 18:26:35.878 CamOpt_Booster kill 1 processes, will free memory:26747KB
+11-17 18:26:35.878 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-17 18:26:35.879 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-17 18:26:35.881 CamOpt_Booster inhibit feature is not support
+11-17 18:26:35.883 CamOpt_Booster updateForegroundState: true
+11-17 18:26:35.889 CamOpt_Booster updateOOMLevel: true
+11-17 18:27:52.619 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-17 18:27:52.620 CamOpt_Booster inhibit feature is not support
+11-17 18:27:52.620 CamOpt_Booster updateForegroundState: false
+11-17 18:27:52.620 CamOpt_Booster updateOOMLevel: false
+11-18 07:33:51.863 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-18 07:33:51.870 CamOpt_Booster freeMemory: 2669284 cameraThreshold: 2097152, isMiuiCamera: false
+11-18 07:33:51.870 CamOpt_Booster freeMemory = 265060, cache : 2404224, adjThreshold = 251 skip_task_num = 3 gap = 1234940
+11-18 07:33:51.871 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-18 07:33:51.889 CamOpt_Booster gap : 1234940, pss_total : 1101513
+11-18 07:33:52.697 CamOpt_Booster boost camera kill 23 processes, will free memory:773175KB
+11-18 07:33:52.821 CamOpt_Booster kill 6 processes, will free memory:256160KB
+11-18 07:33:52.830 CamOpt_Booster kill 1 processes, will free memory:37803KB
+11-18 07:33:52.835 CamOpt_Booster kill 1 processes, will free memory:23940KB
+11-18 07:33:52.835 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-18 07:33:52.848 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-18 07:33:52.858 CamOpt_Booster inhibit feature is not support
+11-18 07:33:52.858 CamOpt_Booster updateForegroundState: true
+11-18 07:33:52.860 CamOpt_Booster updateOOMLevel: true
+11-18 07:33:53.529 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-18 07:33:53.530 CamOpt_Booster inhibit feature is not support
+11-18 07:33:53.530 CamOpt_Booster updateForegroundState: false
+11-18 07:33:53.532 CamOpt_Booster updateOOMLevel: false
+11-18 07:33:53.616 CamOpt_Booster twice kill duration is lower than threshold, duration: 1750, threshold: 2000
+11-18 07:33:53.617 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-18 07:33:53.617 CamOpt_Booster inhibit feature is not support
+11-18 07:33:53.617 CamOpt_Booster updateForegroundState: true
+11-18 07:33:53.620 CamOpt_Booster updateOOMLevel: true
+11-18 07:33:55.084 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-18 07:33:55.084 CamOpt_Booster inhibit feature is not support
+11-18 07:33:55.084 CamOpt_Booster updateForegroundState: false
+11-18 07:33:55.085 CamOpt_Booster updateOOMLevel: false
+11-18 07:33:55.194 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-18 07:33:55.196 CamOpt_Booster freeMemory: 2591112 cameraThreshold: 2097152, isMiuiCamera: false
+11-18 07:33:55.197 CamOpt_Booster freeMemory = 210884, cache : 2380228, adjThreshold = 900 skip_task_num = 4 gap = 1289116
+11-18 07:33:55.197 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-18 07:33:55.215 CamOpt_Booster gap : 1289116, pss_total : 66509
+11-18 07:33:55.215 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-18 07:33:55.216 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-18 07:33:55.216 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-18 07:33:55.216 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-18 07:33:55.216 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-18 07:33:55.217 CamOpt_Booster inhibit feature is not support
+11-18 07:33:55.217 CamOpt_Booster updateForegroundState: true
+11-18 07:33:55.219 CamOpt_Booster updateOOMLevel: true
+11-18 07:34:48.935 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-18 07:34:48.936 CamOpt_Booster inhibit feature is not support
+11-18 07:34:48.936 CamOpt_Booster updateForegroundState: false
+11-18 07:34:48.936 CamOpt_Booster updateOOMLevel: false
+11-18 10:05:35.203 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-18 10:05:35.205 CamOpt_Booster freeMemory: 1949252 cameraThreshold: 2097152, isMiuiCamera: false
+11-18 10:05:35.205 CamOpt_Booster freeMemory = 131164, cache : 1818088, adjThreshold = 50 skip_task_num = 3 gap = 1368836
+11-18 10:05:35.206 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-18 10:05:35.238 CamOpt_Booster gap : 1368836, pss_total : 1380364
+11-18 10:05:36.045 CamOpt_Booster boost camera kill 21 processes, will free memory:1139395KB
+11-18 10:05:36.136 CamOpt_Booster kill 5 processes, will free memory:137150KB
+11-18 10:05:36.141 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-18 10:05:36.170 CamOpt_Booster kill 1 processes, will free memory:29917KB
+11-18 10:05:36.173 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-18 10:05:36.174 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-18 10:05:36.176 CamOpt_Booster inhibit feature is not support
+11-18 10:05:36.178 CamOpt_Booster updateForegroundState: true
+11-18 10:05:36.187 CamOpt_Booster updateOOMLevel: true
+11-18 10:05:36.998 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-18 10:05:37.012 CamOpt_Booster inhibit feature is not support
+11-18 10:05:37.012 CamOpt_Booster updateForegroundState: false
+11-18 10:05:37.029 CamOpt_Booster updateOOMLevel: false
+11-18 10:05:37.197 CamOpt_Booster twice kill duration is lower than threshold, duration: 1988, threshold: 2000
+11-18 10:05:37.198 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-18 10:05:37.199 CamOpt_Booster inhibit feature is not support
+11-18 10:05:37.201 CamOpt_Booster updateForegroundState: true
+11-18 10:05:37.218 CamOpt_Booster updateOOMLevel: true
+11-18 10:07:09.170 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-18 10:07:09.171 CamOpt_Booster inhibit feature is not support
+11-18 10:07:09.172 CamOpt_Booster updateForegroundState: false
+11-18 10:07:09.172 CamOpt_Booster updateOOMLevel: false
+11-19 07:31:29.299 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-19 07:31:29.302 CamOpt_Booster freeMemory: 1846612 cameraThreshold: 2097152, isMiuiCamera: false
+11-19 07:31:29.303 CamOpt_Booster freeMemory = 259564, cache : 1587048, adjThreshold = 50 skip_task_num = 3 gap = 1240436
+11-19 07:31:29.303 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-19 07:31:29.304 CamOpt_Booster add recent task to protect: com.android.email : 2
+11-19 07:31:29.330 CamOpt_Booster gap : 1240436, pss_total : 1754456
+11-19 07:31:30.225 CamOpt_Booster boost camera kill 34 processes, will free memory:1269393KB
+11-19 07:31:30.225 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-19 07:31:30.226 CamOpt_Booster inhibit feature is not support
+11-19 07:31:30.226 CamOpt_Booster updateForegroundState: true
+11-19 07:31:30.234 CamOpt_Booster updateOOMLevel: true
+11-19 07:31:32.667 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-19 07:31:32.674 CamOpt_Booster inhibit feature is not support
+11-19 07:31:32.674 CamOpt_Booster updateForegroundState: false
+11-19 07:31:32.684 CamOpt_Booster updateOOMLevel: false
+11-19 07:31:32.909 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-19 07:31:32.911 CamOpt_Booster freeMemory: 1861960 cameraThreshold: 2097152, isMiuiCamera: false
+11-19 07:31:32.911 CamOpt_Booster freeMemory = 113600, cache : 1748360, adjThreshold = 900 skip_task_num = 4 gap = 1386400
+11-19 07:31:32.911 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-19 07:31:32.911 CamOpt_Booster add recent task to protect: com.android.email : 2
+11-19 07:31:32.926 CamOpt_Booster gap : 1386400, pss_total : 262992
+11-19 07:31:32.958 CamOpt_Booster kill 5 processes, will free memory:201520KB
+11-19 07:31:32.964 CamOpt_Booster kill 2 processes, will free memory:255675KB
+11-19 07:31:32.968 CamOpt_Booster kill 1 processes, will free memory:37686KB
+11-19 07:31:32.969 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-19 07:31:32.969 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-19 07:31:32.969 CamOpt_Booster inhibit feature is not support
+11-19 07:31:32.969 CamOpt_Booster updateForegroundState: true
+11-19 07:31:32.971 CamOpt_Booster updateOOMLevel: true
+11-19 07:32:38.883 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-19 07:32:38.884 CamOpt_Booster inhibit feature is not support
+11-19 07:32:38.884 CamOpt_Booster updateForegroundState: false
+11-19 07:32:38.885 CamOpt_Booster updateOOMLevel: false
+11-19 20:38:37.203 CamOpt_QuickCamera QuickCamera send event success
+11-20 08:39:08.971 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-20 08:39:08.973 CamOpt_Booster freeMemory: 2152484 cameraThreshold: 2097152, isMiuiCamera: false
+11-20 08:39:08.974 CamOpt_Booster freeMemory = 72192, cache : 2080292, adjThreshold = 251 skip_task_num = 3 gap = 1427808
+11-20 08:39:08.974 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-20 08:39:09.041 CamOpt_Booster gap : 1427808, pss_total : 1649765
+11-20 08:39:09.607 CamOpt_Booster boost camera kill 28 processes, will free memory:1368459KB
+11-20 08:39:09.642 CamOpt_Booster kill 1 processes, will free memory:89756KB
+11-20 08:39:09.645 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-20 08:39:09.645 CamOpt_Booster inhibit feature is not support
+11-20 08:39:09.645 CamOpt_Booster updateForegroundState: true
+11-20 08:39:09.648 CamOpt_Booster updateOOMLevel: true
+11-20 08:39:10.979 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-20 08:39:10.979 CamOpt_Booster inhibit feature is not support
+11-20 08:39:10.979 CamOpt_Booster updateForegroundState: false
+11-20 08:39:10.981 CamOpt_Booster updateOOMLevel: false
+11-20 08:39:11.129 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-20 08:39:11.131 CamOpt_Booster freeMemory: 2497936 cameraThreshold: 2097152, isMiuiCamera: false
+11-20 08:39:11.132 CamOpt_Booster freeMemory = 65688, cache : 2432248, adjThreshold = 900 skip_task_num = 4 gap = 1434312
+11-20 08:39:11.132 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-20 08:39:11.160 CamOpt_Booster gap : 1434312, pss_total : 143279
+11-20 08:39:11.217 CamOpt_Booster kill 4 processes, will free memory:99157KB
+11-20 08:39:11.218 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-20 08:39:11.221 CamOpt_Booster kill 1 processes, will free memory:20961KB
+11-20 08:39:11.222 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-20 08:39:11.222 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-20 08:39:11.222 CamOpt_Booster inhibit feature is not support
+11-20 08:39:11.222 CamOpt_Booster updateForegroundState: true
+11-20 08:39:11.224 CamOpt_Booster updateOOMLevel: true
+11-20 08:39:11.991 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-20 08:39:11.991 CamOpt_Booster inhibit feature is not support
+11-20 08:39:11.991 CamOpt_Booster updateForegroundState: false
+11-20 08:39:11.992 CamOpt_Booster updateOOMLevel: false
+11-20 08:39:12.057 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-20 08:39:12.059 CamOpt_Booster freeMemory: 2653132 cameraThreshold: 2097152, isMiuiCamera: false
+11-20 08:39:12.059 CamOpt_Booster freeMemory = 122444, cache : 2530688, adjThreshold = 900 skip_task_num = 4 gap = 1377556
+11-20 08:39:12.059 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-20 08:39:12.073 CamOpt_Booster gap : 1377556, pss_total : 44122
+11-20 08:39:12.074 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-20 08:39:12.074 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-20 08:39:12.075 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-20 08:39:12.075 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-20 08:39:12.076 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-20 08:39:12.076 CamOpt_Booster inhibit feature is not support
+11-20 08:39:12.077 CamOpt_Booster updateForegroundState: true
+11-20 08:39:12.079 CamOpt_Booster updateOOMLevel: true
+11-20 08:40:27.432 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-20 08:40:27.432 CamOpt_Booster inhibit feature is not support
+11-20 08:40:27.433 CamOpt_Booster updateForegroundState: false
+11-20 08:40:27.433 CamOpt_Booster updateOOMLevel: false
+11-20 23:39:53.084 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-20 23:39:53.084 CamOpt_Booster freeMemory: 2259700 cameraThreshold: 2936012, isMiuiCamera: true
+11-20 23:39:53.085 CamOpt_Booster freeMemory = 613720, cache : 1645980, adjThreshold = 0 skip_task_num = 1 gap = 886280
+11-20 23:39:53.085 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-20 23:39:53.098 CamOpt_Booster gap : 886280, pss_total : 1608736
+11-20 23:39:53.247 CamOpt_Booster boost camera kill 18 processes, will free memory:895799KB
+11-20 23:39:53.261 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: true, scene :1
+11-20 23:39:53.262 CamOpt_Booster twice kill duration is lower than threshold, duration: 177, threshold: 2000
+11-20 23:39:53.262 CamOpt_Booster inhibit feature is not support
+11-20 23:39:53.263 CamOpt_Booster updateForegroundState: true
+11-20 23:39:53.270 CamOpt_Booster updateOOMLevel: true
+11-20 23:40:08.803 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: false, scene :1
+11-20 23:40:08.803 CamOpt_Booster inhibit feature is not support
+11-20 23:40:08.876 CamOpt_Booster process: com.miui.gallery spent 9360 ms during camera foreground
+11-20 23:40:08.877 CamOpt_Booster process: com.android.camera spent 4250 ms during camera foreground
+11-20 23:40:08.878 CamOpt_Booster process: com.miui.mediaeditor spent 4020 ms during camera foreground
+11-20 23:40:08.878 CamOpt_Booster process: com.xiaomi.market spent 1730 ms during camera foreground
+11-20 23:40:08.878 CamOpt_Booster process: com.android.systemui spent 800 ms during camera foreground
+11-20 23:40:08.878 CamOpt_Booster process: com.xiaomi.aicr:searchService spent 310 ms during camera foreground
+11-20 23:40:08.878 CamOpt_Booster process: com.tencent.mm:push spent 280 ms during camera foreground
+11-20 23:40:08.878 CamOpt_Booster process: com.miui.home spent 250 ms during camera foreground
+11-20 23:40:08.878 CamOpt_Booster process: com.miui.cloudservice:galleryproxy spent 230 ms during camera foreground
+11-20 23:40:08.879 CamOpt_Booster process: com.tencent.mm spent 230 ms during camera foreground
+11-20 23:40:08.879 CamOpt_Booster mMqsEnable value : -1
+11-20 23:40:13.805 CamOpt_Booster updateForegroundState: false
+11-20 23:40:13.806 CamOpt_Booster updateOOMLevel: false
+11-22 07:39:57.120 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-22 07:39:57.123 CamOpt_Booster freeMemory: 1302952 cameraThreshold: 2097152, isMiuiCamera: false
+11-22 07:39:57.123 CamOpt_Booster freeMemory = 91320, cache : 1211632, adjThreshold = 50 skip_task_num = 3 gap = 1408680
+11-22 07:39:57.123 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-22 07:39:57.147 CamOpt_Booster gap : 1408680, pss_total : 1971252
+11-22 07:39:57.528 CamOpt_Booster boost camera kill 23 processes, will free memory:1415936KB
+11-22 07:39:57.539 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-22 07:39:57.539 CamOpt_Booster inhibit feature is not support
+11-22 07:39:57.540 CamOpt_Booster updateForegroundState: true
+11-22 07:39:57.556 CamOpt_Booster updateOOMLevel: true
+11-22 07:39:58.531 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-22 07:39:58.532 CamOpt_Booster inhibit feature is not support
+11-22 07:39:58.532 CamOpt_Booster updateForegroundState: false
+11-22 07:39:58.534 CamOpt_Booster updateOOMLevel: false
+11-22 07:39:58.637 CamOpt_Booster twice kill duration is lower than threshold, duration: 1516, threshold: 2000
+11-22 07:39:58.638 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-22 07:39:58.640 CamOpt_Booster inhibit feature is not support
+11-22 07:39:58.640 CamOpt_Booster updateForegroundState: true
+11-22 07:39:58.645 CamOpt_Booster updateOOMLevel: true
+11-22 07:39:59.587 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-22 07:39:59.589 CamOpt_Booster inhibit feature is not support
+11-22 07:39:59.590 CamOpt_Booster updateForegroundState: false
+11-22 07:39:59.590 CamOpt_Booster updateOOMLevel: false
+11-22 07:39:59.664 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-22 07:39:59.667 CamOpt_Booster freeMemory: 1930844 cameraThreshold: 2097152, isMiuiCamera: false
+11-22 07:39:59.669 CamOpt_Booster freeMemory = 239728, cache : 1691116, adjThreshold = 900 skip_task_num = 4 gap = 1260272
+11-22 07:39:59.669 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-22 07:39:59.686 CamOpt_Booster gap : 1260272, pss_total : 357006
+11-22 07:39:59.733 CamOpt_Booster boost camera kill 6 processes, will free memory:72944KB
+11-22 07:39:59.774 CamOpt_Booster kill 5 processes, will free memory:250039KB
+11-22 07:39:59.776 CamOpt_Booster kill 1 processes, will free memory:39414KB
+11-22 07:39:59.781 CamOpt_Booster kill 1 processes, will free memory:41148KB
+11-22 07:39:59.781 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-22 07:39:59.782 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-22 07:39:59.786 CamOpt_Booster inhibit feature is not support
+11-22 07:39:59.789 CamOpt_Booster updateForegroundState: true
+11-22 07:39:59.795 CamOpt_Booster updateOOMLevel: true
+11-22 07:40:55.032 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-22 07:40:55.032 CamOpt_Booster inhibit feature is not support
+11-22 07:40:55.032 CamOpt_Booster updateForegroundState: false
+11-22 07:40:55.032 CamOpt_Booster updateOOMLevel: false
+11-22 07:41:05.435 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-22 07:41:05.437 CamOpt_Booster freeMemory: 1770304 cameraThreshold: 2097152, isMiuiCamera: false
+11-22 07:41:05.437 CamOpt_Booster freeMemory = 259728, cache : 1510576, adjThreshold = 50 skip_task_num = 3 gap = 1240272
+11-22 07:41:05.437 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-22 07:41:05.452 CamOpt_Booster gap : 1240272, pss_total : 366245
+11-22 07:41:05.505 CamOpt_Booster boost camera kill 5 processes, will free memory:162922KB
+11-22 07:41:05.561 CamOpt_Booster kill 5 processes, will free memory:142414KB
+11-22 07:41:05.561 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-22 07:41:05.562 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-22 07:41:05.562 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-22 07:41:05.562 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-22 07:41:05.562 CamOpt_Booster inhibit feature is not support
+11-22 07:41:05.563 CamOpt_Booster updateForegroundState: true
+11-22 07:41:05.568 CamOpt_Booster updateOOMLevel: true
+11-22 07:41:44.081 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-22 07:41:44.082 CamOpt_Booster inhibit feature is not support
+11-22 07:41:44.082 CamOpt_Booster updateForegroundState: false
+11-22 07:41:44.082 CamOpt_Booster updateOOMLevel: false
+11-22 11:49:46.707 CamOpt_QuickCamera QuickCamera send event success
+11-22 11:50:40.250 CamOpt_QuickCamera QuickCamera send event success
+11-22 11:51:58.556 CamOpt_QuickCamera QuickCamera send event success
+11-22 11:53:36.909 CamOpt_QuickCamera QuickCamera send event success
+11-22 11:54:29.745 CamOpt_QuickCamera QuickCamera send event success
+11-22 11:59:52.198 CamOpt_QuickCamera QuickCamera send event success
+11-22 12:00:22.804 CamOpt_QuickCamera QuickCamera send event success
+11-22 12:01:27.072 CamOpt_QuickCamera QuickCamera send event success
+11-22 12:01:40.527 CamOpt_QuickCamera QuickCamera send event success
+11-22 12:02:53.542 CamOpt_QuickCamera QuickCamera send event success
+11-22 12:03:46.872 CamOpt_QuickCamera QuickCamera send event success
+11-22 12:04:52.706 CamOpt_QuickCamera QuickCamera send event success
+11-22 12:08:03.326 CamOpt_QuickCamera QuickCamera send event success
+11-22 12:08:18.313 CamOpt_QuickCamera QuickCamera send event success
+11-22 12:08:34.745 CamOpt_QuickCamera QuickCamera send event success
+11-22 12:09:45.131 CamOpt_QuickCamera QuickCamera send event success
+11-22 12:10:55.006 CamOpt_QuickCamera QuickCamera send event success
+11-22 12:13:49.345 CamOpt_QuickCamera QuickCamera send event success
+11-22 12:14:37.413 CamOpt_QuickCamera QuickCamera send event success
+11-22 12:16:52.320 CamOpt_QuickCamera QuickCamera send event success
+11-22 12:18:04.337 CamOpt_QuickCamera QuickCamera send event success
+11-22 12:18:36.742 CamOpt_QuickCamera QuickCamera send event success
+11-22 12:19:26.501 CamOpt_QuickCamera QuickCamera send event success
+11-22 12:21:31.435 CamOpt_QuickCamera QuickCamera send event success
+11-22 12:23:43.848 CamOpt_QuickCamera QuickCamera send event success
+11-22 13:41:59.681 CamOpt_QuickCamera QuickCamera send event success
+11-22 13:41:59.874 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-22 13:41:59.875 CamOpt_Booster freeMemory: 2348784 cameraThreshold: 2097152, isMiuiCamera: false
+11-22 13:41:59.876 CamOpt_Booster freeMemory = 561912, cache : 1786872, adjThreshold = 251 skip_task_num = 3 gap = 938088
+11-22 13:41:59.876 CamOpt_Booster add recent task to protect: com.eg.android.AlipayGphone : 1
+11-22 13:41:59.876 CamOpt_Booster add recent task to protect: com.tencent.mm : 2
+11-22 13:41:59.876 CamOpt_Booster add recent task to protect: com.xunmeng.pinduoduo : 3
+11-22 13:41:59.889 CamOpt_Booster gap : 938088, pss_total : 1027751
+11-22 13:42:00.164 CamOpt_Booster boost camera kill 25 processes, will free memory:848674KB
+11-22 13:42:00.185 CamOpt_Booster kill 3 processes, will free memory:92533KB
+11-22 13:42:00.196 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.eg.android.AlipayGphone
+11-22 13:42:00.197 CamOpt_Booster inhibit feature is not support
+11-22 13:42:00.197 CamOpt_Booster updateForegroundState: true
+11-22 13:42:00.201 CamOpt_Booster updateOOMLevel: true
+11-22 13:42:11.412 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.eg.android.AlipayGphone
+11-22 13:42:11.412 CamOpt_Booster inhibit feature is not support
+11-22 13:42:11.412 CamOpt_Booster updateForegroundState: false
+11-22 13:42:11.413 CamOpt_Booster updateOOMLevel: false
+11-22 13:42:13.828 CamOpt_QuickCamera QuickCamera send event success
+11-22 13:42:13.847 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-22 13:42:13.849 CamOpt_Booster freeMemory: 2599268 cameraThreshold: 2097152, isMiuiCamera: false
+11-22 13:42:13.849 CamOpt_Booster freeMemory = 139692, cache : 2459576, adjThreshold = 900 skip_task_num = 4 gap = 1360308
+11-22 13:42:13.849 CamOpt_Booster add recent task to protect: com.eg.android.AlipayGphone : 1
+11-22 13:42:13.850 CamOpt_Booster add recent task to protect: com.tencent.mm : 2
+11-22 13:42:13.850 CamOpt_Booster add recent task to protect: com.xunmeng.pinduoduo : 3
+11-22 13:42:13.866 CamOpt_Booster gap : 1360308, pss_total : 86544
+11-22 13:42:13.888 CamOpt_Booster kill 3 processes, will free memory:41537KB
+11-22 13:42:13.889 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-22 13:42:13.896 CamOpt_Booster kill 1 processes, will free memory:30668KB
+11-22 13:42:13.916 CamOpt_Booster kill 1 processes, will free memory:1162289KB
+11-22 13:42:13.917 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.eg.android.AlipayGphone
+11-22 13:42:13.917 CamOpt_Booster inhibit feature is not support
+11-22 13:42:13.917 CamOpt_Booster updateForegroundState: true
+11-22 13:42:13.943 CamOpt_Booster updateOOMLevel: true
+11-22 13:42:15.348 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.eg.android.AlipayGphone
+11-22 13:42:15.349 CamOpt_Booster inhibit feature is not support
+11-22 13:42:15.349 CamOpt_Booster updateForegroundState: false
+11-22 13:42:15.352 CamOpt_Booster updateOOMLevel: false
+11-22 13:42:28.408 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-22 13:42:28.410 CamOpt_Booster freeMemory: 2182880 cameraThreshold: 2097152, isMiuiCamera: false
+11-22 13:42:28.411 CamOpt_Booster freeMemory = 86568, cache : 2096312, adjThreshold = 251 skip_task_num = 3 gap = 1413432
+11-22 13:42:28.411 CamOpt_Booster add recent task to protect: com.eg.android.AlipayGphone : 1
+11-22 13:42:28.411 CamOpt_Booster add recent task to protect: com.xunmeng.pinduoduo : 2
+11-22 13:42:28.428 CamOpt_Booster gap : 1413432, pss_total : 59432
+11-22 13:42:28.435 CamOpt_Booster boost camera kill 1 processes, will free memory:14425KB
+11-22 13:42:28.436 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-22 13:42:28.437 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-22 13:42:28.438 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-22 13:42:28.438 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-22 13:42:28.560 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.eg.android.AlipayGphone
+11-22 13:42:28.561 CamOpt_Booster inhibit feature is not support
+11-22 13:42:28.561 CamOpt_Booster updateForegroundState: true
+11-22 13:42:28.572 CamOpt_Booster updateOOMLevel: true
+11-22 13:42:31.769 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.eg.android.AlipayGphone
+11-22 13:42:31.770 CamOpt_Booster inhibit feature is not support
+11-22 13:42:31.770 CamOpt_Booster updateForegroundState: false
+11-22 13:42:31.770 CamOpt_Booster updateOOMLevel: false
+11-22 20:42:32.701 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-22 20:42:32.703 CamOpt_Booster freeMemory: 897344 cameraThreshold: 2936012, isMiuiCamera: true
+11-22 20:42:32.703 CamOpt_Booster freeMemory = 59968, cache : 837376, adjThreshold = 0 skip_task_num = 1 gap = 2038668
+11-22 20:42:32.703 CamOpt_Booster add recent task to protect: com.ss.android.ugc.aweme : 1
+11-22 20:42:32.703 CamOpt_Booster LockedApp: com.tencent.mm useid 0 index: 1
+11-22 20:42:32.723 CamOpt_Booster gap : 2038668, pss_total : 1970297
+11-22 20:42:33.275 CamOpt_Booster boost camera kill 32 processes, will free memory:1638061KB
+11-22 20:42:33.305 CamOpt_Booster kill 6 processes, will free memory:210433KB
+11-22 20:42:33.330 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: true, scene :1
+11-22 20:42:33.331 CamOpt_Booster twice kill duration is lower than threshold, duration: 629, threshold: 2000
+11-22 20:42:33.347 CamOpt_Booster inhibit feature is not support
+11-22 20:42:33.389 CamOpt_Booster updateForegroundState: true
+11-22 20:42:33.391 CamOpt_Booster updateOOMLevel: true
+11-22 20:42:36.322 CamOpt_Adapter run camera procs compact
+11-22 20:43:11.129 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: false, scene :1
+11-22 20:43:11.130 CamOpt_Booster inhibit feature is not support
+11-22 20:43:11.153 CamOpt_Booster process: com.android.camera spent 13680 ms during camera foreground
+11-22 20:43:11.155 CamOpt_Booster process: com.miui.systemAdSolution spent 2270 ms during camera foreground
+11-22 20:43:11.155 CamOpt_Booster process: com.miui.gallery spent 2180 ms during camera foreground
+11-22 20:43:11.156 CamOpt_Booster process: com.xiaomi.market spent 1550 ms during camera foreground
+11-22 20:43:11.156 CamOpt_Booster process: com.android.systemui spent 1430 ms during camera foreground
+11-22 20:43:11.156 CamOpt_Booster process: com.android.providers.media.module spent 820 ms during camera foreground
+11-22 20:43:11.156 CamOpt_Booster process: com.google.android.gms spent 610 ms during camera foreground
+11-22 20:43:11.156 CamOpt_Booster process: com.xiaomi.misettings spent 540 ms during camera foreground
+11-22 20:43:11.158 CamOpt_Booster process: com.tencent.mm spent 490 ms during camera foreground
+11-22 20:43:11.159 CamOpt_Booster process: com.tencent.mm:push spent 410 ms during camera foreground
+11-22 20:43:11.159 CamOpt_Booster mMqsEnable value : -1
+11-22 20:43:16.130 CamOpt_Booster updateForegroundState: false
+11-22 20:43:16.131 CamOpt_Booster updateOOMLevel: false
+11-22 20:43:24.743 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: true, scene :1
+11-22 20:43:24.743 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-22 20:43:24.745 CamOpt_Booster freeMemory: 1837156 cameraThreshold: 2936012, isMiuiCamera: true
+11-22 20:43:24.745 CamOpt_Booster freeMemory = 239432, cache : 1597724, adjThreshold = 0 skip_task_num = 1 gap = 1260568
+11-22 20:43:24.746 CamOpt_Booster add recent task to protect: com.ss.android.ugc.aweme : 1
+11-22 20:43:24.746 CamOpt_Booster LockedApp: com.tencent.mm useid 0 index: 1
+11-22 20:43:24.781 CamOpt_Booster gap : 1260568, pss_total : 378540
+11-22 20:43:24.803 CamOpt_Booster boost camera kill 2 processes, will free memory:131464KB
+11-22 20:43:24.889 CamOpt_Booster kill 5 processes, will free memory:125273KB
+11-22 20:43:24.890 CamOpt_Booster inhibit feature is not support
+11-22 20:43:24.890 CamOpt_Booster updateForegroundState: true
+11-22 20:43:24.897 CamOpt_Booster updateOOMLevel: true
+11-22 20:43:27.946 CamOpt_Adapter run camera procs compact
+11-22 20:46:42.139 CamOpt_Booster notifyMiuiCameraForegroundState isCameraForeground: false, scene :1
+11-22 20:46:42.140 CamOpt_Booster inhibit feature is not support
+11-22 20:46:42.211 CamOpt_Booster process: com.android.camera spent 5060 ms during camera foreground
+11-22 20:46:42.212 CamOpt_Booster process: com.miui.systemAdSolution spent 3120 ms during camera foreground
+11-22 20:46:42.212 CamOpt_Booster process: com.android.systemui spent 2120 ms during camera foreground
+11-22 20:46:42.212 CamOpt_Booster process: com.google.android.gms spent 1130 ms during camera foreground
+11-22 20:46:42.213 CamOpt_Booster process: com.tencent.mm spent 870 ms during camera foreground
+11-22 20:46:42.213 CamOpt_Booster process: com.google.android.gms.persistent spent 830 ms during camera foreground
+11-22 20:46:42.213 CamOpt_Booster process: com.xiaomi.aicr spent 830 ms during camera foreground
+11-22 20:46:42.213 CamOpt_Booster process: com.android.phone spent 730 ms during camera foreground
+11-22 20:46:42.213 CamOpt_Booster process: com.android.bluetooth spent 700 ms during camera foreground
+11-22 20:46:42.213 CamOpt_Booster process: com.miui.gallery spent 630 ms during camera foreground
+11-22 20:46:42.213 CamOpt_Booster mMqsEnable value : -1
+11-22 20:46:47.142 CamOpt_Booster updateForegroundState: false
+11-22 20:46:47.144 CamOpt_Booster updateOOMLevel: false
+11-25 12:35:47.689 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-25 12:35:47.692 CamOpt_Booster freeMemory: 2052596 cameraThreshold: 2097152, isMiuiCamera: false
+11-25 12:35:47.693 CamOpt_Booster freeMemory = 930844, cache : 1121752, adjThreshold = 800 skip_task_num = 4 gap = 569156
+11-25 12:35:47.693 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-25 12:35:47.734 CamOpt_Booster gap : 569156, pss_total : 1396009
+11-25 12:35:48.013 CamOpt_Booster boost camera kill 6 processes, will free memory:576652KB
+11-25 12:35:48.013 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-25 12:35:48.013 CamOpt_Booster inhibit feature is not support
+11-25 12:35:48.014 CamOpt_Booster updateForegroundState: true
+11-25 12:35:48.016 CamOpt_Booster updateOOMLevel: true
+11-25 12:35:49.197 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-25 12:35:49.197 CamOpt_Booster inhibit feature is not support
+11-25 12:35:49.197 CamOpt_Booster updateForegroundState: false
+11-25 12:35:49.199 CamOpt_Booster updateOOMLevel: false
+11-25 12:35:49.308 CamOpt_Booster twice kill duration is lower than threshold, duration: 1618, threshold: 2000
+11-25 12:35:49.324 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-25 12:35:49.325 CamOpt_Booster inhibit feature is not support
+11-25 12:35:49.326 CamOpt_Booster updateForegroundState: true
+11-25 12:35:49.329 CamOpt_Booster updateOOMLevel: true
+11-25 12:35:49.873 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-25 12:35:49.874 CamOpt_Booster inhibit feature is not support
+11-25 12:35:49.875 CamOpt_Booster updateForegroundState: false
+11-25 12:35:49.875 CamOpt_Booster updateOOMLevel: false
+11-25 12:35:50.012 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-25 12:35:50.014 CamOpt_Booster freeMemory: 1849048 cameraThreshold: 2097152, isMiuiCamera: false
+11-25 12:35:50.014 CamOpt_Booster freeMemory = 525624, cache : 1323424, adjThreshold = 900 skip_task_num = 4 gap = 974376
+11-25 12:35:50.014 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-25 12:35:50.033 CamOpt_Booster gap : 974376, pss_total : 795273
+11-25 12:35:50.266 CamOpt_Booster boost camera kill 22 processes, will free memory:488206KB
+11-25 12:35:50.350 CamOpt_Booster kill 6 processes, will free memory:211405KB
+11-25 12:35:50.357 CamOpt_Booster kill 1 processes, will free memory:219413KB
+11-25 12:35:50.368 CamOpt_Booster kill 1 processes, will free memory:24117KB
+11-25 12:35:50.369 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-25 12:35:50.369 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-25 12:35:50.369 CamOpt_Booster inhibit feature is not support
+11-25 12:35:50.371 CamOpt_Booster updateForegroundState: true
+11-25 12:35:50.372 CamOpt_Booster updateOOMLevel: true
+11-25 12:35:51.039 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-25 12:35:51.039 CamOpt_Booster inhibit feature is not support
+11-25 12:35:51.039 CamOpt_Booster updateForegroundState: false
+11-25 12:35:51.040 CamOpt_Booster updateOOMLevel: false
+11-25 12:35:51.101 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-25 12:35:51.101 CamOpt_Booster freeMemory: 2467624 cameraThreshold: 2097152, isMiuiCamera: false
+11-25 12:35:51.102 CamOpt_Booster freeMemory = 610252, cache : 1857372, adjThreshold = 900 skip_task_num = 4 gap = 889748
+11-25 12:35:51.102 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-25 12:35:51.120 CamOpt_Booster gap : 889748, pss_total : 119746
+11-25 12:35:51.137 CamOpt_Booster boost camera kill 2 processes, will free memory:24084KB
+11-25 12:35:51.146 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-25 12:35:51.148 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-25 12:35:51.149 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-25 12:35:51.149 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-25 12:35:51.150 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-25 12:35:51.150 CamOpt_Booster inhibit feature is not support
+11-25 12:35:51.150 CamOpt_Booster updateForegroundState: true
+11-25 12:35:51.153 CamOpt_Booster updateOOMLevel: true
+11-25 12:36:38.805 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-25 12:36:38.805 CamOpt_Booster inhibit feature is not support
+11-25 12:36:38.806 CamOpt_Booster updateForegroundState: false
+11-25 12:36:38.806 CamOpt_Booster updateOOMLevel: false
+11-25 21:22:51.451 CamOpt_QuickCamera QuickCamera send event success
+11-25 21:22:52.093 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-25 21:22:52.094 CamOpt_Booster freeMemory: 1346848 cameraThreshold: 2097152, isMiuiCamera: false
+11-25 21:22:52.095 CamOpt_Booster freeMemory = 70212, cache : 1276636, adjThreshold = 50 skip_task_num = 3 gap = 1429788
+11-25 21:22:52.095 CamOpt_Booster add recent task to protect: com.tencent.mobileqq : 1
+11-25 21:22:52.095 CamOpt_Booster add recent task to protect: com.tencent.mm : 2
+11-25 21:22:52.095 CamOpt_Booster add recent task to protect: com.phoenix.read : 3
+11-25 21:22:52.109 CamOpt_Booster gap : 1429788, pss_total : 839797
+11-25 21:22:52.210 CamOpt_Booster boost camera kill 14 processes, will free memory:553527KB
+11-25 21:22:52.229 CamOpt_Booster kill 5 processes, will free memory:189885KB
+11-25 21:22:52.232 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-25 21:22:52.235 CamOpt_Booster kill 1 processes, will free memory:20703KB
+11-25 21:22:52.236 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-25 21:22:52.238 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mobileqq
+11-25 21:22:52.295 CamOpt_Booster inhibit feature is not support
+11-25 21:22:52.300 CamOpt_Booster updateForegroundState: true
+11-25 21:22:52.307 CamOpt_Booster updateOOMLevel: true
+11-25 21:22:57.761 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mobileqq
+11-25 21:22:57.761 CamOpt_Booster inhibit feature is not support
+11-25 21:22:57.762 CamOpt_Booster updateForegroundState: false
+11-25 21:22:57.762 CamOpt_Booster updateOOMLevel: false
+11-26 02:51:08.904 CamOpt_QuickCamera QuickCamera send event success
+11-26 02:51:09.107 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-26 02:51:09.108 CamOpt_Booster freeMemory: 732744 cameraThreshold: 2097152, isMiuiCamera: false
+11-26 02:51:09.109 CamOpt_Booster freeMemory = 135876, cache : 596868, adjThreshold = 50 skip_task_num = 3 gap = 1364408
+11-26 02:51:09.109 CamOpt_Booster add recent task to protect: com.eg.android.AlipayGphone : 1
+11-26 02:51:09.141 CamOpt_Booster gap : 1364408, pss_total : 2346539
+11-26 02:51:09.459 CamOpt_Booster boost camera kill 23 processes, will free memory:1365032KB
+11-26 02:51:09.459 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.eg.android.AlipayGphone
+11-26 02:51:09.459 CamOpt_Booster inhibit feature is not support
+11-26 02:51:09.473 CamOpt_Booster updateForegroundState: true
+11-26 02:51:09.478 CamOpt_Booster updateOOMLevel: true
+11-26 02:51:12.325 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.eg.android.AlipayGphone
+11-26 02:51:12.326 CamOpt_Booster inhibit feature is not support
+11-26 02:51:12.327 CamOpt_Booster updateForegroundState: false
+11-26 02:51:12.328 CamOpt_Booster updateOOMLevel: false
+11-26 02:51:21.464 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-26 02:51:21.465 CamOpt_Booster freeMemory: 1357028 cameraThreshold: 2097152, isMiuiCamera: false
+11-26 02:51:21.465 CamOpt_Booster freeMemory = 313452, cache : 1043576, adjThreshold = 50 skip_task_num = 3 gap = 1186548
+11-26 02:51:21.466 CamOpt_Booster add recent task to protect: com.eg.android.AlipayGphone : 1
+11-26 02:51:21.493 CamOpt_Booster gap : 1186548, pss_total : 1123804
+11-26 02:51:21.703 CamOpt_Booster boost camera kill 17 processes, will free memory:645946KB
+11-26 02:51:21.831 CamOpt_Booster kill 6 processes, will free memory:304837KB
+11-26 02:51:21.832 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-26 02:51:21.837 CamOpt_Booster kill 1 processes, will free memory:61454KB
+11-26 02:51:21.845 CamOpt_Booster kill 1 processes, will free memory:391519KB
+11-26 02:51:21.846 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.eg.android.AlipayGphone
+11-26 02:51:21.847 CamOpt_Booster inhibit feature is not support
+11-26 02:51:21.847 CamOpt_Booster updateForegroundState: true
+11-26 02:51:21.871 CamOpt_Booster updateOOMLevel: true
+11-26 02:51:24.503 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.eg.android.AlipayGphone
+11-26 02:51:24.505 CamOpt_Booster inhibit feature is not support
+11-26 02:51:24.508 CamOpt_Booster updateForegroundState: false
+11-26 02:51:24.510 CamOpt_Booster updateOOMLevel: false
+11-26 16:40:11.322 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-26 16:40:11.324 CamOpt_Booster freeMemory: 1022456 cameraThreshold: 2097152, isMiuiCamera: false
+11-26 16:40:11.324 CamOpt_Booster freeMemory = 60156, cache : 962300, adjThreshold = 50 skip_task_num = 3 gap = 1439844
+11-26 16:40:11.324 CamOpt_Booster add recent task to protect: com.ss.android.ugc.aweme : 1
+11-26 16:40:11.382 CamOpt_Booster gap : 1439844, pss_total : 1884269
+11-26 16:40:11.880 CamOpt_Booster boost camera kill 41 processes, will free memory:1426640KB
+11-26 16:40:11.927 CamOpt_Booster kill 1 processes, will free memory:91853KB
+11-26 16:40:11.946 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.ss.android.ugc.aweme
+11-26 16:40:11.946 CamOpt_Booster inhibit feature is not support
+11-26 16:40:11.947 CamOpt_Booster updateForegroundState: true
+11-26 16:40:11.951 CamOpt_Booster updateOOMLevel: true
+11-26 16:40:15.010 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.ss.android.ugc.aweme
+11-26 16:40:15.011 CamOpt_Booster inhibit feature is not support
+11-26 16:40:15.014 CamOpt_Booster updateForegroundState: false
+11-26 16:40:15.014 CamOpt_Booster updateOOMLevel: false
+11-26 18:21:52.502 CamOpt_QuickCamera QuickCamera send event success
+11-26 18:22:43.336 CamOpt_QuickCamera QuickCamera send event success
+11-26 18:23:10.671 CamOpt_QuickCamera QuickCamera send event success
+11-26 18:23:22.611 CamOpt_QuickCamera QuickCamera send event success
+11-27 08:12:06.467 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-27 08:12:06.469 CamOpt_Booster freeMemory: 926052 cameraThreshold: 2097152, isMiuiCamera: false
+11-27 08:12:06.469 CamOpt_Booster freeMemory = 415312, cache : 510740, adjThreshold = 50 skip_task_num = 3 gap = 1171100
+11-27 08:12:06.471 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-27 08:12:06.512 CamOpt_Booster gap : 1171100, pss_total : 2526475
+11-27 08:12:07.002 CamOpt_Booster boost camera kill 14 processes, will free memory:1201929KB
+11-27 08:12:07.003 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-27 08:12:07.003 CamOpt_Booster inhibit feature is not support
+11-27 08:12:07.004 CamOpt_Booster updateForegroundState: true
+11-27 08:12:07.006 CamOpt_Booster updateOOMLevel: true
+11-27 08:13:03.817 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-27 08:13:03.818 CamOpt_Booster inhibit feature is not support
+11-27 08:13:03.818 CamOpt_Booster updateForegroundState: false
+11-27 08:13:03.818 CamOpt_Booster updateOOMLevel: false
+11-27 13:13:09.072 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-27 13:13:09.074 CamOpt_Booster freeMemory: 1321312 cameraThreshold: 2097152, isMiuiCamera: false
+11-27 13:13:09.074 CamOpt_Booster freeMemory = 198892, cache : 1122420, adjThreshold = 50 skip_task_num = 3 gap = 1301108
+11-27 13:13:09.074 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-27 13:13:09.113 CamOpt_Booster gap : 1301108, pss_total : 2039073
+11-27 13:13:09.895 CamOpt_Booster boost camera kill 41 processes, will free memory:1307797KB
+11-27 13:13:09.895 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-27 13:13:09.896 CamOpt_Booster inhibit feature is not support
+11-27 13:13:09.896 CamOpt_Booster updateForegroundState: true
+11-27 13:13:09.900 CamOpt_Booster updateOOMLevel: true
+11-27 13:13:10.482 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-27 13:13:10.483 CamOpt_Booster inhibit feature is not support
+11-27 13:13:10.483 CamOpt_Booster updateForegroundState: false
+11-27 13:13:10.485 CamOpt_Booster updateOOMLevel: false
+11-27 13:13:10.587 CamOpt_Booster twice kill duration is lower than threshold, duration: 1514, threshold: 2000
+11-27 13:13:10.588 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-27 13:13:10.591 CamOpt_Booster inhibit feature is not support
+11-27 13:13:10.591 CamOpt_Booster updateForegroundState: true
+11-27 13:13:10.596 CamOpt_Booster updateOOMLevel: true
+11-27 13:15:21.955 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-27 13:15:21.955 CamOpt_Booster inhibit feature is not support
+11-27 13:15:21.955 CamOpt_Booster updateForegroundState: false
+11-27 13:15:21.956 CamOpt_Booster updateOOMLevel: false
+11-28 10:12:22.353 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-28 10:12:22.355 CamOpt_Booster freeMemory: 2722952 cameraThreshold: 2097152, isMiuiCamera: false
+11-28 10:12:22.355 CamOpt_Booster freeMemory = 381608, cache : 2341344, adjThreshold = 251 skip_task_num = 3 gap = 1118392
+11-28 10:12:22.355 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-28 10:12:22.356 CamOpt_Booster add recent task to protect: com.quark.browser : 2
+11-28 10:12:22.388 CamOpt_Booster gap : 1118392, pss_total : 1002078
+11-28 10:12:22.922 CamOpt_Booster boost camera kill 18 processes, will free memory:786599KB
+11-28 10:12:22.956 CamOpt_Booster kill 5 processes, will free memory:179154KB
+11-28 10:12:22.961 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-28 10:12:22.999 CamOpt_Booster kill 1 processes, will free memory:35224KB
+11-28 10:12:23.000 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-28 10:12:23.000 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-28 10:12:23.000 CamOpt_Booster inhibit feature is not support
+11-28 10:12:23.001 CamOpt_Booster updateForegroundState: true
+11-28 10:12:23.004 CamOpt_Booster updateOOMLevel: true
+11-28 10:12:23.566 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-28 10:12:23.566 CamOpt_Booster inhibit feature is not support
+11-28 10:12:23.566 CamOpt_Booster updateForegroundState: false
+11-28 10:12:23.568 CamOpt_Booster updateOOMLevel: false
+11-28 10:12:23.639 CamOpt_Booster twice kill duration is lower than threshold, duration: 1285, threshold: 2000
+11-28 10:12:23.639 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-28 10:12:23.639 CamOpt_Booster inhibit feature is not support
+11-28 10:12:23.640 CamOpt_Booster updateForegroundState: true
+11-28 10:12:23.643 CamOpt_Booster updateOOMLevel: true
+11-28 10:12:24.756 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-28 10:12:24.759 CamOpt_Booster inhibit feature is not support
+11-28 10:12:24.759 CamOpt_Booster updateForegroundState: false
+11-28 10:12:24.759 CamOpt_Booster updateOOMLevel: false
+11-28 10:12:24.867 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-28 10:12:24.869 CamOpt_Booster freeMemory: 2836748 cameraThreshold: 2097152, isMiuiCamera: false
+11-28 10:12:24.870 CamOpt_Booster freeMemory = 228528, cache : 2608220, adjThreshold = 900 skip_task_num = 4 gap = 1271472
+11-28 10:12:24.870 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-28 10:12:24.870 CamOpt_Booster add recent task to protect: com.quark.browser : 2
+11-28 10:12:24.888 CamOpt_Booster gap : 1271472, pss_total : 26150
+11-28 10:12:24.889 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-28 10:12:24.889 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-28 10:12:24.889 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-28 10:12:24.889 CamOpt_Booster kill 0 processes, will free memory:0KB
+11-28 10:12:24.890 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-28 10:12:24.890 CamOpt_Booster inhibit feature is not support
+11-28 10:12:24.890 CamOpt_Booster updateForegroundState: true
+11-28 10:12:24.893 CamOpt_Booster updateOOMLevel: true
+11-28 10:13:14.283 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-28 10:13:14.283 CamOpt_Booster inhibit feature is not support
+11-28 10:13:14.284 CamOpt_Booster updateForegroundState: false
+11-28 10:13:14.284 CamOpt_Booster updateOOMLevel: false
+11-28 20:08:39.330 CamOpt_QuickCamera QuickCamera send event success
+11-28 20:08:48.548 CamOpt_QuickCamera QuickCamera send event success
+11-28 20:09:08.605 CamOpt_QuickCamera QuickCamera send event success
+11-28 20:09:59.215 CamOpt_QuickCamera QuickCamera send event success
+11-29 08:52:30.518 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-29 08:52:30.576 CamOpt_Booster freeMemory: 1895464 cameraThreshold: 2097152, isMiuiCamera: false
+11-29 08:52:30.576 CamOpt_Booster freeMemory = 783632, cache : 1111832, adjThreshold = 800 skip_task_num = 4 gap = 716368
+11-29 08:52:30.577 CamOpt_Booster add recent task to protect: com.tencent.mm : 1
+11-29 08:52:30.634 CamOpt_Booster gap : 716368, pss_total : 1525959
+11-29 08:52:30.755 CamOpt_Booster boost camera kill 9 processes, will free memory:721772KB
+11-29 08:52:30.756 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-29 08:52:30.756 CamOpt_Booster inhibit feature is not support
+11-29 08:52:30.760 CamOpt_Booster updateForegroundState: true
+11-29 08:52:30.776 CamOpt_Booster updateOOMLevel: true
+11-29 08:52:32.044 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-29 08:52:32.045 CamOpt_Booster inhibit feature is not support
+11-29 08:52:32.045 CamOpt_Booster updateForegroundState: false
+11-29 08:52:32.045 CamOpt_Booster updateOOMLevel: false
+11-29 08:52:32.162 CamOpt_Booster twice kill duration is lower than threshold, duration: 1643, threshold: 2000
+11-29 08:52:32.167 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mm
+11-29 08:52:32.178 CamOpt_Booster inhibit feature is not support
+11-29 08:52:32.178 CamOpt_Booster updateForegroundState: true
+11-29 08:52:32.187 CamOpt_Booster updateOOMLevel: true
+11-29 08:53:40.714 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: falseisMiuiCameraForeground: false, caller : com.tencent.mm
+11-29 08:53:40.718 CamOpt_Booster inhibit feature is not support
+11-29 08:53:40.719 CamOpt_Booster updateForegroundState: false
+11-29 08:53:40.721 CamOpt_Booster updateOOMLevel: false
+11-29 19:51:48.439 CamOpt_QuickCamera QuickCamera send event success
+11-29 19:51:48.711 CamOpt_Booster boostCameraIfNeeded threshold: 0
+11-29 19:51:48.713 CamOpt_Booster freeMemory: 1272208 cameraThreshold: 2097152, isMiuiCamera: false
+11-29 19:51:48.713 CamOpt_Booster freeMemory = 216080, cache : 1056128, adjThreshold = 50 skip_task_num = 3 gap = 1283920
+11-29 19:51:48.713 CamOpt_Booster add recent task to protect: com.tencent.mobileqq : 1
+11-29 19:51:48.713 CamOpt_Booster add recent task to protect: com.tencent.mm : 2
+11-29 19:51:48.713 CamOpt_Booster add recent task to protect: com.ss.android.ugc.aweme : 3
+11-29 19:51:48.728 CamOpt_Booster gap : 1283920, pss_total : 1422951
+11-29 19:51:49.074 CamOpt_Booster boost camera kill 25 processes, will free memory:1009850KB
+11-29 19:51:49.118 CamOpt_Booster kill 3 processes, will free memory:289886KB
+11-29 19:51:49.135 CamOpt_Booster notify3rdCameraForegroundState isCameraForeground: trueisMiuiCameraForeground: false, caller : com.tencent.mobileqq
+11-29 19:51:49.135 CamOpt_Booster inhibit feature is not support
+11-29 19:51:49.136 CamOpt_Booster updateForegroundState: true
+11-29 19:51:49.139 CamOpt_Booster updateOOMLevel: true

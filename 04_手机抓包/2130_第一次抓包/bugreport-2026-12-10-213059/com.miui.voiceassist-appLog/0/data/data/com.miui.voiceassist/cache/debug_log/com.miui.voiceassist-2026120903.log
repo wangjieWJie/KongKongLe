@@ -1,0 +1,17 @@
+Model: Redmi K50 Pro
+Build fingerprint: Redmi/matisse/matisse:14/UP1A.231005.007/OS2.0.6.0.ULKCNXM:user/release-keys
+Android SDK version: 34
+Voiceassist Version Name: 7.13.40.0021
+Voiceassist Version Code: 507013040
+DialogId: 4c1282393df748f7b08658835a65e9cc
+
+12-09 01:35:01.054 29680 Single_task_1 I VA_MemoryDbAccess: getTotalCount = 0
+12-09 01:35:01.055 29680 Single_task_1 I VA_MemorySyncHelper: needDeleteAll = true, hasSyncClear = true
+12-09 01:35:01.055 29680 Single_task_1 I VA_MemorySyncHelper: NO Need SyncMemory
+12-09 03:20:57.961 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 03:20:57.976 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 03:20:57.998 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 03:20:58.063 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 03:20:58.299 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 03:20:58.301 29680 TopAppChangedObserver-thread E VA_AppStateWatcher: handleMessage: return!
+12-09 03:31:01.060 29680 androidx.work-2 I VA_ResourceWorker: current upload time = 1796758261059
